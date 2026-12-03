@@ -9,6 +9,7 @@ jobs:
   test:
     runs-on: ubuntu-latest
     strategy:
+      fail-fast: false
       matrix:
         node: [18, 20, 22, 24]
     steps:
@@ -17,7 +18,7 @@ jobs:
         with:
           node-version: ${{ matrix.node }}
       - name: Unit tests
-        run: node --test test/
+        run: node --test test/metro.test.mjs
       - name: Every example renders with zero warnings
         run: node scripts/build-examples.mjs --check
       - name: CLI smoke test

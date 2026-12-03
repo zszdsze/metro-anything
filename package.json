@@ -18,7 +18,7 @@
     "LICENSE"
   ],
   "scripts": {
-    "test": "node --test test/",
+    "test": "node --test test/metro.test.mjs",
     "examples": "node scripts/build-examples.mjs",
     "check": "node scripts/build-examples.mjs --check"
   },
