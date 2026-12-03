@@ -235,6 +235,10 @@ Nothing is downloaded, uploaded or sent anywhere, and the generated HTML page ma
     <td width="42%"><a href="https://github.com/zszdsze/periodic-anything"><img src="https://raw.githubusercontent.com/zszdsze/periodic-anything/main/examples/ai-agents.png" alt="The Periodic Table of AI Agents, made with periodic-anything."></a></td>
     <td><b><a href="https://github.com/zszdsze/periodic-anything">periodic-anything</a></b>: turn anything into a periodic table. AI concepts, tool stacks, courses, teams and fandoms laid out as classic periodic-table posters, with the same zero-dependency, agent-first design.</td>
   </tr>
+  <tr>
+    <td width="42%"><a href="https://github.com/zszdsze/iceberg-anything"><img src="https://raw.githubusercontent.com/zszdsze/iceberg-anything/main/examples/claude-code.webp" alt="The Claude Code Iceberg, made with iceberg-anything."></a></td>
+    <td><b><a href="https://github.com/zszdsze/iceberg-anything">iceberg-anything</a></b>: turn anything into an iceberg chart. What everyone knows on the tip and the deep cuts in the abyss, with an explanation and a source for every item and the same zero-dependency, agent-first design.</td>
+  </tr>
 </table>
 
 ## Contributing
