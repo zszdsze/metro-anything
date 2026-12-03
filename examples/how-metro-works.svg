@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2357 827" width="2357" height="827" role="img" aria-label="How a .metro File Becomes a Picture" class="metro-map" data-theme="classic">
 <title>How a .metro File Becomes a Picture</title>
 <desc>metro-anything: three ways in, one shared compile(), three kinds of picture</desc>
-<metadata id="metro-source" data-generator="metro-anything 0.1.0"><![CDATA[# How a .metro File Becomes a Picture
+<metadata id="metro-source" data-generator="metro-anything 0.2.0"><![CDATA[# How a .metro File Becomes a Picture
 > metro-anything: three ways in, one shared compile(), three kinds of picture
 
 footnote: Traced from metro.mjs, metro-core.mjs, png.mjs, site/index.html and scripts/build-examples.mjs
