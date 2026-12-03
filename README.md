@@ -34,6 +34,11 @@ Learning paths, codebases, roadmaps, histories and stories become clean transit-
 
 Ask your agent for a subway map of anything. It researches the topic, designs the network (which threads become lines, where they meet), and writes a 40-line text file. The bundled renderer does the cartography: 45° routing, parallel tracks, interchange capsules, labels that dodge each other, a legend. Then the agent lints the map, looks at the PNG, and fixes what it sees.
 
+<p align="center">
+  <img src="assets/demo.gif" width="760" alt="Animation: a .metro text file is typed line by line in an editor (Learn, Build and Data lines with stations such as Python, Prompting, Tool calls, RAG and Launch) while the subway map below it grows to match.">
+  <br><sub>The agent writes a few lines of text. metro-anything draws the map.</sub>
+</p>
+
 ```text
 /metro the history of AI as a subway map
 ```

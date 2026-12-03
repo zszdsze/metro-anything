@@ -1,0 +1,18 @@
+## Learn [blue] | Foundations
+- Python @0,2
+- APIs @2,2
+- Prompting @4,2 [major]
+
+## Build [red] | Make it work
+- Prompting
+- Tool calls @6,0
+- Memory @8,0
+- Agent loop @10,0
+- Launch @12,2 [major]
+
+## Data [green] | Make it know things
+- Prompting
+- Embeddings @6,4
+- Vector DB @8,4
+- RAG @10,4
+- Launch
