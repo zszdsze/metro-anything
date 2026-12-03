@@ -1,6 +1,6 @@
 {
   "name": "metro-anything",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Turn anything into a subway map. An agent skill and a zero-dependency renderer for transit-style maps (SVG, interactive HTML, PNG).",
   "type": "module",
   "bin": {

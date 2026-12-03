@@ -5,7 +5,7 @@ license: MIT
 metadata:
   author: zszdsze
   homepage: https://github.com/zszdsze/metro-anything
-  version: 0.1.0
+  version: 0.2.0
 ---
 
 # Metro: turn anything into a subway map

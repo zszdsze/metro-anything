@@ -7,7 +7,7 @@
       "name": "metro",
       "source": "./",
       "description": "Turn anything into a subway map. The agent writes a short .metro file; a bundled zero-dependency renderer draws SVG, interactive HTML and PNG.",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "category": "visualization"
     }
   ]
