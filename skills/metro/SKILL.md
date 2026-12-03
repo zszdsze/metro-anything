@@ -28,7 +28,7 @@ node "$M" new roadmap > map.metro          # starter: roadmap | architecture | h
 node "$M" check map.metro                  # lint; fix every error and warn
 node "$M" render map.metro --png           # writes map.svg, map.html and map.png
 node "$M" render map.metro --debug -o draft.png   # grid with coordinates on the edges, for laying out
-node "$M" render map.metro --theme night   # classic | night | paper
+node "$M" render map.metro --theme night -o night.png   # classic | night | paper, without overwriting map.svg
 ```
 
 PNG export uses a local Chrome, Edge, Brave or Chromium in headless mode. If none is installed, deliver the SVG and HTML; the HTML page has a PNG button.

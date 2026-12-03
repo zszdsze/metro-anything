@@ -1638,7 +1638,7 @@ export function renderHTML(scene, svg) {
 <title>${esc(title)}</title>
 <style>
   html,body{margin:0;height:100%;background:${T.bg};color:${T.ink};font-family:${T.font};}
-  #stage{position:fixed;inset:0;overflow:hidden;cursor:grab;touch-action:none;}
+  #stage{position:fixed;top:0;left:0;right:0;bottom:56px;overflow:hidden;cursor:grab;touch-action:none;}
   #stage.drag{cursor:grabbing;}
   #stage svg{width:100%;height:100%;display:block;}
   .metro-map .line,.metro-map .stn,.metro-map .lbl,.metro-map .lgi{transition:opacity .18s ease;}
