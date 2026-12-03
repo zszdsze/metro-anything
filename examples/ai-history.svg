@@ -18,7 +18,7 @@
 - Statistical NLP @9,4 | 1990s
 - word2vec @13,4 | 2013
 - Seq2seq @16,4 | 2014 · plus attention
-- Transformer @20,4 [major] | 2017 · attention is all you need
+- Transformer @19,4 [major] | 2017 · attention is all you need
 - BERT @22,4 | 2018
 - GPT-3 @24,4 | 2020 · 175B parameters
 - ChatGPT @27,4 [major] | 2022 · AI goes mainstream
@@ -32,15 +32,14 @@
 - LeNet @8,7 | 1989
 - AlexNet @11,7 [major] | 2012 · the ImageNet moment
 - GANs @13,7 | 2014
-- ResNet @15,7 | 2015
-- AlphaGo @17,7 [major] | 2016 · move 37
+- ResNet @16,7 | 2015
 - Transformer
 
 ## Reinforcement Learning [green] | Learning by trial and reward
 - TD-Gammon @8,10 | 1992
-- DQN @14,10 | 2013 · Atari from pixels
-- AlphaGo
-- AlphaZero @20,7 | 2017
+- DQN @15,10 | 2013 · Atari from pixels
+- AlphaGo @18,7 [major] | 2016 · move 37
+- AlphaZero @21,7 | 2017
 - RLHF @24,7 | 2022 · human feedback
 - ChatGPT
 - o1 @30,7 | 2024 · thinks before answering
@@ -83,16 +82,16 @@ river: -1,2.7 4,2.4 9,2.9 15,2.5 21,2.8 27,2.4 32,2.7 36,2.5 | THE DATA STREAM
 <path class="ln" d="M0,64 L192,64 L384,64 L576,64 L768,64 L960,64 L1152,64" stroke="#E1251B" stroke-width="8.5"/>
 </g>
 <g class="line" data-line="1"><title>Language Models · From word counts to chat</title>
-<path class="cs" d="M384,64 L571.2,251.2 A16.4 16.4 0 0 0 582.8,256 L832,256 L1024,256 L1280,256 L1408,256 L1536,256 L1728,256 L1856,256 L1984,256 L2176,256" stroke="#FFFFFF" stroke-width="12.8"/>
-<path class="ln" d="M384,64 L571.2,251.2 A16.4 16.4 0 0 0 582.8,256 L832,256 L1024,256 L1280,256 L1408,256 L1536,256 L1728,256 L1856,256 L1984,256 L2176,256" stroke="#F08A00" stroke-width="8.5"/>
+<path class="cs" d="M384,64 L571.2,251.2 A16.4 16.4 0 0 0 582.8,256 L832,256 L1024,256 L1216,256 L1408,256 L1536,256 L1728,256 L1856,256 L1984,256 L2176,256" stroke="#FFFFFF" stroke-width="12.8"/>
+<path class="ln" d="M384,64 L571.2,251.2 A16.4 16.4 0 0 0 582.8,256 L832,256 L1024,256 L1216,256 L1408,256 L1536,256 L1728,256 L1856,256 L1984,256 L2176,256" stroke="#F08A00" stroke-width="8.5"/>
 </g>
 <g class="line" data-line="2"><title>Neural Networks · Learning from data</title>
-<path class="cs" d="M128,448 L320,448 L512,448 L704,448 L832,448 L960,448 L1081.2,448 A16.4 16.4 0 0 0 1092.8,443.2 L1280,256" stroke="#FFFFFF" stroke-width="12.8"/>
-<path class="ln" d="M128,448 L320,448 L512,448 L704,448 L832,448 L960,448 L1081.2,448 A16.4 16.4 0 0 0 1092.8,443.2 L1280,256" stroke="#0F62C9" stroke-width="8.5"/>
+<path class="cs" d="M128,448 L320,448 L512,448 L704,448 L832,448 L1017.2,448 A16.4 16.4 0 0 0 1028.8,443.2 L1216,256" stroke="#FFFFFF" stroke-width="12.8"/>
+<path class="ln" d="M128,448 L320,448 L512,448 L704,448 L832,448 L1017.2,448 A16.4 16.4 0 0 0 1028.8,443.2 L1216,256" stroke="#0F62C9" stroke-width="8.5"/>
 </g>
 <g class="line" data-line="3"><title>Reinforcement Learning · Learning by trial and reward</title>
-<path class="cs" d="M512,640 L889.2,640 A16.4 16.4 0 0 0 900.8,635.2 L1083.2,452.8 A16.4 16.4 0 0 1 1094.8,448 L1280,448 L1529.2,448 A16.4 16.4 0 0 0 1540.8,443.2 L1723.2,260.8 A6.8 6.8 0 0 1 1732.8,260.8 L1915.2,443.2 A16.4 16.4 0 0 0 1926.8,448 L2112,448" stroke="#FFFFFF" stroke-width="12.8"/>
-<path class="ln" d="M512,640 L889.2,640 A16.4 16.4 0 0 0 900.8,635.2 L1083.2,452.8 A16.4 16.4 0 0 1 1094.8,448 L1280,448 L1529.2,448 A16.4 16.4 0 0 0 1540.8,443.2 L1723.2,260.8 A6.8 6.8 0 0 1 1732.8,260.8 L1915.2,443.2 A16.4 16.4 0 0 0 1926.8,448 L2112,448" stroke="#00A04A" stroke-width="8.5"/>
+<path class="cs" d="M512,640 L953.2,640 A16.4 16.4 0 0 0 964.8,635.2 L1147.2,452.8 A16.4 16.4 0 0 1 1158.8,448 L1344,448 L1529.2,448 A16.4 16.4 0 0 0 1540.8,443.2 L1723.2,260.8 A6.8 6.8 0 0 1 1732.8,260.8 L1915.2,443.2 A16.4 16.4 0 0 0 1926.8,448 L2112,448" stroke="#FFFFFF" stroke-width="12.8"/>
+<path class="ln" d="M512,640 L953.2,640 A16.4 16.4 0 0 0 964.8,635.2 L1147.2,452.8 A16.4 16.4 0 0 1 1158.8,448 L1344,448 L1529.2,448 A16.4 16.4 0 0 0 1540.8,443.2 L1723.2,260.8 A6.8 6.8 0 0 1 1732.8,260.8 L1915.2,443.2 A16.4 16.4 0 0 0 1926.8,448 L2112,448" stroke="#00A04A" stroke-width="8.5"/>
 </g>
 <g class="line" data-line="4"><title>Generative Media · Machines that make images and video</title>
 <path class="cs" d="M832,448 L1019.2,635.2 A16.4 16.4 0 0 0 1030.8,640 L1216,640 L1408,640 L1600,640 L1792,640" stroke="#FFFFFF" stroke-width="12.8"/>
@@ -110,7 +109,7 @@ river: -1,2.7 4,2.4 9,2.9 15,2.5 21,2.8 27,2.4 32,2.7 36,2.5 | THE DATA STREAM
 <circle class="stn" data-lines="1" cx="576" cy="256" r="5.4" fill="#FFFFFF" stroke="#F08A00" stroke-width="3.6"><title>Statistical NLP · 1990s</title></circle>
 <circle class="stn" data-lines="1" cx="832" cy="256" r="5.4" fill="#FFFFFF" stroke="#F08A00" stroke-width="3.6"><title>word2vec · 2013</title></circle>
 <circle class="stn" data-lines="1" cx="1024" cy="256" r="5.4" fill="#FFFFFF" stroke="#F08A00" stroke-width="3.6"><title>Seq2seq · 2014 · plus attention</title></circle>
-<circle class="stn" data-lines="1 2" cx="1280" cy="256" r="8.6" fill="#FFFFFF" stroke="#1B1B1F" stroke-width="3.1"><title>Transformer · 2017 · attention is all you need</title></circle>
+<circle class="stn" data-lines="1 2" cx="1216" cy="256" r="8.6" fill="#FFFFFF" stroke="#1B1B1F" stroke-width="3.1"><title>Transformer · 2017 · attention is all you need</title></circle>
 <circle class="stn" data-lines="1" cx="1408" cy="256" r="5.4" fill="#FFFFFF" stroke="#F08A00" stroke-width="3.6"><title>BERT · 2018</title></circle>
 <circle class="stn" data-lines="1" cx="1536" cy="256" r="5.4" fill="#FFFFFF" stroke="#F08A00" stroke-width="3.6"><title>GPT-3 · 2020 · 175B parameters</title></circle>
 <circle class="stn" data-lines="1 3" cx="1728" cy="256" r="8.6" fill="#FFFFFF" stroke="#1B1B1F" stroke-width="3.1"><title>ChatGPT · 2022 · AI goes mainstream</title></circle>
@@ -122,11 +121,11 @@ river: -1,2.7 4,2.4 9,2.9 15,2.5 21,2.8 27,2.4 32,2.7 36,2.5 | THE DATA STREAM
 <circle class="stn" data-lines="2" cx="512" cy="448" r="5.4" fill="#FFFFFF" stroke="#0F62C9" stroke-width="3.6"><title>LeNet · 1989</title></circle>
 <circle class="stn" data-lines="2" cx="704" cy="448" r="6.5" fill="#FFFFFF" stroke="#0F62C9" stroke-width="3.6"><title>AlexNet · 2012 · the ImageNet moment</title></circle>
 <circle class="stn" data-lines="2 4" cx="832" cy="448" r="7.1" fill="#FFFFFF" stroke="#1B1B1F" stroke-width="3.1"><title>GANs · 2014</title></circle>
-<circle class="stn" data-lines="2" cx="960" cy="448" r="5.4" fill="#FFFFFF" stroke="#0F62C9" stroke-width="3.6"><title>ResNet · 2015</title></circle>
-<circle class="stn" data-lines="2 3" cx="1088" cy="448" r="8.6" fill="#FFFFFF" stroke="#1B1B1F" stroke-width="3.1"><title>AlphaGo · 2016 · move 37</title></circle>
+<circle class="stn" data-lines="2" cx="1024" cy="448" r="5.4" fill="#FFFFFF" stroke="#0F62C9" stroke-width="3.6"><title>ResNet · 2015</title></circle>
 <circle class="stn" data-lines="3" cx="512" cy="640" r="5.4" fill="#FFFFFF" stroke="#00A04A" stroke-width="3.6"><title>TD-Gammon · 1992</title></circle>
-<circle class="stn" data-lines="3" cx="896" cy="640" r="5.4" fill="#FFFFFF" stroke="#00A04A" stroke-width="3.6"><title>DQN · 2013 · Atari from pixels</title></circle>
-<circle class="stn" data-lines="3" cx="1280" cy="448" r="5.4" fill="#FFFFFF" stroke="#00A04A" stroke-width="3.6"><title>AlphaZero · 2017</title></circle>
+<circle class="stn" data-lines="3" cx="960" cy="640" r="5.4" fill="#FFFFFF" stroke="#00A04A" stroke-width="3.6"><title>DQN · 2013 · Atari from pixels</title></circle>
+<circle class="stn" data-lines="3" cx="1152" cy="448" r="6.5" fill="#FFFFFF" stroke="#00A04A" stroke-width="3.6"><title>AlphaGo · 2016 · move 37</title></circle>
+<circle class="stn" data-lines="3" cx="1344" cy="448" r="5.4" fill="#FFFFFF" stroke="#00A04A" stroke-width="3.6"><title>AlphaZero · 2017</title></circle>
 <circle class="stn" data-lines="3" cx="1536" cy="448" r="5.4" fill="#FFFFFF" stroke="#00A04A" stroke-width="3.6"><title>RLHF · 2022 · human feedback</title></circle>
 <circle class="stn" data-lines="3" cx="1920" cy="448" r="5.4" fill="#FFFFFF" stroke="#00A04A" stroke-width="3.6"><title>o1 · 2024 · thinks before answering</title></circle>
 <circle class="stn" data-lines="3" cx="2112" cy="448" r="5.4" fill="#FFFFFF" stroke="#00A04A" stroke-width="3.6"><title>DeepSeek-R1 · 2025 · open reasoning</title></circle>
@@ -147,7 +146,7 @@ river: -1,2.7 4,2.4 9,2.9 15,2.5 21,2.8 27,2.4 32,2.7 36,2.5 | THE DATA STREAM
 <text class="lbl" data-lines="1" text-anchor="middle"><tspan x="576" y="281.3">Statistical NLP</tspan><tspan class="nt" x="576" y="297.4">1990s</tspan></text>
 <text class="lbl" data-lines="1" text-anchor="middle"><tspan x="832" y="281.3">word2vec</tspan><tspan class="nt" x="832" y="297.4">2013</tspan></text>
 <text class="lbl" data-lines="1" text-anchor="middle"><tspan x="1024" y="281.3">Seq2seq</tspan><tspan class="nt" x="1024" y="297.4">2014 · plus attention</tspan></text>
-<text class="lbl" data-lines="1 2" text-anchor="middle"><tspan x="1280" y="221.9" class="b" font-size="15.4">Transformer</tspan><tspan class="nt" x="1280" y="238.4">2017 · attention is all you need</tspan></text>
+<text class="lbl" data-lines="1 2" text-anchor="middle"><tspan x="1216" y="221.9" class="b" font-size="15.4">Transformer</tspan><tspan class="nt" x="1216" y="238.4">2017 · attention is all you need</tspan></text>
 <text class="lbl" data-lines="1" text-anchor="middle"><tspan x="1408" y="225.1">BERT</tspan><tspan class="nt" x="1408" y="241.2">2018</tspan></text>
 <text class="lbl" data-lines="1" text-anchor="middle"><tspan x="1536" y="225.1">GPT-3</tspan><tspan class="nt" x="1536" y="241.2">2020 · 175B parameters</tspan></text>
 <text class="lbl" data-lines="1 3" text-anchor="middle"><tspan x="1728" y="221.9" class="b" font-size="15.4">ChatGPT</tspan><tspan class="nt" x="1728" y="238.4">2022 · AI goes mainstream</tspan></text>
@@ -159,19 +158,19 @@ river: -1,2.7 4,2.4 9,2.9 15,2.5 21,2.8 27,2.4 32,2.7 36,2.5 | THE DATA STREAM
 <text class="lbl" data-lines="2" text-anchor="middle"><tspan x="512" y="417.1">LeNet</tspan><tspan class="nt" x="512" y="433.2">1989</tspan></text>
 <text class="lbl" data-lines="2" text-anchor="middle"><tspan x="704" y="415.7" class="b" font-size="15.4">AlexNet</tspan><tspan class="nt" x="704" y="432.2">2012 · the ImageNet moment</tspan></text>
 <text class="lbl" data-lines="2 4" text-anchor="middle"><tspan x="832" y="415.7" class="b">GANs</tspan><tspan class="nt" x="832" y="431.8">2014</tspan></text>
-<text class="lbl" data-lines="2" text-anchor="middle"><tspan x="960" y="417.1">ResNet</tspan><tspan class="nt" x="960" y="433.2">2015</tspan></text>
-<text class="lbl" data-lines="2 3" text-anchor="start"><tspan x="1098.1" y="472.4" class="b" font-size="15.4">AlphaGo</tspan><tspan class="nt" x="1098.1" y="488.9">2016 · move 37</tspan></text>
+<text class="lbl" data-lines="2" text-anchor="middle"><tspan x="1024" y="473.3">ResNet</tspan><tspan class="nt" x="1024" y="489.4">2015</tspan></text>
 <text class="lbl" data-lines="3" text-anchor="middle"><tspan x="512" y="609.1">TD-Gammon</tspan><tspan class="nt" x="512" y="625.2">1992</tspan></text>
-<text class="lbl" data-lines="3" text-anchor="middle"><tspan x="896" y="665.3">DQN</tspan><tspan class="nt" x="896" y="681.4">2013 · Atari from pixels</tspan></text>
-<text class="lbl" data-lines="3" text-anchor="start"><tspan x="1288" y="469">AlphaZero</tspan><tspan class="nt" x="1288" y="485.1">2017</tspan></text>
-<text class="lbl" data-lines="3" text-anchor="start"><tspan x="1544" y="469">RLHF</tspan><tspan class="nt" x="1544" y="485.1">2022 · human feedback</tspan></text>
+<text class="lbl" data-lines="3" text-anchor="middle"><tspan x="960" y="665.3">DQN</tspan><tspan class="nt" x="960" y="681.4">2013 · Atari from pixels</tspan></text>
+<text class="lbl" data-lines="3" text-anchor="middle"><tspan x="1152" y="415.7" class="b" font-size="15.4">AlphaGo</tspan><tspan class="nt" x="1152" y="432.2">2016 · move 37</tspan></text>
+<text class="lbl" data-lines="3" text-anchor="middle"><tspan x="1344" y="417.1">AlphaZero</tspan><tspan class="nt" x="1344" y="433.2">2017</tspan></text>
+<text class="lbl" data-lines="3" text-anchor="middle"><tspan x="1536" y="473.3">RLHF</tspan><tspan class="nt" x="1536" y="489.4">2022 · human feedback</tspan></text>
 <text class="lbl" data-lines="3" text-anchor="middle"><tspan x="1920" y="473.3">o1</tspan><tspan class="nt" x="1920" y="489.4">2024 · thinks before answering</tspan></text>
 <text class="lbl" data-lines="3" text-anchor="middle"><tspan x="2112" y="473.3">DeepSeek-R1</tspan><tspan class="nt" x="2112" y="489.4">2025 · open reasoning</tspan></text>
-<text class="lbl" data-lines="4" text-anchor="middle"><tspan x="1024" y="665.3">StyleGAN</tspan><tspan class="nt" x="1024" y="681.4">2018</tspan></text>
-<text class="lbl" data-lines="4" text-anchor="middle"><tspan x="1216" y="665.3">DDPM</tspan><tspan class="nt" x="1216" y="681.4">2020 · diffusion</tspan></text>
-<text class="lbl" data-lines="4" text-anchor="middle"><tspan x="1408" y="665.3">DALL·E 2</tspan><tspan class="nt" x="1408" y="681.4">2022</tspan></text>
-<text class="lbl" data-lines="4" text-anchor="middle"><tspan x="1600" y="665.3">Stable Diffusion</tspan><tspan class="nt" x="1600" y="681.4">2022</tspan></text>
-<text class="lbl" data-lines="4" text-anchor="middle"><tspan x="1792" y="665.3">Sora</tspan><tspan class="nt" x="1792" y="681.4">2024 · text to video</tspan></text>
+<text class="lbl" data-lines="4" text-anchor="start"><tspan x="1032" y="613.5">StyleGAN</tspan><tspan class="nt" x="1032" y="629.6">2018</tspan></text>
+<text class="lbl" data-lines="4" text-anchor="start"><tspan x="1224" y="613.5">DDPM</tspan><tspan class="nt" x="1224" y="629.6">2020 · diffusion</tspan></text>
+<text class="lbl" data-lines="4" text-anchor="start"><tspan x="1416" y="613.5">DALL·E 2</tspan><tspan class="nt" x="1416" y="629.6">2022</tspan></text>
+<text class="lbl" data-lines="4" text-anchor="start"><tspan x="1608" y="613.5">Stable Diffusion</tspan><tspan class="nt" x="1608" y="629.6">2022</tspan></text>
+<text class="lbl" data-lines="4" text-anchor="start"><tspan x="1800" y="613.5">Sora</tspan><tspan class="nt" x="1800" y="629.6">2024 · text to video</tspan></text>
 </g>
 </g>
 <g class="head">

@@ -149,5 +149,5 @@ footnote: 每条线按推荐学习顺序排列；换乘站是几条路线共同�
 <g class="lgi" data-line="3"><line x1="562.3" y1="673.3" x2="589.8" y2="673.3" stroke="#00A04A" stroke-width="8.5" stroke-linecap="round"/><text class="lg" x="604" y="678.3">应用线</text><text class="lgd" x="604" y="693.6">用模型解决问题</text></g>
 </g>
 <text class="ft" x="54" y="742.8">每条线按推荐学习顺序排列；换乘站是几条路线共同的前置知识。</text>
-<text class="ft" x="1955" y="742.8" text-anchor="end" opacity="0.8">drawn with metro-anything</text>
+<text class="ft" x="1955" y="742.8" text-anchor="end" opacity="0.8">用 metro-anything 绘制</text>
 </svg>

@@ -119,7 +119,9 @@ zone: Core @ 6,3 12,3
 
 - Lines: characters. Stations: scenes or chapters in order. Interchanges: scenes where characters meet.
 - A line ends where the character leaves the story. Use `[major]` for turning points.
-- Great for novels, films, game quests, historical campaigns.
+- A party that travels together (a quest, a band on tour) is a trunk: let each character join it where they join the story, so the bundle grows thicker as the group assembles. Keep the trunk to its turning points, about 8 to 14 stations even for a long book, and show a character's solo episodes as short V-shaped detours below or above the trunk.
+- Where the story fans out at the end (each character's fate), send each line out of the last station in its own direction.
+- Great for novels, films, game quests, historical campaigns. `examples/journey-to-the-west.zh.metro` is a worked example.
 
 ## Comparison or career paths
 

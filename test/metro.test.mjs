@@ -208,3 +208,37 @@ test('two lines that both turn and line up across an interchange are flagged as 
   const ok = compile('## Red [red]\n- A @0,2\n- X @3,2\n- E @6,2\n## Blue [blue]\n- C @1,4\n- X\n- D @5,0\n');
   assert.ok(!ok.diagnostics.some((d) => d.code === 'swap'), 'no swap when a line passes straight through');
 });
+
+test('a line joining a bundle does not block the label sides above and below the station', () => {
+  const src = '## A [red]\n- P @0,3\n- B @3,3 [n]\n- Q @6,3\n## C [blue]\n- P\n- B\n- Q\n## D [green]\n- S @0,6\n- B\n- Q\n';
+  const res = compile(src);
+  assert.ok(!res.diagnostics.some((d) => d.code === 'label'), JSON.stringify(res.diagnostics.filter((d) => d.code === 'label')));
+  assert.equal(res.scene.placed.find((s) => s.name === 'B').label.dir, 'n');
+});
+
+test('Chinese colour words only colour a line when they name a colour line', () => {
+  const red = THEMES.classic.palette.red;
+  // another line already uses red, so a name without a colour word gets a different palette colour
+  const hexOf = (name) => compile(`## Hero [red]\n- A @0,0\n- B @3,0\n## ${name}\n- C @0,3\n- D @3,3\n`).scene.doc.lines[1].hex;
+  assert.equal(hexOf('红线'), red);
+  assert.equal(hexOf('红色线路'), red);
+  assert.notEqual(hexOf('红孩儿'), red);
+  assert.equal(hexOf('Red Line'), red);
+});
+
+test('credit and page buttons follow the map language', () => {
+  const zh = compile('# 西游记\n## 唐僧\n- 长安 @0,0\n- 灵山 @3,0\n');
+  assert.ok(zh.svg.includes('用 metro-anything 绘制'));
+  const html = renderHTML(zh.scene, zh.svg);
+  assert.ok(html.includes('lang="zh-CN"') && html.includes('适应'));
+  const en = compile('# Trip\n## Red\n- A @0,0\n- B @3,0\n');
+  assert.ok(en.svg.includes('drawn with metro-anything'));
+  const forced = compile('# 西游记\nlang: en\n## 唐僧\n- 长安 @0,0\n- 灵山 @3,0\n');
+  assert.ok(forced.svg.includes('drawn with metro-anything'));
+});
+
+test('lines that leave a shared station the same way get a fan-out hint', () => {
+  const res = compile('## A [red]\n- Hub @0,0\n- X @4,0\n## B [blue]\n- Hub\n- Y @6,0\n');
+  const w = res.diagnostics.find((d) => d.code === 'overlap');
+  assert.ok(w && /leave "Hub" in the same direction/.test(w.message), w && w.message);
+});

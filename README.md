@@ -44,8 +44,8 @@ Ask your agent for a subway map of anything. It researches the topic, designs th
 ```
 
 <p align="center">
-  <a href="examples/ai-history.svg"><img src="examples/ai-history.png" alt="The AI Metro: five lines (Symbolic AI, Language Models, Neural Networks, Reinforcement Learning, Generative Media) from the Turing Test in 1950 to agents in 2025, meeting at ELIZA, AlphaGo, Transformer, GANs and ChatGPT, with a river called The Data Stream."></a>
-  <br><sub><a href="examples/ai-history.metro"><code>examples/ai-history.metro</code></a>: 55 lines of text in, the map out. Click for the full-size SVG.</sub>
+  <a href="examples/ai-history.svg"><img src="examples/ai-history.png" alt="The AI Metro: five lines (Symbolic AI, Language Models, Neural Networks, Reinforcement Learning, Generative Media) from the Turing Test in 1950 to agents in 2025, meeting at ELIZA, Transformer, GANs and ChatGPT, with a river called The Data Stream."></a>
+  <br><sub><a href="examples/ai-history.metro"><code>examples/ai-history.metro</code></a>: 54 lines of text in, the map out. Click for the full-size SVG.</sub>
 </p>
 
 ## Quick start
@@ -68,6 +68,12 @@ No API keys, no `npm install`. The renderer is one zero-dependency JavaScript fi
 
 <table>
   <tr>
+    <td colspan="2"><a href="examples/how-metro-works.svg"><img src="examples/how-metro-works.png" alt="How a .metro File Becomes a Picture: the CLI, the playground and the gallery build each enter on their own line, merge into one trunk through compile(), parse(), routing, parallel tracks, label placement and lint() inside a metro-core.mjs zone, then fan out to the HTML page, the live preview and a png.mjs zone that drives headless Chrome."></a></td>
+  </tr>
+  <tr>
+    <td colspan="2"><sub><b>Codebase.</b> An agent read this repository with the skill and traced how a <code>.metro</code> file becomes a picture: three ways in, one shared <code>compile()</code>, a zone per module. <a href="examples/how-metro-works.metro">source</a></sub></td>
+  </tr>
+  <tr>
     <td width="50%"><a href="examples/llm-engineer.svg"><img src="examples/llm-engineer.png" alt="The LLM Engineer Metro: Foundations runs into a Transformers hub, then splits into Training, Serving and Applications lines that rejoin at Production AI."></a></td>
     <td width="50%"><a href="examples/ai-agent.svg"><img src="examples/ai-agent.png" alt="Anatomy of an AI Agent, night theme: a diamond-shaped loop line (Think, Act, Observe, Reflect) with task, tools, memory and subagent lines attached."></a></td>
   </tr>
@@ -82,6 +88,12 @@ No API keys, no `npm install`. The renderer is one zero-dependency JavaScript fi
   <tr>
     <td><sub><b>Story.</b> Romance of the Three Kingdoms (三国演义), Wei, Shu and Wu braided across a century, in the <code>paper</code> theme. <a href="examples/three-kingdoms.zh.metro">source</a></sub></td>
     <td><sub><b>Any language.</b> The same learning path in Chinese (大模型工程师学习地铁图). <a href="examples/llm-engineer.zh.metro">source</a></sub></td>
+  </tr>
+  <tr>
+    <td colspan="2"><a href="examples/internet.svg"><img src="examples/internet.png" alt="The History of the Internet, 1945 to 2022: The Web, Commerce, Networks, Social and Mobile lines meet at Email, the World Wide Web, Netscape, AWS, the iPhone and 5G, with a Dot-com bubble zone around Amazon and the crash."></a></td>
+  </tr>
+  <tr>
+    <td colspan="2"><sub><b>History.</b> The History of the Internet, from the Memex (1945) to ChatGPT: five threads that meet at Email, the Web, Netscape, AWS, the iPhone and 5G. Also drawn by an agent with the skill. <a href="examples/internet.metro">source</a></sub></td>
   </tr>
 </table>
 
@@ -186,7 +198,7 @@ warn  banner.metro:27 "Stories" passes through "History of AI" (6,6) without sto
 5. **Label.** Each label tries eight positions around its station, then further out, and takes the one that touches no line, marker or other label.
 6. **Lint and look.** `check` turns geometry problems into plain-language fixes; the skill tells the agent to render a PNG, look at it and iterate.
 
-Because the agent only writes the `.metro` text, it produces about **10× less text than the SVG it gets back** (9.4× to 14× across the examples), which makes maps faster, cheaper and never syntactically broken.
+Because the agent only writes the `.metro` text, it produces about **10× less text than the SVG it gets back** (9× to 11× across the examples), which makes maps faster, cheaper and never syntactically broken.
 
 ## What it runs
 

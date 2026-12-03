@@ -1,0 +1,56 @@
+# How a .metro File Becomes a Picture
+> metro-anything: three ways in, one shared compile(), three kinds of picture
+
+footnote: Traced from metro.mjs, metro-core.mjs, png.mjs, site/index.html and scripts/build-examples.mjs
+zone: metro-core.mjs @ 6,3 24,3
+zone: png.mjs @ 28,6 31,6
+
+## CLI [red] | metro.mjs: render, check, png
+- map.metro @0,3 | write it, or run metro new
+- metro.mjs @3,3 | parses args, reads the file
+- compile() @6,3 [major] | one call, Node or browser
+- parse() @9,3 | text → lines + stations
+- Route at 45° @12,3 | layout(): bends picked by cost
+- Parallel tracks @15,3 | layout(): fewest crossings
+- Place labels @18,3 | layout(): 8 sides, scored
+- lint() @21,3 | through · overlap · crowded
+- renderSVG() @24,3 [major] | base for .svg, .html and .png
+- renderHTML() @27,3 | zoom · pan · line focus
+- map.html @30,3
++ renderSVG()
+- svgToPng() @28,6 [major] | finds Chrome, Edge or Brave
+- Headless Chrome @31,6 | --screenshot at 2×
+- PNG file @34,6 | map.png · examples/*.png
++ lint()
+- Diagnostics @21,6 | check · live panel · CI gate
+
+## Playground [blue] | site/index.html, live in the browser
+- Editor @0,0 | type or open an example
+- render() @3,0 | 140 ms after typing stops
+- compile()
+- parse()
+- Route at 45°
+- Parallel tracks
+- Place labels
+- lint()
+- renderSVG()
+- Live preview @27,0 | SVG dropped into the page
+- PNG button @30,0 | canvas at 2× pixels
++ lint()
+- Diagnostics
+
+## Gallery build [green] | scripts/build-examples.mjs
+- examples/*.metro @0,6 | the gallery maps
+- build-examples.mjs @3,6 | CI runs it with --check
+- compile()
+- parse()
+- Route at 45°
+- Parallel tracks
+- Place labels
+- lint()
+- renderSVG()
+- svgToPng()
+- Headless Chrome
+- PNG file
++ lint()
+- Diagnostics

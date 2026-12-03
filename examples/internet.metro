@@ -1,0 +1,67 @@
+# The History of the Internet
+> Five threads, from the Memex to ChatGPT · 1945 → 2022
+
+footnote: Time runs left to right, not to scale. Years are first launch, release or publication.
+zone: Dot-com bubble @ 30,2 36,4
+
+## The Web [red] | Linking the world's knowledge
+- Memex @0,3 | 1945 · Vannevar Bush
+- Hypertext @3,3 | 1965 · Ted Nelson
+- Mother of All Demos @6,3 | 1968 · Douglas Engelbart
+- HyperCard @17,3 | 1987 · Apple
+- World Wide Web @21,3 [major] | 1991 · Berners-Lee, CERN
+- Mosaic @24,3 | 1993 · NCSA browser
+- Netscape @27,0 | 1994 · browser; IPO 1995
+- Google @32,0 | 1998 · PageRank search
+- Wikipedia @36,0 | 2001 · anyone can edit
+- Chrome @45,0 | 2008 · Google's browser
+- ChatGPT @51,0 [major] | 2022 · OpenAI chatbot
+
+## Commerce [purple] | The internet goes to market
+- Netscape
+- Amazon @30,3 [se] | 1995 · online bookstore
+- Dot-com Crash @35,3 [s] | 2000 · the bubble bursts
+- @38,3
+- AWS @41,6 | 2006 · cloud for rent
+- @44,3
+- Bitcoin @45,3 | 2009 · genesis block
+
+## Networks [blue] | Protocols and pipes
+- Packet Switching @3,6 | 1964 · Paul Baran, RAND
+- ARPANET @6,6 [major] | 1969 · UCLA to SRI
+- Email @9,6 | 1971 · Ray Tomlinson's @
+- TCP/IP @15,6 [major] | 1983 · ARPANET switches over
+- NSFNET @18,6 | 1986 · university backbone
+- World Wide Web
+- @24,6
+- Commercial Internet @27,6 | 1995 · NSFNET retired
+- Wi-Fi @30,6 | 1997 · IEEE 802.11
+- AWS
+- IPv6 @45,6 | 2012 · World IPv6 Launch
+- 5G @51,12 | 2019 · Korea and US
+
+## Social [green] | People find each other
+- CTSS Mail @3,9 | 1965 · MIT time-sharing
+- @6,9
+- Email
+- BBS @12,9 | 1978 · CBBS, Chicago
+- Usenet @15,9 | 1980 · newsgroups
+- IRC @18,9 | 1988 · live chat rooms
+- GeoCities @27,9 | 1994 · free homepages
+- ICQ @30,9 | 1996 · instant messages
+- Blogger @33,9 | 1999 · blogs for everyone
+- Facebook @38,9 | 2004 · from a Harvard dorm
+- YouTube @40.5,9 | 2005 · "Me at the zoo"
+- iPhone @43,10.5 [major] | 2007 · Apple
+- TikTok @46.5,9 | 2016 · launches as Douyin
+
+## Mobile [orange] | The internet in your pocket
+- Car Phone @0,12 | 1946 · Bell System, St. Louis
+- First Cell Call @9,12 | 1973 · Martin Cooper
+- 1G Network @12,12 | 1979 · NTT, Tokyo
+- First SMS @22,12 | 1992 · "Merry Christmas"
+- i-mode @33,12 | 1999 · NTT Docomo
+- 3G @36,12 | 2001 · first in Japan
+- iPhone
+- App Store @46,12 | 2008 · 500 apps at launch
+- 5G

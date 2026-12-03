@@ -1,0 +1,216 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3501 1174" width="3501" height="1174" role="img" aria-label="The History of the Internet" class="metro-map" data-theme="classic">
+<title>The History of the Internet</title>
+<desc>Five threads, from the Memex to ChatGPT · 1945 → 2022</desc>
+<metadata id="metro-source" data-generator="metro-anything 0.1.0"><![CDATA[# The History of the Internet
+> Five threads, from the Memex to ChatGPT · 1945 → 2022
+
+footnote: Time runs left to right, not to scale. Years are first launch, release or publication.
+zone: Dot-com bubble @ 30,2 36,4
+
+## The Web [red] | Linking the world's knowledge
+- Memex @0,3 | 1945 · Vannevar Bush
+- Hypertext @3,3 | 1965 · Ted Nelson
+- Mother of All Demos @6,3 | 1968 · Douglas Engelbart
+- HyperCard @17,3 | 1987 · Apple
+- World Wide Web @21,3 [major] | 1991 · Berners-Lee, CERN
+- Mosaic @24,3 | 1993 · NCSA browser
+- Netscape @27,0 | 1994 · browser; IPO 1995
+- Google @32,0 | 1998 · PageRank search
+- Wikipedia @36,0 | 2001 · anyone can edit
+- Chrome @45,0 | 2008 · Google's browser
+- ChatGPT @51,0 [major] | 2022 · OpenAI chatbot
+
+## Commerce [purple] | The internet goes to market
+- Netscape
+- Amazon @30,3 [se] | 1995 · online bookstore
+- Dot-com Crash @35,3 [s] | 2000 · the bubble bursts
+- @38,3
+- AWS @41,6 | 2006 · cloud for rent
+- @44,3
+- Bitcoin @45,3 | 2009 · genesis block
+
+## Networks [blue] | Protocols and pipes
+- Packet Switching @3,6 | 1964 · Paul Baran, RAND
+- ARPANET @6,6 [major] | 1969 · UCLA to SRI
+- Email @9,6 | 1971 · Ray Tomlinson's @
+- TCP/IP @15,6 [major] | 1983 · ARPANET switches over
+- NSFNET @18,6 | 1986 · university backbone
+- World Wide Web
+- @24,6
+- Commercial Internet @27,6 | 1995 · NSFNET retired
+- Wi-Fi @30,6 | 1997 · IEEE 802.11
+- AWS
+- IPv6 @45,6 | 2012 · World IPv6 Launch
+- 5G @51,12 | 2019 · Korea and US
+
+## Social [green] | People find each other
+- CTSS Mail @3,9 | 1965 · MIT time-sharing
+- @6,9
+- Email
+- BBS @12,9 | 1978 · CBBS, Chicago
+- Usenet @15,9 | 1980 · newsgroups
+- IRC @18,9 | 1988 · live chat rooms
+- GeoCities @27,9 | 1994 · free homepages
+- ICQ @30,9 | 1996 · instant messages
+- Blogger @33,9 | 1999 · blogs for everyone
+- Facebook @38,9 | 2004 · from a Harvard dorm
+- YouTube @40.5,9 | 2005 · "Me at the zoo"
+- iPhone @43,10.5 [major] | 2007 · Apple
+- TikTok @46.5,9 | 2016 · launches as Douyin
+
+## Mobile [orange] | The internet in your pocket
+- Car Phone @0,12 | 1946 · Bell System, St. Louis
+- First Cell Call @9,12 | 1973 · Martin Cooper
+- 1G Network @12,12 | 1979 · NTT, Tokyo
+- First SMS @22,12 | 1992 · "Merry Christmas"
+- i-mode @33,12 | 1999 · NTT Docomo
+- 3G @36,12 | 2001 · first in Japan
+- iPhone
+- App Store @46,12 | 2008 · 500 apps at launch
+- 5G
+]]></metadata>
+<style>
+.metro-map text{font-family:"Helvetica Neue", Helvetica, Arial, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", "Noto Sans SC", sans-serif;}
+.metro-map .lbl{font-size:14px;font-weight:500;fill:#1B1B1F;paint-order:stroke;stroke:#FFFFFF;stroke-width:3.9px;stroke-linejoin:round;}
+.metro-map .lbl .b{font-weight:700;}
+.metro-map .lbl .nt{font-size:11px;font-weight:400;fill:#6F7079;}
+.metro-map .ttl{font-family:"Helvetica Neue", Helvetica, Arial, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", "Noto Sans SC", sans-serif;font-size:33px;font-weight:700;fill:#1B1B1F;letter-spacing:-0.01em;}
+.metro-map .sub{font-size:16px;fill:#6F7079;}
+.metro-map .lg{font-size:14px;font-weight:600;fill:#1B1B1F;}
+.metro-map .lgd{font-size:11px;fill:#6F7079;}
+.metro-map .zn{font-size:10.9px;font-weight:700;letter-spacing:0.08em;fill:#8A8C94;}
+.metro-map .rv{font-size:12.6px;font-style:italic;fill:#6A97BC;letter-spacing:0.12em;}
+.metro-map .ft{font-size:11px;fill:#6F7079;}
+.metro-map .ln,.metro-map .cs{fill:none;stroke-linecap:round;stroke-linejoin:round;}
+</style>
+<rect width="3501" height="1174" fill="#FFFFFF"/>
+<g transform="translate(127.4,205.8)">
+<g class="zones">
+<rect x="1884.8" y="92.8" width="454.4" height="198.4" rx="17.9" fill="#F3F4F6"/>
+<text class="zn" x="1896.8" y="113.7">DOT-COM BUBBLE</text>
+</g>
+<g class="lines">
+<g class="line" data-line="0"><title>The Web · Linking the world's knowledge</title>
+<path class="cs" d="M0,192 L192,192 L384,192 L1088,192 L1344,192 L1529.2,192 A16.4 16.4 0 0 0 1540.8,187.2 L1723.2,4.8 A16.4 16.4 0 0 1 1734.8,0 L2048,0 L2304,0 L2880,0 L3264,0" stroke="#FFFFFF" stroke-width="12.8"/>
+<path class="ln" d="M0,192 L192,192 L384,192 L1088,192 L1344,192 L1529.2,192 A16.4 16.4 0 0 0 1540.8,187.2 L1723.2,4.8 A16.4 16.4 0 0 1 1734.8,0 L2048,0 L2304,0 L2880,0 L3264,0" stroke="#E1251B" stroke-width="8.5"/>
+</g>
+<g class="line" data-line="1"><title>Commerce · The internet goes to market</title>
+<path class="cs" d="M1728,0 L1915.2,187.2 A16.4 16.4 0 0 0 1926.8,192 L2240,192 L2420.1,192 A28.8 28.8 0 0 1 2440.4,200.4 L2619.2,379.2 A6.8 6.8 0 0 0 2628.8,379.2 L2807.6,200.4 A28.8 28.8 0 0 1 2827.9,192 L2880,192" stroke="#FFFFFF" stroke-width="12.8"/>
+<path class="ln" d="M1728,0 L1915.2,187.2 A16.4 16.4 0 0 0 1926.8,192 L2240,192 L2420.1,192 A28.8 28.8 0 0 1 2440.4,200.4 L2619.2,379.2 A6.8 6.8 0 0 0 2628.8,379.2 L2807.6,200.4 A28.8 28.8 0 0 1 2827.9,192 L2880,192" stroke="#8A3FA8" stroke-width="8.5"/>
+</g>
+<g class="line" data-line="2"><title>Networks · Protocols and pipes</title>
+<path class="cs" d="M192,384 L384,384 L576,384 L960,384 L1145.2,384 A16.4 16.4 0 0 0 1156.8,379.2 L1339.2,196.8 A6.8 6.8 0 0 1 1348.8,196.8 L1527.6,375.6 A28.8 28.8 0 0 0 1547.9,384 L1728,384 L1920,384 L2624,384 L2873.2,384 A16.4 16.4 0 0 1 2884.8,388.8 L3264,768" stroke="#FFFFFF" stroke-width="12.8"/>
+<path class="ln" d="M192,384 L384,384 L576,384 L960,384 L1145.2,384 A16.4 16.4 0 0 0 1156.8,379.2 L1339.2,196.8 A6.8 6.8 0 0 1 1348.8,196.8 L1527.6,375.6 A28.8 28.8 0 0 0 1547.9,384 L1728,384 L1920,384 L2624,384 L2873.2,384 A16.4 16.4 0 0 1 2884.8,388.8 L3264,768" stroke="#0F62C9" stroke-width="8.5"/>
+</g>
+<g class="line" data-line="3"><title>Social · People find each other</title>
+<path class="cs" d="M192,576 L372.1,576 A28.8 28.8 0 0 0 392.4,567.6 L571.2,388.8 A6.8 6.8 0 0 1 580.8,388.8 L763.2,571.2 A16.4 16.4 0 0 0 774.8,576 L960,576 L1152,576 L1728,576 L1920,576 L2112,576 L2432,576 L2592,576 L2644.1,576 A28.8 28.8 0 0 1 2664.4,584.4 L2747.2,667.2 A6.8 6.8 0 0 0 2756.8,667.2 L2839.6,584.4 A28.8 28.8 0 0 1 2859.9,576 L2976,576" stroke="#FFFFFF" stroke-width="12.8"/>
+<path class="ln" d="M192,576 L372.1,576 A28.8 28.8 0 0 0 392.4,567.6 L571.2,388.8 A6.8 6.8 0 0 1 580.8,388.8 L763.2,571.2 A16.4 16.4 0 0 0 774.8,576 L960,576 L1152,576 L1728,576 L1920,576 L2112,576 L2432,576 L2592,576 L2644.1,576 A28.8 28.8 0 0 1 2664.4,584.4 L2747.2,667.2 A6.8 6.8 0 0 0 2756.8,667.2 L2839.6,584.4 A28.8 28.8 0 0 1 2859.9,576 L2976,576" stroke="#00A04A" stroke-width="8.5"/>
+</g>
+<g class="line" data-line="4"><title>Mobile · The internet in your pocket</title>
+<path class="cs" d="M0,768 L576,768 L768,768 L1408,768 L2112,768 L2304,768 L2468.1,768 A28.8 28.8 0 0 0 2488.4,759.6 L2567.6,680.4 A28.8 28.8 0 0 1 2587.9,672 L2752,672 L2836.1,672 A28.8 28.8 0 0 1 2856.4,680.4 L2939.2,763.2 A16.4 16.4 0 0 0 2950.8,768 L3264,768" stroke="#FFFFFF" stroke-width="12.8"/>
+<path class="ln" d="M0,768 L576,768 L768,768 L1408,768 L2112,768 L2304,768 L2468.1,768 A28.8 28.8 0 0 0 2488.4,759.6 L2567.6,680.4 A28.8 28.8 0 0 1 2587.9,672 L2752,672 L2836.1,672 A28.8 28.8 0 0 1 2856.4,680.4 L2939.2,763.2 A16.4 16.4 0 0 0 2950.8,768 L3264,768" stroke="#F08A00" stroke-width="8.5"/>
+</g>
+</g>
+<g class="stations">
+<circle class="stn" data-lines="0" cx="0" cy="192" r="5.4" fill="#FFFFFF" stroke="#E1251B" stroke-width="3.6"><title>Memex · 1945 · Vannevar Bush</title></circle>
+<circle class="stn" data-lines="0" cx="192" cy="192" r="5.4" fill="#FFFFFF" stroke="#E1251B" stroke-width="3.6"><title>Hypertext · 1965 · Ted Nelson</title></circle>
+<circle class="stn" data-lines="0" cx="384" cy="192" r="5.4" fill="#FFFFFF" stroke="#E1251B" stroke-width="3.6"><title>Mother of All Demos · 1968 · Douglas Engelbart</title></circle>
+<circle class="stn" data-lines="0" cx="1088" cy="192" r="5.4" fill="#FFFFFF" stroke="#E1251B" stroke-width="3.6"><title>HyperCard · 1987 · Apple</title></circle>
+<circle class="stn" data-lines="0 2" cx="1344" cy="192" r="8.6" fill="#FFFFFF" stroke="#1B1B1F" stroke-width="3.1"><title>World Wide Web · 1991 · Berners-Lee, CERN</title></circle>
+<circle class="stn" data-lines="0" cx="1536" cy="192" r="5.4" fill="#FFFFFF" stroke="#E1251B" stroke-width="3.6"><title>Mosaic · 1993 · NCSA browser</title></circle>
+<circle class="stn" data-lines="0 1" cx="1728" cy="0" r="7.1" fill="#FFFFFF" stroke="#1B1B1F" stroke-width="3.1"><title>Netscape · 1994 · browser; IPO 1995</title></circle>
+<circle class="stn" data-lines="0" cx="2048" cy="0" r="5.4" fill="#FFFFFF" stroke="#E1251B" stroke-width="3.6"><title>Google · 1998 · PageRank search</title></circle>
+<circle class="stn" data-lines="0" cx="2304" cy="0" r="5.4" fill="#FFFFFF" stroke="#E1251B" stroke-width="3.6"><title>Wikipedia · 2001 · anyone can edit</title></circle>
+<circle class="stn" data-lines="0" cx="2880" cy="0" r="5.4" fill="#FFFFFF" stroke="#E1251B" stroke-width="3.6"><title>Chrome · 2008 · Google's browser</title></circle>
+<circle class="stn" data-lines="0" cx="3264" cy="0" r="6.5" fill="#FFFFFF" stroke="#E1251B" stroke-width="3.6"><title>ChatGPT · 2022 · OpenAI chatbot</title></circle>
+<circle class="stn" data-lines="1" cx="1920" cy="192" r="5.4" fill="#FFFFFF" stroke="#8A3FA8" stroke-width="3.6"><title>Amazon · 1995 · online bookstore</title></circle>
+<circle class="stn" data-lines="1" cx="2240" cy="192" r="5.4" fill="#FFFFFF" stroke="#8A3FA8" stroke-width="3.6"><title>Dot-com Crash · 2000 · the bubble bursts</title></circle>
+<circle class="stn" data-lines="1 2" cx="2624" cy="384" r="7.1" fill="#FFFFFF" stroke="#1B1B1F" stroke-width="3.1"><title>AWS · 2006 · cloud for rent</title></circle>
+<circle class="stn" data-lines="1" cx="2880" cy="192" r="5.4" fill="#FFFFFF" stroke="#8A3FA8" stroke-width="3.6"><title>Bitcoin · 2009 · genesis block</title></circle>
+<circle class="stn" data-lines="2" cx="192" cy="384" r="5.4" fill="#FFFFFF" stroke="#0F62C9" stroke-width="3.6"><title>Packet Switching · 1964 · Paul Baran, RAND</title></circle>
+<circle class="stn" data-lines="2" cx="384" cy="384" r="6.5" fill="#FFFFFF" stroke="#0F62C9" stroke-width="3.6"><title>ARPANET · 1969 · UCLA to SRI</title></circle>
+<circle class="stn" data-lines="2 3" cx="576" cy="384" r="7.1" fill="#FFFFFF" stroke="#1B1B1F" stroke-width="3.1"><title>Email · 1971 · Ray Tomlinson's @</title></circle>
+<circle class="stn" data-lines="2" cx="960" cy="384" r="6.5" fill="#FFFFFF" stroke="#0F62C9" stroke-width="3.6"><title>TCP/IP · 1983 · ARPANET switches over</title></circle>
+<circle class="stn" data-lines="2" cx="1152" cy="384" r="5.4" fill="#FFFFFF" stroke="#0F62C9" stroke-width="3.6"><title>NSFNET · 1986 · university backbone</title></circle>
+<circle class="stn" data-lines="2" cx="1728" cy="384" r="5.4" fill="#FFFFFF" stroke="#0F62C9" stroke-width="3.6"><title>Commercial Internet · 1995 · NSFNET retired</title></circle>
+<circle class="stn" data-lines="2" cx="1920" cy="384" r="5.4" fill="#FFFFFF" stroke="#0F62C9" stroke-width="3.6"><title>Wi-Fi · 1997 · IEEE 802.11</title></circle>
+<circle class="stn" data-lines="2" cx="2880" cy="384" r="5.4" fill="#FFFFFF" stroke="#0F62C9" stroke-width="3.6"><title>IPv6 · 2012 · World IPv6 Launch</title></circle>
+<circle class="stn" data-lines="2 4" cx="3264" cy="768" r="7.1" fill="#FFFFFF" stroke="#1B1B1F" stroke-width="3.1"><title>5G · 2019 · Korea and US</title></circle>
+<circle class="stn" data-lines="3" cx="192" cy="576" r="5.4" fill="#FFFFFF" stroke="#00A04A" stroke-width="3.6"><title>CTSS Mail · 1965 · MIT time-sharing</title></circle>
+<circle class="stn" data-lines="3" cx="768" cy="576" r="5.4" fill="#FFFFFF" stroke="#00A04A" stroke-width="3.6"><title>BBS · 1978 · CBBS, Chicago</title></circle>
+<circle class="stn" data-lines="3" cx="960" cy="576" r="5.4" fill="#FFFFFF" stroke="#00A04A" stroke-width="3.6"><title>Usenet · 1980 · newsgroups</title></circle>
+<circle class="stn" data-lines="3" cx="1152" cy="576" r="5.4" fill="#FFFFFF" stroke="#00A04A" stroke-width="3.6"><title>IRC · 1988 · live chat rooms</title></circle>
+<circle class="stn" data-lines="3" cx="1728" cy="576" r="5.4" fill="#FFFFFF" stroke="#00A04A" stroke-width="3.6"><title>GeoCities · 1994 · free homepages</title></circle>
+<circle class="stn" data-lines="3" cx="1920" cy="576" r="5.4" fill="#FFFFFF" stroke="#00A04A" stroke-width="3.6"><title>ICQ · 1996 · instant messages</title></circle>
+<circle class="stn" data-lines="3" cx="2112" cy="576" r="5.4" fill="#FFFFFF" stroke="#00A04A" stroke-width="3.6"><title>Blogger · 1999 · blogs for everyone</title></circle>
+<circle class="stn" data-lines="3" cx="2432" cy="576" r="5.4" fill="#FFFFFF" stroke="#00A04A" stroke-width="3.6"><title>Facebook · 2004 · from a Harvard dorm</title></circle>
+<circle class="stn" data-lines="3" cx="2592" cy="576" r="5.4" fill="#FFFFFF" stroke="#00A04A" stroke-width="3.6"><title>YouTube · 2005 · &quot;Me at the zoo&quot;</title></circle>
+<circle class="stn" data-lines="3 4" cx="2752" cy="672" r="8.6" fill="#FFFFFF" stroke="#1B1B1F" stroke-width="3.1"><title>iPhone · 2007 · Apple</title></circle>
+<circle class="stn" data-lines="3" cx="2976" cy="576" r="5.4" fill="#FFFFFF" stroke="#00A04A" stroke-width="3.6"><title>TikTok · 2016 · launches as Douyin</title></circle>
+<circle class="stn" data-lines="4" cx="0" cy="768" r="5.4" fill="#FFFFFF" stroke="#F08A00" stroke-width="3.6"><title>Car Phone · 1946 · Bell System, St. Louis</title></circle>
+<circle class="stn" data-lines="4" cx="576" cy="768" r="5.4" fill="#FFFFFF" stroke="#F08A00" stroke-width="3.6"><title>First Cell Call · 1973 · Martin Cooper</title></circle>
+<circle class="stn" data-lines="4" cx="768" cy="768" r="5.4" fill="#FFFFFF" stroke="#F08A00" stroke-width="3.6"><title>1G Network · 1979 · NTT, Tokyo</title></circle>
+<circle class="stn" data-lines="4" cx="1408" cy="768" r="5.4" fill="#FFFFFF" stroke="#F08A00" stroke-width="3.6"><title>First SMS · 1992 · &quot;Merry Christmas&quot;</title></circle>
+<circle class="stn" data-lines="4" cx="2112" cy="768" r="5.4" fill="#FFFFFF" stroke="#F08A00" stroke-width="3.6"><title>i-mode · 1999 · NTT Docomo</title></circle>
+<circle class="stn" data-lines="4" cx="2304" cy="768" r="5.4" fill="#FFFFFF" stroke="#F08A00" stroke-width="3.6"><title>3G · 2001 · first in Japan</title></circle>
+<circle class="stn" data-lines="4" cx="2944" cy="768" r="5.4" fill="#FFFFFF" stroke="#F08A00" stroke-width="3.6"><title>App Store · 2008 · 500 apps at launch</title></circle>
+</g>
+<g class="labels">
+<text class="lbl" data-lines="0" text-anchor="middle"><tspan x="0" y="161.1">Memex</tspan><tspan class="nt" x="0" y="177.2">1945 · Vannevar Bush</tspan></text>
+<text class="lbl" data-lines="0" text-anchor="middle"><tspan x="192" y="161.1">Hypertext</tspan><tspan class="nt" x="192" y="177.2">1965 · Ted Nelson</tspan></text>
+<text class="lbl" data-lines="0" text-anchor="middle"><tspan x="384" y="161.1">Mother of All Demos</tspan><tspan class="nt" x="384" y="177.2">1968 · Douglas Engelbart</tspan></text>
+<text class="lbl" data-lines="0" text-anchor="middle"><tspan x="1088" y="161.1">HyperCard</tspan><tspan class="nt" x="1088" y="177.2">1987 · Apple</tspan></text>
+<text class="lbl" data-lines="0 2" text-anchor="middle"><tspan x="1344" y="157.9" class="b" font-size="15.4">World Wide Web</tspan><tspan class="nt" x="1344" y="174.4">1991 · Berners-Lee, CERN</tspan></text>
+<text class="lbl" data-lines="0" text-anchor="middle"><tspan x="1536" y="217.3">Mosaic</tspan><tspan class="nt" x="1536" y="233.4">1993 · NCSA browser</tspan></text>
+<text class="lbl" data-lines="0 1" text-anchor="middle"><tspan x="1728" y="-32.3" class="b">Netscape</tspan><tspan class="nt" x="1728" y="-16.2">1994 · browser; IPO 1995</tspan></text>
+<text class="lbl" data-lines="0" text-anchor="middle"><tspan x="2048" y="-30.9">Google</tspan><tspan class="nt" x="2048" y="-14.8">1998 · PageRank search</tspan></text>
+<text class="lbl" data-lines="0" text-anchor="middle"><tspan x="2304" y="-30.9">Wikipedia</tspan><tspan class="nt" x="2304" y="-14.8">2001 · anyone can edit</tspan></text>
+<text class="lbl" data-lines="0" text-anchor="middle"><tspan x="2880" y="-30.9">Chrome</tspan><tspan class="nt" x="2880" y="-14.8">2008 · Google's browser</tspan></text>
+<text class="lbl" data-lines="0" text-anchor="middle"><tspan x="3264" y="-32.3" class="b" font-size="15.4">ChatGPT</tspan><tspan class="nt" x="3264" y="-15.8">2022 · OpenAI chatbot</tspan></text>
+<text class="lbl" data-lines="1" text-anchor="start"><tspan x="1928" y="213">Amazon</tspan><tspan class="nt" x="1928" y="229.1">1995 · online bookstore</tspan></text>
+<text class="lbl" data-lines="1" text-anchor="middle"><tspan x="2240" y="217.3">Dot-com Crash</tspan><tspan class="nt" x="2240" y="233.4">2000 · the bubble bursts</tspan></text>
+<text class="lbl" data-lines="1 2" text-anchor="middle"><tspan x="2624" y="410.8" class="b">AWS</tspan><tspan class="nt" x="2624" y="426.9">2006 · cloud for rent</tspan></text>
+<text class="lbl" data-lines="1" text-anchor="middle"><tspan x="2880" y="217.3">Bitcoin</tspan><tspan class="nt" x="2880" y="233.4">2009 · genesis block</tspan></text>
+<text class="lbl" data-lines="2" text-anchor="middle"><tspan x="192" y="353.1">Packet Switching</tspan><tspan class="nt" x="192" y="369.2">1964 · Paul Baran, RAND</tspan></text>
+<text class="lbl" data-lines="2" text-anchor="middle"><tspan x="384" y="351.7" class="b" font-size="15.4">ARPANET</tspan><tspan class="nt" x="384" y="368.2">1969 · UCLA to SRI</tspan></text>
+<text class="lbl" data-lines="2 3" text-anchor="middle"><tspan x="576" y="351.7" class="b">Email</tspan><tspan class="nt" x="576" y="367.8">1971 · Ray Tomlinson's @</tspan></text>
+<text class="lbl" data-lines="2" text-anchor="middle"><tspan x="960" y="351.7" class="b" font-size="15.4">TCP/IP</tspan><tspan class="nt" x="960" y="368.2">1983 · ARPANET switches over</tspan></text>
+<text class="lbl" data-lines="2" text-anchor="middle"><tspan x="1152" y="409.3">NSFNET</tspan><tspan class="nt" x="1152" y="425.4">1986 · university backbone</tspan></text>
+<text class="lbl" data-lines="2" text-anchor="middle"><tspan x="1728" y="353.1">Commercial Internet</tspan><tspan class="nt" x="1728" y="369.2">1995 · NSFNET retired</tspan></text>
+<text class="lbl" data-lines="2" text-anchor="middle"><tspan x="1920" y="353.1">Wi-Fi</tspan><tspan class="nt" x="1920" y="369.2">1997 · IEEE 802.11</tspan></text>
+<text class="lbl" data-lines="2" text-anchor="middle"><tspan x="2880" y="353.1">IPv6</tspan><tspan class="nt" x="2880" y="369.2">2012 · World IPv6 Launch</tspan></text>
+<text class="lbl" data-lines="2 4" text-anchor="middle"><tspan x="3264" y="794.8" class="b">5G</tspan><tspan class="nt" x="3264" y="810.9">2019 · Korea and US</tspan></text>
+<text class="lbl" data-lines="3" text-anchor="middle"><tspan x="192" y="545.1">CTSS Mail</tspan><tspan class="nt" x="192" y="561.2">1965 · MIT time-sharing</tspan></text>
+<text class="lbl" data-lines="3" text-anchor="middle"><tspan x="768" y="601.3">BBS</tspan><tspan class="nt" x="768" y="617.4">1978 · CBBS, Chicago</tspan></text>
+<text class="lbl" data-lines="3" text-anchor="middle"><tspan x="960" y="601.3">Usenet</tspan><tspan class="nt" x="960" y="617.4">1980 · newsgroups</tspan></text>
+<text class="lbl" data-lines="3" text-anchor="middle"><tspan x="1152" y="601.3">IRC</tspan><tspan class="nt" x="1152" y="617.4">1988 · live chat rooms</tspan></text>
+<text class="lbl" data-lines="3" text-anchor="middle"><tspan x="1728" y="601.3">GeoCities</tspan><tspan class="nt" x="1728" y="617.4">1994 · free homepages</tspan></text>
+<text class="lbl" data-lines="3" text-anchor="middle"><tspan x="1920" y="601.3">ICQ</tspan><tspan class="nt" x="1920" y="617.4">1996 · instant messages</tspan></text>
+<text class="lbl" data-lines="3" text-anchor="middle"><tspan x="2112" y="601.3">Blogger</tspan><tspan class="nt" x="2112" y="617.4">1999 · blogs for everyone</tspan></text>
+<text class="lbl" data-lines="3" text-anchor="middle"><tspan x="2432" y="601.3">Facebook</tspan><tspan class="nt" x="2432" y="617.4">2004 · from a Harvard dorm</tspan></text>
+<text class="lbl" data-lines="3" text-anchor="middle"><tspan x="2592" y="601.3">YouTube</tspan><tspan class="nt" x="2592" y="617.4">2005 · &quot;Me at the zoo&quot;</tspan></text>
+<text class="lbl" data-lines="3 4" text-anchor="middle"><tspan x="2752" y="701.5" class="b" font-size="15.4">iPhone</tspan><tspan class="nt" x="2752" y="718">2007 · Apple</tspan></text>
+<text class="lbl" data-lines="3" text-anchor="middle"><tspan x="2976" y="601.3">TikTok</tspan><tspan class="nt" x="2976" y="617.4">2016 · launches as Douyin</tspan></text>
+<text class="lbl" data-lines="4" text-anchor="middle"><tspan x="0" y="737.1">Car Phone</tspan><tspan class="nt" x="0" y="753.2">1946 · Bell System, St. Louis</tspan></text>
+<text class="lbl" data-lines="4" text-anchor="middle"><tspan x="576" y="737.1">First Cell Call</tspan><tspan class="nt" x="576" y="753.2">1973 · Martin Cooper</tspan></text>
+<text class="lbl" data-lines="4" text-anchor="middle"><tspan x="768" y="737.1">1G Network</tspan><tspan class="nt" x="768" y="753.2">1979 · NTT, Tokyo</tspan></text>
+<text class="lbl" data-lines="4" text-anchor="middle"><tspan x="1408" y="737.1">First SMS</tspan><tspan class="nt" x="1408" y="753.2">1992 · &quot;Merry Christmas&quot;</tspan></text>
+<text class="lbl" data-lines="4" text-anchor="middle"><tspan x="2112" y="737.1">i-mode</tspan><tspan class="nt" x="2112" y="753.2">1999 · NTT Docomo</tspan></text>
+<text class="lbl" data-lines="4" text-anchor="middle"><tspan x="2304" y="737.1">3G</tspan><tspan class="nt" x="2304" y="753.2">2001 · first in Japan</tspan></text>
+<text class="lbl" data-lines="4" text-anchor="middle"><tspan x="2944" y="793.3">App Store</tspan><tspan class="nt" x="2944" y="809.4">2008 · 500 apps at launch</tspan></text>
+</g>
+</g>
+<g class="head">
+<text class="ttl" x="54" y="85.4">The History of the Internet</text>
+<text class="sub" x="54" y="119.4">Five threads, from the Memex to ChatGPT · 1945 → 2022</text>
+</g>
+<g class="legend">
+<g class="lgi" data-line="0"><line x1="58.3" y1="1065.8" x2="85.8" y2="1065.8" stroke="#E1251B" stroke-width="8.5" stroke-linecap="round"/><text class="lg" x="100" y="1070.8">The Web</text><text class="lgd" x="100" y="1086.2">Linking the world's knowledge</text></g>
+<g class="lgi" data-line="1"><line x1="291.7" y1="1065.8" x2="319.2" y2="1065.8" stroke="#8A3FA8" stroke-width="8.5" stroke-linecap="round"/><text class="lg" x="333.4" y="1070.8">Commerce</text><text class="lgd" x="333.4" y="1086.2">The internet goes to market</text></g>
+<g class="lgi" data-line="2"><line x1="511.4" y1="1065.8" x2="538.9" y2="1065.8" stroke="#0F62C9" stroke-width="8.5" stroke-linecap="round"/><text class="lg" x="553.1" y="1070.8">Networks</text><text class="lgd" x="553.1" y="1086.2">Protocols and pipes</text></g>
+<g class="lgi" data-line="3"><line x1="690.4" y1="1065.8" x2="717.9" y2="1065.8" stroke="#00A04A" stroke-width="8.5" stroke-linecap="round"/><text class="lg" x="732.1" y="1070.8">Social</text><text class="lgd" x="732.1" y="1086.2">People find each other</text></g>
+<g class="lgi" data-line="4"><line x1="882.5" y1="1065.8" x2="910" y2="1065.8" stroke="#F08A00" stroke-width="8.5" stroke-linecap="round"/><text class="lg" x="924.2" y="1070.8">Mobile</text><text class="lgd" x="924.2" y="1086.2">The internet in your pocket</text></g>
+</g>
+<text class="ft" x="54" y="1135.3">Time runs left to right, not to scale. Years are first launch, release or publication.</text>
+<text class="ft" x="3447" y="1135.3" text-anchor="end" opacity="0.8">drawn with metro-anything</text>
+</svg>

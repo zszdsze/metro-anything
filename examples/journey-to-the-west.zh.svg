@@ -1,0 +1,238 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3232 1070" width="3232" height="1070" role="img" aria-label="西游记 · 取经线路图" class="metro-map" data-theme="classic">
+<title>西游记 · 取经线路图</title>
+<desc>人物是线路，相遇处是换乘站：观音东来点化四徒，师徒五人西行取经
+东土长安 → 西天灵山，十万八千里，九九八十一难</desc>
+<metadata id="metro-source" data-generator="metro-anything 0.1.0"><![CDATA[# 西游记 · 取经线路图
+> 人物是线路，相遇处是换乘站：观音东来点化四徒，师徒五人西行取经
+> 东土长安 → 西天灵山，十万八千里，九九八十一难
+
+footnote: 据吴承恩《西游记》百回本整理 · 回数为大致范围 · 示意图，不按比例
+
+## 唐僧 [red] | 金蝉子转世
+- 金山寺 @-5,10 | 江流儿 · 自幼出家
+- @-1,6
+- 长安 @0,6 [major] | 第13回 · 贞观十三年西行
+- 五行山 @3,6 | 被压五百年 · 第14回获救
+- 鹰愁涧 @6,6 | 第15回 · 收白龙马
+- 高老庄 @9,6 | 第19回 · 收八戒
+- 流沙河 @12,6 [major] | 第22回 · 收沙僧
+- 五庄观 @14.5,6 | 第24–26回 · 人参果
+- 白虎岭 @17,6 | 第27回 · 三打白骨精
+- 宝象国 @21,6 | 第28–31回 · 黄袍怪
+- 火云洞 @23.5,6 | 第40–42回 · 红孩儿
+- 车迟国 @26,6 | 第44–46回 · 斗法三仙
+- 通天河 @28.5,6 | 第47–49回 · 鱼篮观音
+- 女儿国 @31,6 | 第53–54回 · 西梁女国
+- 火焰山 @35,6 [major] | 第59–61回 · 三调芭蕉扇
+- 狮驼岭 @37.5,6 | 第74–77回 · 狮驼三魔
+- 灵山 @40,6 [major] | 第98–100回 · 取经成正果
+- 旃檀功德佛 @40,3
+
+## 孙悟空 [yellow] | 齐天大圣
+- 花果山 @-4.5,0 | 第1回 · 石猴出世
+- 方寸山 @-2,0 | 第1–2回 · 拜师学艺
+- 东海龙宫 @0.5,0 | 第3回 · 取金箍棒
+- 蟠桃会 @3,0 [major] | 三徒皆在此闯祸
+- 八卦炉 @3,3 | 第7回 · 炼出火眼金睛
+- 五行山
+- 鹰愁涧
+- 高老庄
+- 流沙河
+- 五庄观
+- 白虎岭
+- 水帘洞 @19,8 | 第28回 · 被逐回山
+- 宝象国
+- 火云洞
+- 车迟国
+- 通天河
+- 女儿国
+- 落伽山 @33,8 | 第56–58回 · 真假美猴王
+- 火焰山
+- 狮驼岭
+- 灵山
+- 斗战胜佛 @42.5,3.5
+
+## 猪八戒 [pink] | 天蓬元帅
+- 蟠桃会
+- 福陵山 @6,3 | 第8回 · 投错猪胎
+- 高老庄
+- 流沙河
+- 五庄观
+- 白虎岭
+- 宝象国
+- 火云洞
+- 车迟国
+- 通天河
+- 女儿国
+- 火焰山
+- 狮驼岭
+- 灵山
+- 净坛使者 @43,6
+
+## 沙僧 [brown] | 卷帘大将
+- 蟠桃会
+- @12,0
+- 流沙河
+- 五庄观
+- 白虎岭
+- 宝象国
+- 火云洞
+- 车迟国
+- 通天河
+- 女儿国
+- 火焰山
+- 狮驼岭
+- 灵山
+- 金身罗汉 @42.5,8.5
+
+## 白龙马 [teal] | 西海龙王之子
+- 西海龙宫 @2,10 | 第8回 · 纵火烧明珠
+- 鹰愁涧
+- 高老庄
+- 流沙河
+- 五庄观
+- 白虎岭
+- 宝象国
+- 火云洞
+- 车迟国
+- 通天河
+- 女儿国
+- 火焰山
+- 狮驼岭
+- 灵山
+- 八部天龙马 @40,9
+
+## 观音菩萨 [purple] | 第8回 · 奉旨东行寻取经人
+- 灵山
+- @36,2
+- @16,2
+- 流沙河
+- @9,3
+- 福陵山
+- 鹰愁涧
+- 五行山
+- 长安
+]]></metadata>
+<style>
+.metro-map text{font-family:"Helvetica Neue", Helvetica, Arial, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", "Noto Sans SC", sans-serif;}
+.metro-map .lbl{font-size:14px;font-weight:500;fill:#1B1B1F;paint-order:stroke;stroke:#FFFFFF;stroke-width:3.9px;stroke-linejoin:round;}
+.metro-map .lbl .b{font-weight:700;}
+.metro-map .lbl .nt{font-size:11px;font-weight:400;fill:#6F7079;}
+.metro-map .ttl{font-family:"Helvetica Neue", Helvetica, Arial, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", "Noto Sans SC", sans-serif;font-size:33px;font-weight:700;fill:#1B1B1F;letter-spacing:-0.01em;}
+.metro-map .sub{font-size:16px;fill:#6F7079;}
+.metro-map .lg{font-size:14px;font-weight:600;fill:#1B1B1F;}
+.metro-map .lgd{font-size:11px;fill:#6F7079;}
+.metro-map .zn{font-size:10.9px;font-weight:700;letter-spacing:0.08em;fill:#8A8C94;}
+.metro-map .rv{font-size:12.6px;font-style:italic;fill:#6A97BC;letter-spacing:0.12em;}
+.metro-map .ft{font-size:11px;fill:#6F7079;}
+.metro-map .ln,.metro-map .cs{fill:none;stroke-linecap:round;stroke-linejoin:round;}
+</style>
+<rect width="3232" height="1070" fill="#FFFFFF"/>
+<g transform="translate(417.1,230.8)">
+<g class="lines">
+<g class="line" data-line="0"><title>唐僧 · 金蝉子转世</title>
+<path class="cs" d="M-320,640 L-73.5,393.5 A32.3 32.3 0 0 1 -50.6,384 L0,384 L0,378.5 L192,378.5 L192,373 L384,373 L576,373 L576,367.4 L768,367.4 L768,361.9 L928,361.9 L1088,361.9 L1088,367.4 L1344,367.4 L1344,361.9 L1504,361.9 L1664,361.9 L1824,361.9 L1984,361.9 L1984,367.4 L2240,367.4 L2240,361.9 L2400,361.9 L2553.2,361.9 A6.8 6.8 0 0 0 2560,355.1 L2560,192" stroke="#FFFFFF" stroke-width="12.8"/>
+<path class="ln" d="M-320,640 L-73.5,393.5 A32.3 32.3 0 0 1 -50.6,384 L0,384 L0,378.5 L192,378.5 L192,373 L384,373 L576,373 L576,367.4 L768,367.4 L768,361.9 L928,361.9 L1088,361.9 L1088,367.4 L1344,367.4 L1344,361.9 L1504,361.9 L1664,361.9 L1824,361.9 L1984,361.9 L1984,367.4 L2240,367.4 L2240,361.9 L2400,361.9 L2553.2,361.9 A6.8 6.8 0 0 0 2560,355.1 L2560,192" stroke="#E1251B" stroke-width="8.5"/>
+</g>
+<g class="line" data-line="1"><title>孙悟空 · 齐天大圣</title>
+<path class="cs" d="M-288,0 L-128,0 L32,0 L185.2,0 A6.8 6.8 0 0 1 192,6.8 L192,192 L192,377.2 A6.8 6.8 0 0 0 198.8,384 L384,384 L576,384 L576,378.5 L768,378.5 L768,373 L928,373 L1070.2,373 A16.4 16.4 0 0 1 1081.8,377.8 L1211.2,507.2 A6.8 6.8 0 0 0 1220.8,507.2 L1350.2,377.8 A16.4 16.4 0 0 1 1361.9,373 L1504,373 L1664,373 L1824,373 L1966.2,373 A16.4 16.4 0 0 1 1977.8,377.8 L2107.2,507.2 A6.8 6.8 0 0 0 2116.8,507.2 L2246.2,377.8 A16.4 16.4 0 0 1 2257.9,373 L2400,373 L2564.3,373 A16.4 16.4 0 0 0 2575.9,368.1 L2720,224" stroke="#FFFFFF" stroke-width="12.8"/>
+<path class="ln" d="M-288,0 L-128,0 L32,0 L185.2,0 A6.8 6.8 0 0 1 192,6.8 L192,192 L192,377.2 A6.8 6.8 0 0 0 198.8,384 L384,384 L576,384 L576,378.5 L768,378.5 L768,373 L928,373 L1070.2,373 A16.4 16.4 0 0 1 1081.8,377.8 L1211.2,507.2 A6.8 6.8 0 0 0 1220.8,507.2 L1350.2,377.8 A16.4 16.4 0 0 1 1361.9,373 L1504,373 L1664,373 L1824,373 L1966.2,373 A16.4 16.4 0 0 1 1977.8,377.8 L2107.2,507.2 A6.8 6.8 0 0 0 2116.8,507.2 L2246.2,377.8 A16.4 16.4 0 0 1 2257.9,373 L2400,373 L2564.3,373 A16.4 16.4 0 0 0 2575.9,368.1 L2720,224" stroke="#F2BA00" stroke-width="8.5"/>
+</g>
+<g class="line" data-line="2"><title>猪八戒 · 天蓬元帅</title>
+<path class="cs" d="M192,0 L384,192 L576.7,384.7 A16.4 16.4 0 0 0 588.3,389.5 L768,389.5 L768,384 L928,384 L1088,384 L1088,378.5 L1344,378.5 L1344,384 L1504,384 L1664,384 L1824,384 L1984,384 L1984,378.5 L2240,378.5 L2240,384 L2400,384 L2560,384 L2752,384" stroke="#FFFFFF" stroke-width="12.8"/>
+<path class="ln" d="M192,0 L384,192 L576.7,384.7 A16.4 16.4 0 0 0 588.3,389.5 L768,389.5 L768,384 L928,384 L1088,384 L1088,378.5 L1344,378.5 L1344,384 L1504,384 L1664,384 L1824,384 L1984,384 L1984,378.5 L2240,378.5 L2240,384 L2400,384 L2560,384 L2752,384" stroke="#E0569B" stroke-width="8.5"/>
+</g>
+<g class="line" data-line="3"><title>沙僧 · 卷帘大将</title>
+<path class="cs" d="M192,0 L735.7,0 A32.3 32.3 0 0 1 768,32.3 L768,388.3 A6.8 6.8 0 0 0 774.8,395.1 L928,395.1 L1088,395.1 L1088,389.5 L1344,389.5 L1344,395.1 L1504,395.1 L1664,395.1 L1824,395.1 L1984,395.1 L1984,389.5 L2240,389.5 L2240,395.1 L2400,395.1 L2564.3,395.1 A16.4 16.4 0 0 1 2575.9,399.9 L2720,544" stroke="#FFFFFF" stroke-width="12.8"/>
+<path class="ln" d="M192,0 L735.7,0 A32.3 32.3 0 0 1 768,32.3 L768,388.3 A6.8 6.8 0 0 0 774.8,395.1 L928,395.1 L1088,395.1 L1088,389.5 L1344,389.5 L1344,395.1 L1504,395.1 L1664,395.1 L1824,395.1 L1984,395.1 L1984,389.5 L2240,389.5 L2240,395.1 L2400,395.1 L2564.3,395.1 A16.4 16.4 0 0 1 2575.9,399.9 L2720,544" stroke="#8E5A2B" stroke-width="8.5"/>
+</g>
+<g class="line" data-line="4"><title>白龙马 · 西海龙王之子</title>
+<path class="cs" d="M128,640 L368.1,399.9 A16.4 16.4 0 0 1 379.8,395.1 L576,395.1 L576,400.6 L768,400.6 L768,406.1 L928,406.1 L1088,406.1 L1088,400.6 L1344,400.6 L1344,406.1 L1504,406.1 L1664,406.1 L1824,406.1 L1984,406.1 L1984,400.6 L2240,400.6 L2240,406.1 L2400,406.1 L2553.2,406.1 A6.8 6.8 0 0 1 2560,412.9 L2560,576" stroke="#FFFFFF" stroke-width="12.8"/>
+<path class="ln" d="M128,640 L368.1,399.9 A16.4 16.4 0 0 1 379.8,395.1 L576,395.1 L576,400.6 L768,400.6 L768,406.1 L928,406.1 L1088,406.1 L1088,400.6 L1344,400.6 L1344,406.1 L1504,406.1 L1664,406.1 L1824,406.1 L1984,406.1 L1984,400.6 L2240,400.6 L2240,406.1 L2400,406.1 L2553.2,406.1 A6.8 6.8 0 0 1 2560,412.9 L2560,576" stroke="#009C9A" stroke-width="8.5"/>
+</g>
+<g class="line" data-line="5"><title>观音菩萨 · 第8回 · 奉旨东行寻取经人</title>
+<path class="cs" d="M2560,384 L2313.5,137.5 A32.3 32.3 0 0 0 2290.6,128 L1037.4,128 A32.3 32.3 0 0 0 1014.5,137.5 L772.8,379.2 A6.8 6.8 0 0 1 763.2,379.2 L585.5,201.5 A32.3 32.3 0 0 0 562.6,192 L390.8,192 A6.8 6.8 0 0 0 384,198.8 L384,388.3 A6.8 6.8 0 0 1 377.2,395.1 L192,395.1 L192,389.5 L0,389.5" stroke="#FFFFFF" stroke-width="12.8"/>
+<path class="ln" d="M2560,384 L2313.5,137.5 A32.3 32.3 0 0 0 2290.6,128 L1037.4,128 A32.3 32.3 0 0 0 1014.5,137.5 L772.8,379.2 A6.8 6.8 0 0 1 763.2,379.2 L585.5,201.5 A32.3 32.3 0 0 0 562.6,192 L390.8,192 A6.8 6.8 0 0 0 384,198.8 L384,388.3 A6.8 6.8 0 0 1 377.2,395.1 L192,395.1 L192,389.5 L0,389.5" stroke="#8A3FA8" stroke-width="8.5"/>
+</g>
+</g>
+<g class="stations">
+<circle class="stn" data-lines="0" cx="-320" cy="640" r="5.4" fill="#FFFFFF" stroke="#E1251B" stroke-width="3.6"><title>金山寺 · 江流儿 · 自幼出家</title></circle>
+<path class="stn" data-lines="0 5" d="M-8.6,378.5 L-8.6,389.5 A8.6 8.6 0 0 0 8.6,389.5 L8.6,378.5 A8.6 8.6 0 0 0 -8.6,378.5 Z" fill="#FFFFFF" stroke="#1B1B1F" stroke-width="3.1"><title>长安 · 第13回 · 贞观十三年西行</title></path>
+<path class="stn" data-lines="0 1 5" d="M184.9,373 L184.9,395.1 A7.1 7.1 0 0 0 199.1,395.1 L199.1,373 A7.1 7.1 0 0 0 184.9,373 Z" fill="#FFFFFF" stroke="#1B1B1F" stroke-width="3.1"><title>五行山 · 被压五百年 · 第14回获救</title></path>
+<circle class="stn" data-lines="0 1 4 5" cx="381.2" cy="386.8" r="21.2" fill="#FFFFFF" stroke="#1B1B1F" stroke-width="3.1"><title>鹰愁涧 · 第15回 · 收白龙马</title></circle>
+<circle class="stn" data-lines="0 1 2 4" cx="576.8" cy="384" r="23.7" fill="#FFFFFF" stroke="#1B1B1F" stroke-width="3.1"><title>高老庄 · 第19回 · 收八戒</title></circle>
+<path class="stn" data-lines="0 1 2 3 4 5" d="M759.4,361.9 L759.4,406.1 A8.6 8.6 0 0 0 776.6,406.1 L776.6,361.9 A8.6 8.6 0 0 0 759.4,361.9 Z" fill="#FFFFFF" stroke="#1B1B1F" stroke-width="3.1"><title>流沙河 · 第22回 · 收沙僧</title></path>
+<path class="stn" data-lines="0 1 2 3 4" d="M920.9,361.9 L920.9,406.1 A7.1 7.1 0 0 0 935.1,406.1 L935.1,361.9 A7.1 7.1 0 0 0 920.9,361.9 Z" fill="#FFFFFF" stroke="#1B1B1F" stroke-width="3.1"><title>五庄观 · 第24–26回 · 人参果</title></path>
+<circle class="stn" data-lines="0 1 2 3 4" cx="1086.8" cy="384" r="29.3" fill="#FFFFFF" stroke="#1B1B1F" stroke-width="3.1"><title>白虎岭 · 第27回 · 三打白骨精</title></circle>
+<circle class="stn" data-lines="0 1 2 3 4" cx="1345.2" cy="384" r="29.3" fill="#FFFFFF" stroke="#1B1B1F" stroke-width="3.1"><title>宝象国 · 第28–31回 · 黄袍怪</title></circle>
+<path class="stn" data-lines="0 1 2 3 4" d="M1496.9,361.9 L1496.9,406.1 A7.1 7.1 0 0 0 1511.1,406.1 L1511.1,361.9 A7.1 7.1 0 0 0 1496.9,361.9 Z" fill="#FFFFFF" stroke="#1B1B1F" stroke-width="3.1"><title>火云洞 · 第40–42回 · 红孩儿</title></path>
+<path class="stn" data-lines="0 1 2 3 4" d="M1656.9,361.9 L1656.9,406.1 A7.1 7.1 0 0 0 1671.1,406.1 L1671.1,361.9 A7.1 7.1 0 0 0 1656.9,361.9 Z" fill="#FFFFFF" stroke="#1B1B1F" stroke-width="3.1"><title>车迟国 · 第44–46回 · 斗法三仙</title></path>
+<path class="stn" data-lines="0 1 2 3 4" d="M1816.9,361.9 L1816.9,406.1 A7.1 7.1 0 0 0 1831.1,406.1 L1831.1,361.9 A7.1 7.1 0 0 0 1816.9,361.9 Z" fill="#FFFFFF" stroke="#1B1B1F" stroke-width="3.1"><title>通天河 · 第47–49回 · 鱼篮观音</title></path>
+<circle class="stn" data-lines="0 1 2 3 4" cx="1982.8" cy="384" r="29.3" fill="#FFFFFF" stroke="#1B1B1F" stroke-width="3.1"><title>女儿国 · 第53–54回 · 西梁女国</title></circle>
+<circle class="stn" data-lines="0 1 2 3 4" cx="2241.2" cy="384" r="30.7" fill="#FFFFFF" stroke="#1B1B1F" stroke-width="3.1"><title>火焰山 · 第59–61回 · 三调芭蕉扇</title></circle>
+<path class="stn" data-lines="0 1 2 3 4" d="M2392.9,361.9 L2392.9,406.1 A7.1 7.1 0 0 0 2407.1,406.1 L2407.1,361.9 A7.1 7.1 0 0 0 2392.9,361.9 Z" fill="#FFFFFF" stroke="#1B1B1F" stroke-width="3.1"><title>狮驼岭 · 第74–77回 · 狮驼三魔</title></path>
+<circle class="stn" data-lines="0 1 2 3 4 5" cx="2563.7" cy="384" r="31" fill="#FFFFFF" stroke="#1B1B1F" stroke-width="3.1"><title>灵山 · 第98–100回 · 取经成正果</title></circle>
+<circle class="stn" data-lines="0" cx="2560" cy="192" r="5.4" fill="#FFFFFF" stroke="#E1251B" stroke-width="3.6"><title>旃檀功德佛</title></circle>
+<circle class="stn" data-lines="1" cx="-288" cy="0" r="5.4" fill="#FFFFFF" stroke="#F2BA00" stroke-width="3.6"><title>花果山 · 第1回 · 石猴出世</title></circle>
+<circle class="stn" data-lines="1" cx="-128" cy="0" r="5.4" fill="#FFFFFF" stroke="#F2BA00" stroke-width="3.6"><title>方寸山 · 第1–2回 · 拜师学艺</title></circle>
+<circle class="stn" data-lines="1" cx="32" cy="0" r="5.4" fill="#FFFFFF" stroke="#F2BA00" stroke-width="3.6"><title>东海龙宫 · 第3回 · 取金箍棒</title></circle>
+<circle class="stn" data-lines="1 2 3" cx="192" cy="0" r="8.6" fill="#FFFFFF" stroke="#1B1B1F" stroke-width="3.1"><title>蟠桃会 · 三徒皆在此闯祸</title></circle>
+<circle class="stn" data-lines="1" cx="192" cy="192" r="5.4" fill="#FFFFFF" stroke="#F2BA00" stroke-width="3.6"><title>八卦炉 · 第7回 · 炼出火眼金睛</title></circle>
+<circle class="stn" data-lines="1" cx="1216" cy="512" r="5.4" fill="#FFFFFF" stroke="#F2BA00" stroke-width="3.6"><title>水帘洞 · 第28回 · 被逐回山</title></circle>
+<circle class="stn" data-lines="1" cx="2112" cy="512" r="5.4" fill="#FFFFFF" stroke="#F2BA00" stroke-width="3.6"><title>落伽山 · 第56–58回 · 真假美猴王</title></circle>
+<circle class="stn" data-lines="1" cx="2720" cy="224" r="5.4" fill="#FFFFFF" stroke="#F2BA00" stroke-width="3.6"><title>斗战胜佛</title></circle>
+<circle class="stn" data-lines="2 5" cx="384" cy="192" r="7.1" fill="#FFFFFF" stroke="#1B1B1F" stroke-width="3.1"><title>福陵山 · 第8回 · 投错猪胎</title></circle>
+<circle class="stn" data-lines="2" cx="2752" cy="384" r="5.4" fill="#FFFFFF" stroke="#E0569B" stroke-width="3.6"><title>净坛使者</title></circle>
+<circle class="stn" data-lines="3" cx="2720" cy="544" r="5.4" fill="#FFFFFF" stroke="#8E5A2B" stroke-width="3.6"><title>金身罗汉</title></circle>
+<circle class="stn" data-lines="4" cx="128" cy="640" r="5.4" fill="#FFFFFF" stroke="#009C9A" stroke-width="3.6"><title>西海龙宫 · 第8回 · 纵火烧明珠</title></circle>
+<circle class="stn" data-lines="4" cx="2560" cy="576" r="5.4" fill="#FFFFFF" stroke="#009C9A" stroke-width="3.6"><title>八部天龙马</title></circle>
+</g>
+<g class="labels">
+<text class="lbl" data-lines="0" text-anchor="middle"><tspan x="-320" y="665.3">金山寺</tspan><tspan class="nt" x="-320" y="681.4">江流儿 · 自幼出家</tspan></text>
+<text class="lbl" data-lines="0 5" text-anchor="middle"><tspan x="0" y="344.4" class="b" font-size="15.4">长安</tspan><tspan class="nt" x="0" y="360.8">第13回 · 贞观十三年西行</tspan></text>
+<text class="lbl" data-lines="0 1 5" text-anchor="middle"><tspan x="192" y="421.8" class="b">五行山</tspan><tspan class="nt" x="192" y="437.9">被压五百年 · 第14回获救</tspan></text>
+<text class="lbl" data-lines="0 1 4 5" text-anchor="start"><tspan x="400.4" y="349" class="b">鹰愁涧</tspan><tspan class="nt" x="400.4" y="365.1">第15回 · 收白龙马</tspan></text>
+<text class="lbl" data-lines="0 1 2 4" text-anchor="middle"><tspan x="576.8" y="427.4" class="b">高老庄</tspan><tspan class="nt" x="576.8" y="443.5">第19回 · 收八戒</tspan></text>
+<text class="lbl" data-lines="0 1 2 3 4 5" text-anchor="middle"><tspan x="768" y="435.6" class="b" font-size="15.4">流沙河</tspan><tspan class="nt" x="768" y="452.1">第22回 · 收沙僧</tspan></text>
+<text class="lbl" data-lines="0 1 2 3 4" text-anchor="middle"><tspan x="928" y="432.9" class="b">五庄观</tspan><tspan class="nt" x="928" y="449">第24–26回 · 人参果</tspan></text>
+<text class="lbl" data-lines="0 1 2 3 4" text-anchor="middle"><tspan x="1086.8" y="329.6" class="b">白虎岭</tspan><tspan class="nt" x="1086.8" y="345.7">第27回 · 三打白骨精</tspan></text>
+<text class="lbl" data-lines="0 1 2 3 4" text-anchor="middle"><tspan x="1345.2" y="329.6" class="b">宝象国</tspan><tspan class="nt" x="1345.2" y="345.7">第28–31回 · 黄袍怪</tspan></text>
+<text class="lbl" data-lines="0 1 2 3 4" text-anchor="middle"><tspan x="1504" y="329.6" class="b">火云洞</tspan><tspan class="nt" x="1504" y="345.7">第40–42回 · 红孩儿</tspan></text>
+<text class="lbl" data-lines="0 1 2 3 4" text-anchor="middle"><tspan x="1664" y="329.6" class="b">车迟国</tspan><tspan class="nt" x="1664" y="345.7">第44–46回 · 斗法三仙</tspan></text>
+<text class="lbl" data-lines="0 1 2 3 4" text-anchor="middle"><tspan x="1824" y="329.6" class="b">通天河</tspan><tspan class="nt" x="1824" y="345.7">第47–49回 · 鱼篮观音</tspan></text>
+<text class="lbl" data-lines="0 1 2 3 4" text-anchor="middle"><tspan x="1982.8" y="329.6" class="b">女儿国</tspan><tspan class="nt" x="1982.8" y="345.7">第53–54回 · 西梁女国</tspan></text>
+<text class="lbl" data-lines="0 1 2 3 4" text-anchor="middle"><tspan x="2241.2" y="327.8" class="b" font-size="15.4">火焰山</tspan><tspan class="nt" x="2241.2" y="344.2">第59–61回 · 三调芭蕉扇</tspan></text>
+<text class="lbl" data-lines="0 1 2 3 4" text-anchor="middle"><tspan x="2400" y="329.6" class="b">狮驼岭</tspan><tspan class="nt" x="2400" y="345.7">第74–77回 · 狮驼三魔</tspan></text>
+<text class="lbl" data-lines="0 1 2 3 4 5" text-anchor="end"><tspan x="2530.5" y="431.5" class="b" font-size="15.4">灵山</tspan><tspan class="nt" x="2530.5" y="447.9">第98–100回 · 取经成正果</tspan></text>
+<text class="lbl" data-lines="0" text-anchor="end"><tspan x="2552" y="213">旃檀功德佛</tspan></text>
+<text class="lbl" data-lines="1" text-anchor="middle"><tspan x="-288" y="-30.9">花果山</tspan><tspan class="nt" x="-288" y="-14.8">第1回 · 石猴出世</tspan></text>
+<text class="lbl" data-lines="1" text-anchor="middle"><tspan x="-128" y="-30.9">方寸山</tspan><tspan class="nt" x="-128" y="-14.8">第1–2回 · 拜师学艺</tspan></text>
+<text class="lbl" data-lines="1" text-anchor="middle"><tspan x="32" y="-30.9">东海龙宫</tspan><tspan class="nt" x="32" y="-14.8">第3回 · 取金箍棒</tspan></text>
+<text class="lbl" data-lines="1 2 3" text-anchor="middle"><tspan x="192" y="-34.1" class="b" font-size="15.4">蟠桃会</tspan><tspan class="nt" x="192" y="-17.6">三徒皆在此闯祸</tspan></text>
+<text class="lbl" data-lines="1" text-anchor="start"><tspan x="204.3" y="189.2">八卦炉</tspan><tspan class="nt" x="204.3" y="205.3">第7回 · 炼出火眼金睛</tspan></text>
+<text class="lbl" data-lines="1" text-anchor="middle"><tspan x="1216" y="537.3">水帘洞</tspan><tspan class="nt" x="1216" y="553.4">第28回 · 被逐回山</tspan></text>
+<text class="lbl" data-lines="1" text-anchor="middle"><tspan x="2112" y="537.3">落伽山</tspan><tspan class="nt" x="2112" y="553.4">第56–58回 · 真假美猴王</tspan></text>
+<text class="lbl" data-lines="1" text-anchor="middle"><tspan x="2720" y="207.9">斗战胜佛</tspan></text>
+<text class="lbl" data-lines="2 5" text-anchor="start"><tspan x="393" y="164.4" class="b">福陵山</tspan><tspan class="nt" x="393" y="180.5">第8回 · 投错猪胎</tspan></text>
+<text class="lbl" data-lines="2" text-anchor="end"><tspan x="2744" y="405">净坛使者</tspan></text>
+<text class="lbl" data-lines="3" text-anchor="end"><tspan x="2712" y="565">金身罗汉</tspan></text>
+<text class="lbl" data-lines="4" text-anchor="middle"><tspan x="128" y="665.3">西海龙宫</tspan><tspan class="nt" x="128" y="681.4">第8回 · 纵火烧明珠</tspan></text>
+<text class="lbl" data-lines="4" text-anchor="end"><tspan x="2552" y="597">八部天龙马</tspan></text>
+</g>
+</g>
+<g class="head">
+<text class="ttl" x="54" y="85.4">西游记 · 取经线路图</text>
+<text class="sub" x="54" y="119.4">人物是线路，相遇处是换乘站：观音东来点化四徒，师徒五人西行取经</text>
+<text class="sub" x="54" y="142.6">东土长安 → 西天灵山，十万八千里，九九八十一难</text>
+</g>
+<g class="legend">
+<g class="lgi" data-line="0"><line x1="58.3" y1="961.3" x2="85.8" y2="961.3" stroke="#E1251B" stroke-width="8.5" stroke-linecap="round"/><text class="lg" x="100" y="966.4">唐僧</text><text class="lgd" x="100" y="981.7">金蝉子转世</text></g>
+<g class="lgi" data-line="1"><line x1="193.3" y1="961.3" x2="220.8" y2="961.3" stroke="#F2BA00" stroke-width="8.5" stroke-linecap="round"/><text class="lg" x="235" y="966.4">孙悟空</text><text class="lgd" x="235" y="981.7">齐天大圣</text></g>
+<g class="lgi" data-line="2"><line x1="318.2" y1="961.3" x2="345.7" y2="961.3" stroke="#E0569B" stroke-width="8.5" stroke-linecap="round"/><text class="lg" x="359.9" y="966.4">猪八戒</text><text class="lgd" x="359.9" y="981.7">天蓬元帅</text></g>
+<g class="lgi" data-line="3"><line x1="443.1" y1="961.3" x2="470.6" y2="961.3" stroke="#8E5A2B" stroke-width="8.5" stroke-linecap="round"/><text class="lg" x="484.9" y="966.4">沙僧</text><text class="lgd" x="484.9" y="981.7">卷帘大将</text></g>
+<g class="lgi" data-line="4"><line x1="567.1" y1="961.3" x2="594.6" y2="961.3" stroke="#009C9A" stroke-width="8.5" stroke-linecap="round"/><text class="lg" x="608.9" y="966.4">白龙马</text><text class="lgd" x="608.9" y="981.7">西海龙王之子</text></g>
+<g class="lgi" data-line="5"><line x1="713.1" y1="961.3" x2="740.6" y2="961.3" stroke="#8A3FA8" stroke-width="8.5" stroke-linecap="round"/><text class="lg" x="754.9" y="966.4">观音菩萨</text><text class="lgd" x="754.9" y="981.7">第8回 · 奉旨东行寻取经人</text></g>
+</g>
+<text class="ft" x="54" y="1030.9">据吴承恩《西游记》百回本整理 · 回数为大致范围 · 示意图，不按比例</text>
+<text class="ft" x="3178" y="1030.9" text-anchor="end" opacity="0.8">用 metro-anything 绘制</text>
+</svg>

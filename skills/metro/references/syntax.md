@@ -16,7 +16,8 @@ A `.metro` file is plain text that also reads as Markdown. One statement per lin
 | --- | --- | --- |
 | `theme` | `classic` (white), `night` (dark), `paper` (cream, serif title). Aliases: light, dark, vintage. | `classic` |
 | `legend` | `auto`, `none` | `auto` |
-| `credit` | `on`, `off` (the small "drawn with metro-anything" in the corner) | `on` |
+| `credit` | `on`, `off` (the small "drawn with metro-anything" in the corner, "用 metro-anything 绘制" on a Chinese map) | `on` |
+| `lang` | `en`, `zh`: the language of the credit and of the HTML page's hint and buttons. Detected from the map's words when left out. | auto |
 | `footnote` | Any text, shown in small print at the bottom left. | none |
 | `grid` | Pixels per grid unit, 30 to 200. Line width and text scale with it. | `64` |
 | `line-width` | Override the line thickness in pixels. | grid × 0.13 |
@@ -34,7 +35,7 @@ Unknown keys produce a warning and are ignored.
 
 - Everything before `|` is the name (shown in the legend and on hover). The description after `|` appears under the name in the legend.
 - Colour: a hex code (`#E1251B`, `#0F6`) or one of the palette names in brackets: `[red] [blue] [green] [orange] [purple] [teal] [pink] [brown] [navy] [lime] [yellow] [grey]`. Palette names adapt to the theme (night uses brighter versions). Hex codes that match the classic palette adapt too.
-- No colour: a colour word in the name is used (`Blue Line`, `红线`, `绿线`), otherwise the next unused palette colour.
+- No colour: a colour word in the name is used, otherwise the next unused palette colour. English colour words count anywhere in the name (`Blue Line`); Chinese ones only as a colour line (`红线`, `蓝色线路`) or a name that is just the colour (`绿`), so names such as `红孩儿` or `金山寺` keep their palette colour.
 - `[dashed]` draws the whole line dashed (a line under construction).
 
 ## Stations
@@ -47,7 +48,7 @@ Unknown keys produce a warning and are ignored.
 - Names are matched case-insensitively with whitespace collapsed, so `Machine Learning` and `machine  learning` are the same station.
 - `\n` in a name breaks the label onto two lines. The first appearance of the name decides how it is displayed.
 - The note after `|` is drawn small under the label. Good for years, numbers, one-line context. `\n` breaks a note onto two lines, which makes a label narrower.
-- Options can go in brackets anywhere after the name or bare after the coordinates:
+- Options can go in brackets anywhere after the name or bare after the coordinates, and several can share one bracket: `[major nw]`.
   - label side: `n`, `s`, `e`, `w`, `ne`, `nw`, `se`, `sw` (also `up`, `down`, `left`, `right`, `above`, `below`, `^`, `v`, `<`, `>`)
   - `major` (or `!`): bold, slightly larger label and marker
   - `planned` (or `?`, `future`): dashed marker; track to and from it is dashed

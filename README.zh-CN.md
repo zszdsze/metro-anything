@@ -69,18 +69,32 @@ npx skills add zszdsze/metro-anything
 
 <table>
   <tr>
-    <td colspan="2"><a href="examples/three-kingdoms.zh.svg"><img src="examples/three-kingdoms.zh.png" alt="三国演义地铁线路图：魏、蜀、吴三条线在讨伐董卓、赤壁之战处交织成辫状，长江从下方流过，复古纸张主题。"></a></td>
+    <td colspan="2"><a href="examples/journey-to-the-west.zh.svg"><img src="examples/journey-to-the-west.zh.png" alt="西游记取经线路图：唐僧、孙悟空、猪八戒、沙僧、白龙马五条线在五行山、鹰愁涧、高老庄、流沙河依次汇入取经主线，观音菩萨的紫线从灵山东行点化四徒，灵山之后五线散开，各成正果。"></a></td>
   </tr>
   <tr>
-    <td colspan="2"><sub><b>故事线。</b>三国演义 · 地铁线路图：魏蜀吴三线在「讨伐董卓」「赤壁之战」交织，长江横贯，<code>paper</code> 复古主题。<a href="examples/three-kingdoms.zh.metro">源文件</a></sub></td>
+    <td colspan="2"><sub><b>故事线。</b>西游记 · 取经线路图：师徒五人各是一条线，在五行山、鹰愁涧、高老庄、流沙河依次汇入取经主线，越走越粗；悟空两次被逐是主线下方的小弯；到了灵山五线散开，各成正果。由 agent 用这个 skill 画出。<a href="examples/journey-to-the-west.zh.metro">源文件</a></sub></td>
   </tr>
   <tr>
     <td width="50%"><a href="examples/ai-history.svg"><img src="examples/ai-history.png" alt="The AI Metro：人工智能 75 年史。"></a></td>
     <td width="50%"><a href="examples/ai-agent.svg"><img src="examples/ai-agent.png" alt="AI 智能体解剖图，深色主题，菱形环线。"></a></td>
   </tr>
   <tr>
-    <td><sub><b>历史时间线。</b>The AI Metro：从图灵测试到智能体，五条线在 ELIZA、AlphaGo、Transformer、ChatGPT 交汇。<a href="examples/ai-history.metro">源文件</a></sub></td>
+    <td><sub><b>历史时间线。</b>The AI Metro：从图灵测试到智能体，五条线在 ELIZA、Transformer、GANs、ChatGPT 交汇。<a href="examples/ai-history.metro">源文件</a></sub></td>
     <td><sub><b>系统架构。</b>AI 智能体的解剖图，菱形环线（思考 → 行动 → 观察 → 反思），<code>night</code> 深色主题。<a href="examples/ai-agent.metro">源文件</a></sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="examples/how-metro-works.svg"><img src="examples/how-metro-works.png" alt="代码库地图：CLI、在线试玩、作品集构建三个入口汇入同一条 compile() 主干，再分流到 HTML、实时预览和 PNG 导出。"></a></td>
+    <td width="50%"><a href="examples/internet.svg"><img src="examples/internet.png" alt="互联网简史地铁图：网页、商业、网络、社交、移动五条线在电子邮件、万维网、Netscape、AWS、iPhone、5G 交汇。"></a></td>
+  </tr>
+  <tr>
+    <td><sub><b>代码库。</b>agent 用这个 skill 读完本仓库，画出 <code>.metro</code> 文件变成图片的全过程：三个入口，共用一个 <code>compile()</code>，每个模块一个区域。<a href="examples/how-metro-works.metro">源文件</a></sub></td>
+    <td><sub><b>历史时间线。</b>互联网简史，从 Memex（1945）到 ChatGPT：五条线在电子邮件、万维网、Netscape、AWS、iPhone、5G 交汇。同样由 agent 用 skill 画出。<a href="examples/internet.metro">源文件</a></sub></td>
+  </tr>
+  <tr>
+    <td colspan="2"><a href="examples/three-kingdoms.zh.svg"><img src="examples/three-kingdoms.zh.png" alt="三国演义地铁线路图：魏、蜀、吴三条线在讨伐董卓、赤壁之战处交织成辫状，长江从下方流过，复古纸张主题。"></a></td>
+  </tr>
+  <tr>
+    <td colspan="2"><sub><b>故事线。</b>三国演义 · 地铁线路图：魏蜀吴三线在「讨伐董卓」「赤壁之战」交织，长江横贯，<code>paper</code> 复古主题。<a href="examples/three-kingdoms.zh.metro">源文件</a></sub></td>
   </tr>
 </table>
 
@@ -179,7 +193,7 @@ metro themes
 5. **标注**：每个站名尝试周围 8 个方位，不行再往外推，选一个不碰线路、车站和其他站名的位置。
 6. **检查并观察**：`check` 把几何问题翻译成人话；skill 会让 agent 渲染 PNG、亲眼看图、反复修改。
 
-因为 agent 只需要写 `.metro` 文本，它写的内容只有最终 SVG 的约 **十分之一**（示例中为 9.4 到 14 倍），所以画图更快、更省 token，而且永远不会写出坏掉的 SVG。
+因为 agent 只需要写 `.metro` 文本，它写的内容只有最终 SVG 的约 **十分之一**（示例中为 9 到 11 倍），所以画图更快、更省 token，而且永远不会写出坏掉的 SVG。
 
 ## 它会运行什么
 

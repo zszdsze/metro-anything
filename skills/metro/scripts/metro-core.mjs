@@ -59,6 +59,30 @@ const cross = (a, b) => a[0] * b[1] - a[1] * b[0];
 const len = (a) => Math.hypot(a[0], a[1]);
 const dist = (a, b) => Math.hypot(a[0] - b[0], a[1] - b[1]);
 const unit = (a) => { const l = len(a); return l < 1e-12 ? [0, 0] : [a[0] / l, a[1] / l]; };
+// Direction in which the polyline vs leaves vertex i (step -1: backwards, +1: forwards): the direction of the
+// first segment that reaches outside(p). Jogs hidden under an interchange marker (a bundle re-centring when a
+// line joins or leaves it) are skipped that way. Returns null if the polyline never gets outside.
+function exitDir(vs, i, step, outside) {
+  let prev = vs[i].p;
+  for (let j = i + step; j >= 0 && j < vs.length; j += step) {
+    const q = vs[j].p;
+    if (outside(q)) {
+      const d = [q[0] - prev[0], q[1] - prev[1]];
+      return Math.hypot(d[0], d[1]) > 1e-6 ? unit(d) : null;
+    }
+    prev = q;
+  }
+  return null;
+}
+// outside(p) test for exitDir: clear of the station's marker and at least `min` px from the line's own vertex.
+function outsideMarker(mk, from, min) {
+  return (q) => {
+    if (Math.hypot(q[0] - from[0], q[1] - from[1]) <= min) return false;
+    if (!mk) return true;
+    const d = mk.type === 'capsule' ? distToSegment(q, mk.p, mk.q) : Math.hypot(q[0] - mk.c[0], q[1] - mk.c[1]);
+    return d > mk.r + min * 0.5;
+  };
+}
 const leftN = (d) => [d[1], -d[0]]; // left-hand normal on screen (y grows downward)
 const clamp = (v, lo, hi) => Math.max(lo, Math.min(hi, v));
 const r1 = (v) => (Math.round(v * 10) / 10).toString();
@@ -198,7 +222,7 @@ export function textWidth(str, size, bold = false) {
 
 const DIRS = { e: [1, 0], ne: [1, -1], n: [0, -1], nw: [-1, -1], w: [-1, 0], sw: [-1, 1], s: [0, 1], se: [1, 1] };
 const DIR_ALIAS = { '^': 'n', v: 's', '<': 'w', '>': 'e', up: 'n', down: 's', left: 'w', right: 'e', above: 'n', below: 's', top: 'n', bottom: 's', north: 'n', south: 's', east: 'e', west: 'w' };
-const OPTION_KEYS = ['title', 'subtitle', 'theme', 'legend', 'credit', 'grid', 'line-width', 'footnote', 'zone', 'river', 'transfer'];
+const OPTION_KEYS = ['title', 'subtitle', 'theme', 'legend', 'credit', 'lang', 'grid', 'line-width', 'footnote', 'zone', 'river', 'transfer'];
 const NUM = '(-?\\d+(?:\\.\\d+)?)';
 const AT_RE = new RegExp(`^(.*?)\\s*@\\s*\\(?\\s*${NUM}\\s*[,\\s]\\s*${NUM}\\s*\\)?(.*)$`);
 const HEX_RE = /(^|\s)(#[0-9a-fA-F]{6}|#[0-9a-fA-F]{3})(?=\s|$)/;
@@ -426,16 +450,32 @@ function colorDistance(a, b) {
   return Math.hypot(x[0] - y[0], x[1] - y[1], x[2] - y[2]);
 }
 
+// English colour words anywhere in the name ("Blue Line"); Chinese ones only as "红线", "蓝色线路" or a name
+// that is just the colour, so characters and places such as 红孩儿 or 金山寺 keep their palette colour.
 const NAME_COLORS = [
-  [/\bnavy\b|藏蓝|深蓝/i, 'navy'], [/\bred\b|红/i, 'red'], [/\bblue\b|蓝/i, 'blue'], [/\bgreen\b|绿/i, 'green'], [/\borange\b|橙|橘/i, 'orange'],
-  [/\bpurple\b|\bviolet\b|紫/i, 'purple'], [/\bteal\b|\bcyan\b|青/i, 'teal'], [/\bpink\b|粉/i, 'pink'],
-  [/\bbrown\b|棕|褐/i, 'brown'], [/\blime\b/i, 'lime'], [/\byellow\b|\bgold\b|黄|金/i, 'yellow'],
-  [/\bgr[ae]y\b|\bsilver\b|灰|银/i, 'grey'],
-];
+  [/\bnavy\b/i, '藏蓝|深蓝', 'navy'], [/\bred\b/i, '红', 'red'], [/\bblue\b/i, '蓝', 'blue'], [/\bgreen\b/i, '绿', 'green'],
+  [/\borange\b/i, '橙|橘', 'orange'], [/\bpurple\b|\bviolet\b/i, '紫', 'purple'], [/\bteal\b|\bcyan\b/i, '青', 'teal'],
+  [/\bpink\b/i, '粉', 'pink'], [/\bbrown\b/i, '棕|褐', 'brown'], [/\blime\b/i, null, 'lime'],
+  [/\byellow\b|\bgold\b/i, '黄|金', 'yellow'], [/\bgr[ae]y\b|\bsilver\b/i, '灰|银', 'grey'],
+].map(([en, zh, c]) => [en, zh ? new RegExp(`(?:${zh})色?线|^(?:${zh})色?$`) : null, c]);
 
 function colorFromName(name) {
-  for (const [re, c] of NAME_COLORS) if (re.test(name)) return c;
+  const n = String(name).trim();
+  for (const [en, zh, c] of NAME_COLORS) if (en.test(n) || (zh && zh.test(n))) return c;
   return null;
+}
+
+// The language of the page around the map (credit, HTML buttons): Chinese when the map's words are mostly
+// Chinese characters, otherwise English. `lang: zh` or `lang: en` overrides it.
+export function docLang(doc) {
+  const set = String(doc.options.lang || '').trim().toLowerCase();
+  if (/^zh/.test(set)) return 'zh';
+  if (/^en/.test(set)) return 'en';
+  const text = [doc.title || '', ...doc.lines.map((l) => l.name), ...[...doc.stations.values()].map((st) => st.name || "")].join(' ');
+  if (/[\u3040-\u30ff\uac00-\ud7af]/.test(text)) return 'en'; // Japanese kana or Korean: no translation yet
+  const han = (text.match(/[\u3400-\u9fff]/g) || []).length;
+  const latin = (text.match(/[A-Za-z]/g) || []).length;
+  return han * 2 > latin ? 'zh' : 'en';
 }
 
 function adaptColor(hex, theme) {
@@ -901,11 +941,13 @@ export function layout(doc, opts = {}) {
     for (const g of geoms) {
       g.verts.forEach((v, i) => {
         if (v.st !== st) return;
-        if (i > 0) ds.push(unit(sub(g.verts[i - 1].p, v.p)));
-        if (i < g.verts.length - 1) ds.push(unit(sub(g.verts[i + 1].p, v.p)));
+        for (const step of [-1, 1]) {
+          const d = exitDir(g.verts, i, step, outsideMarker(st.marker, v.p, LW));
+          if (d) ds.push(d);
+        }
       });
     }
-    return ds.filter((d) => len(d) > 0.5);
+    return ds;
   };
 
   const prevOnLine = new Map();
@@ -1103,6 +1145,7 @@ export function layout(doc, opts = {}) {
     head: { titleLines, subLines, headH },
     legend: { items, rowH, swatch, show: showLegend && items.length > 0 },
     foot: { credit, footnote, y: footY + NFS * 1.4 },
+    lang: docLang(doc),
     bounds: bb,
     diagnostics: diags,
   };
@@ -1140,7 +1183,11 @@ export function lint(scene) {
         const k = `${e.id}-${f.id}`;
         if (!reported.has(k)) {
           reported.add(k);
-          add('warn', 'overlap', `${lineNames(e)} and ${lineNames(f)} are drawn on top of each other for ${overlap.toFixed(1)} grid units (near "${e.a.name.replace(/\n/g, ' ')}"–"${e.b.name.replace(/\n/g, ' ')}" and "${f.a.name.replace(/\n/g, ' ')}"–"${f.b.name.replace(/\n/g, ' ')}"). Make them share the same stations so they run side by side, or move one of them.`, e.a.ln);
+          const fork = [e.a, e.b].find((x) => x === f.a || x === f.b);
+          const fix = fork
+            ? `They leave "${fork.name.replace(/\n/g, ' ')}" in the same direction. Send them out of it in different directions (for example one east and one south-east), or let them share the next station too.`
+            : 'Make them share the same stations so they run side by side, or move one of them.';
+          add('warn', 'overlap', `${lineNames(e)} and ${lineNames(f)} are drawn on top of each other for ${overlap.toFixed(1)} grid units (near "${e.a.name.replace(/\n/g, ' ')}"–"${e.b.name.replace(/\n/g, ' ')}" and "${f.a.name.replace(/\n/g, ' ')}"–"${f.b.name.replace(/\n/g, ' ')}"). ${fix}`, e.a.ln);
         }
       }
     }
@@ -1193,13 +1240,7 @@ export function lint(scene) {
       const vs = g.verts;
       vs.forEach((v, i) => {
         if (v.st !== st) return;
-        const far = (step) => { // direction to the first vertex that is clearly away from the station
-          for (let j = i + step; j >= 0 && j < vs.length; j += step) {
-            const d = sub(vs[j].p, v.p);
-            if (len(d) > scene.LW * 1.5) return unit(d);
-          }
-          return null;
-        };
+        const far = (step) => exitDir(vs, i, step, outsideMarker(st.marker, v.p, scene.LW));
         const list = by.get(g.li) || [];
         for (const d of [far(-1), far(1)]) if (d) list.push(d);
         by.set(g.li, list);
@@ -1495,7 +1536,7 @@ export function renderSVG(scene, opts = {}) {
 
   const { credit, footnote, y: fy } = scene.foot;
   if (footnote) o.push(`<text class="ft" x="${M}" y="${r1(fy)}">${esc(footnote)}</text>`);
-  if (credit) o.push(`<text class="ft" x="${W - M}" y="${r1(fy)}" text-anchor="end" opacity="0.8">drawn with metro-anything</text>`);
+  if (credit) o.push(`<text class="ft" x="${W - M}" y="${r1(fy)}" text-anchor="end" opacity="0.8">${scene.lang === 'zh' ? '用 metro-anything 绘制' : 'drawn with metro-anything'}</text>`);
   o.push('</svg>');
   return o.join('\n');
 }
@@ -1509,8 +1550,12 @@ export function renderHTML(scene, svg) {
   const T = scene.theme;
   const title = scene.doc.title || 'Metro map';
   const btnBg = T.id === 'night' ? '#1C232D' : '#FFFFFF';
+  const zh = scene.lang === 'zh';
+  const ui = zh
+    ? { lang: 'zh-CN', hint: '滚轮缩放 · 拖动平移 · 悬停或点击线路可高亮', fit: '适应', fitTitle: '重置视图 (0)' }
+    : { lang: 'en', hint: 'Scroll to zoom · drag to pan · hover a line to focus it', fit: 'Fit', fitTitle: 'Reset view (0)' };
   return `<!doctype html>
-<html lang="en">
+<html lang="${ui.lang}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -1534,8 +1579,8 @@ export function renderHTML(scene, svg) {
 </head>
 <body>
 <div id="stage">${svg}</div>
-<div class="hint">Scroll to zoom · drag to pan · hover a line to focus it</div>
-<div class="bar"><button id="fit" title="Reset view (0)">Fit</button><button id="dl-svg">SVG</button><button id="dl-png">PNG</button></div>
+<div class="hint">${ui.hint}</div>
+<div class="bar"><button id="fit" title="${ui.fitTitle}">${ui.fit}</button><button id="dl-svg">SVG</button><button id="dl-png">PNG</button></div>
 <script>
 (() => {
   const stage = document.getElementById('stage');
