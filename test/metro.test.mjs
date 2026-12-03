@@ -162,3 +162,41 @@ test('layout and lint can run on a parsed document directly', () => {
   assert.equal(stats.lines, 2);
   assert.match(renderSVG(scene), /data-theme="paper"/);
 });
+
+test('zones grow to hold their stations\' labels and keep their name clear of lines', () => {
+  const src = 'zone: Core @ 2,2 6,2\n## A [red]\n- In @0,2\n- Start @2,2 | a fairly long note here\n- End @6,2\n- Out @8,2\n';
+  const { scene, diagnostics } = compile(src);
+  const z = scene.zones[0];
+  for (const st of scene.placed.filter((s) => s.x >= 2 && s.x <= 6)) {
+    const b = st.label.box;
+    assert.ok(b.x >= z.rect.x && b.x + b.w <= z.rect.x + z.rect.w && b.y >= z.rect.y && b.y + b.h <= z.rect.y + z.rect.h, `label of ${st.name} inside zone`);
+  }
+  assert.ok(z.lbl.x >= z.rect.x && z.lbl.y >= z.rect.y && z.lbl.y + z.lbl.h <= z.rect.y + z.rect.h, 'zone name inside zone');
+  assert.equal(diagnostics.filter((d) => d.code === 'zone').length, 0);
+});
+
+test('a blocked label says what it hits, and a forced side lists the free ones', () => {
+  const hub = compile('## A [red]\n- W @0,2\n- Hub @3,2 | a long note that makes the label wide\n- E @6,2\n## B [blue]\n- N @3,0\n- Hub\n- S @3,4\n## C [green]\n- NW @1,0\n- Hub\n- SE @5,4\n## D [orange]\n- NE @5,0\n- Hub\n- SW @1,4\n');
+  const msg = hub.diagnostics.find((d) => d.code === 'label');
+  assert.ok(msg, 'label warning present');
+  assert.match(msg.message, /hits line "[A-D]"/);
+  assert.match(msg.message, /note/);
+  const forced = compile('## A [red]\n- One @0,2\n- Two @3,2 [s]\n- Three @6,2\n## B [blue]\n- Up @3,0\n- Two\n- Down @3,4\n');
+  const f = forced.diagnostics.find((d) => d.code === 'label');
+  assert.ok(f, 'forced-side warning present');
+  assert.match(f.message, /forced to \[s\].*Free sides: [a-z, ]+/);
+});
+
+test('an interchange on a bend of parallel lines is flagged as tilted, and a waypoint fixes it', () => {
+  const bent = compile('## A [red]\n- P @0,2\n- Q @3,2\n- R @5,4\n## B [blue]\n- P\n- Q\n- R\n');
+  assert.ok(bent.diagnostics.some((d) => d.code === 'tilt'));
+  const fixed = compile('## A [red]\n- P @0,2\n- Q @2,2\n- @3,2\n- R @5,4\n## B [blue]\n- P\n- Q\n- @3,2\n- R\n');
+  assert.ok(!fixed.diagnostics.some((d) => d.code === 'tilt'));
+  assert.equal(fixed.diagnostics.filter((d) => d.level !== 'info').length, 0);
+});
+
+test('very wide maps get a shape note', () => {
+  const stops = Array.from({ length: 14 }, (_, i) => `- S${i} @${i * 3},0`).join('\n');
+  const { diagnostics } = compile(`## Long [red]\n${stops}\n`);
+  assert.ok(diagnostics.some((d) => d.code === 'shape' && d.level === 'info'));
+});

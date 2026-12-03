@@ -20,15 +20,15 @@ You write a short `.metro` file in a Markdown-like format, and the bundled CLI d
 
 ## Run the CLI
 
-The CLI is `scripts/metro.mjs` in the folder that contains this SKILL.md. It needs Node 18+ and nothing else.
+The CLI is `scripts/metro.mjs` in the folder that contains this SKILL.md. It needs Node 18+ and nothing else. Keep the quotes: skill folders often have spaces in their path.
 
 ```bash
-M=<this-skill-folder>/scripts/metro.mjs
-node $M new roadmap > map.metro          # starter: roadmap | architecture | history | plan | story   (add --lang zh)
-node $M check map.metro                  # lint; fix every error and warn
-node $M render map.metro --png           # writes map.svg, map.html and map.png
-node $M render map.metro --debug -o draft.png   # coordinate grid under the map while you lay it out
-node $M render map.metro --theme night   # classic | night | paper
+M="<this-skill-folder>/scripts/metro.mjs"
+node "$M" new roadmap > map.metro          # starter: roadmap | architecture | history | plan | story   (add --lang zh)
+node "$M" check map.metro                  # lint; fix every error and warn
+node "$M" render map.metro --png           # writes map.svg, map.html and map.png
+node "$M" render map.metro --debug -o draft.png   # grid with coordinates on the edges, for laying out
+node "$M" render map.metro --theme night   # classic | night | paper
 ```
 
 PNG export uses a local Chrome, Edge, Brave or Chromium in headless mode. If none is installed, deliver the SVG and HTML; the HTML page has a PNG button.
@@ -63,7 +63,7 @@ footnote: Sources: …
 // A name that already exists is an interchange: no @ needed.
 - Second station
 - New stop @3,5 [planned]
-// + restarts this line from one of its stations, as a branch.
+// + starts a branch of this line from any station already on the map.
 + Second station
 - Branch end @6,-1
 ```
@@ -74,9 +74,9 @@ This block is itself a valid map. Comments must be on their own line: a `#` afte
 - **Colors:** `[red] [blue] [green] [orange] [purple] [teal] [pink] [brown] [navy] [lime] [yellow] [grey]` or a hex like `#E1251B`. Leave it out to use the theme palette, or put a colour word in the name ("Blue Line", "红线").
 - **Station options**, in `[ ]` or after the coordinates: `n s e w ne nw se sw` (which side the label goes), `major` (bold and larger), `planned` (dashed, for future items).
 - **Notes** after `|` sit under the label in small type. Keep them under about 30 characters.
-- **Line breaks** in names: `- Crossing the\nThreshold @9,2`.
+- **Line breaks** with `\n`, in names and in notes: `- Crossing the\nThreshold @9,2 | the hero\nleaves home`.
 - `- @x,y` with no name is a **waypoint** that steers a line without a station.
-- **Extras:** `zone: Name @ x1,y1 x2,y2` (shaded area behind a group of stations), `river: x,y x,y x,y | Name` (decorative river the lines bridge over), `transfer: A ~ B` (walking link between two stations), `legend: none`, `credit: off`.
+- **Extras:** `zone: Name @ x1,y1 x2,y2` (shaded area behind a group of stations; give the corners of the stations it holds, and it grows to fit their labels and its own name), `river: x,y x,y x,y | Name` (decorative river the lines bridge over), `transfer: A ~ B` (walking link between two stations), `legend: none`, `credit: off`.
 
 The full reference, including every edge case, is in [references/syntax.md](references/syntax.md).
 
@@ -87,8 +87,9 @@ The full reference, including every edge case, is in [references/syntax.md](refe
 - **Exact 45° diagonals.** To move between rows, change x by the same amount as y: from `@6,1` to `@9,4`. Other offsets get an automatic bend, which works, but true diagonals look deliberate.
 - **Shared track means shared stations.** When two lines run together, list the same consecutive stations on both; the renderer draws them side by side. Two lines on the same row with no shared stations will be drawn on top of each other (`check` reports `overlap`).
 - **No phantom stops.** A line must not pass through a station it does not serve (`check` reports `through`). Nudge the station off the track or steer the line with a waypoint.
-- **Interchanges are the hubs.** Plan 2 to 6. Mark the 3 to 6 most important stations `[major]`.
-- **Compact and balanced.** Aim for roughly 2:1 to 3:1 width to height and no big empty regions. If a quadrant is empty, move a line into it.
+- **Interchanges are the hubs.** Plan 2 to 6 places where lines really meet, and mark the 3 to 6 most important stations `[major]`. Every station on a shared trunk is technically an interchange too; that is fine, `[major]` is what tells the reader where the hubs are.
+- **Don't bend a bundle at an interchange.** When parallel lines turn, put the turn one unit before or after the shared station (or add a waypoint), or its marker is drawn at a slant (`check` reports `tilt`).
+- **Compact and balanced.** Aim for roughly 2:1 to 3:1 width to height and no big empty regions. If a quadrant or a band is empty, move a line or a branch into it, or tighten the spacing there. Very wide maps shrink badly in chats and READMEs (`check` notes `shape`).
 - **Labels choose their own side.** Only add `[n]`, `[se]` and so on when `check` reports a label collision or the PNG shows one.
 
 Patterns for trunks, branches, loops, fan-in and fan-out, and architecture zones are in [references/layout.md](references/layout.md).

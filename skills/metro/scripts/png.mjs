@@ -24,9 +24,10 @@ export function findBrowser() {
         path.join(r, 'BraveSoftware', 'Brave-Browser', 'Application', 'brave.exe'), path.join(r, 'Chromium', 'Application', 'chrome.exe'));
     }
   } else {
+    // look the usual names up on PATH directly (no shell involved)
+    const dirs = (process.env.PATH || '').split(path.delimiter).filter(Boolean);
     for (const n of ['google-chrome', 'google-chrome-stable', 'chromium', 'chromium-browser', 'microsoft-edge', 'microsoft-edge-stable', 'brave-browser']) {
-      const r = spawnSync('sh', ['-c', `command -v ${n}`], { encoding: 'utf8' });
-      if (r.status === 0 && r.stdout.trim()) c.push(r.stdout.trim());
+      for (const d of dirs) c.push(path.join(d, n));
     }
     c.push('/usr/bin/google-chrome', '/usr/bin/chromium', '/usr/bin/chromium-browser', '/snap/bin/chromium');
   }

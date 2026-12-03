@@ -60,6 +60,37 @@ zone: Data @ 12,1 12,3
 - Database
 ```
 
+For a codebase with several entry points that share one pipeline (a CLI, a web app and a build script all calling the same core), merge the entry lines into a trunk and fan out again:
+
+```
+# How a Request Becomes a Page
+zone: Core @ 6,3 12,3
+
+## CLI [red] | cli.ts
+- main() @0,3
+- parseArgs() @3,3
+- run() @6,3 [major]
+- load() @9,3
+- render() @12,3 [major]
+- write() @15,3
+
+## Web [blue] | server.ts
+- handler() @0,0
+- auth() @3,0
+- run()
+- load()
+- render()
+- respond() @15,0
+
+## Jobs [green] | worker.ts
+- queue @0,6
+- dequeue() @3,6
+- run()
+- load()
+- render()
+- upload() @15,6
+```
+
 ## Product roadmap
 
 - Lines: workstreams or teams.

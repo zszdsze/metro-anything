@@ -859,11 +859,11 @@ export function layout(doc, opts = {}) {
   /* ---------- labels ---------- */
   const segs = [];
   for (const g of geoms) {
-    for (let i = 0; i < g.verts.length - 1; i++) segs.push([g.verts[i].p, g.verts[i + 1].p]);
+    for (let i = 0; i < g.verts.length - 1; i++) segs.push([g.verts[i].p, g.verts[i + 1].p, g.li]);
   }
   const placedLabels = [];
+  const labelOwners = [];
   const markerBoxes = placed.map((st) => ({ st, box: st.marker.box }));
-  const zoneBoxes = zones.filter((z) => z.name).map((z) => z.lbl);
 
   const labelSize = (st) => {
     const nameLines = st.name.split('\n');
@@ -924,7 +924,6 @@ export function layout(doc, opts = {}) {
     let s = 0;
     for (const o of placedLabels) s += 14 * rectOverlapArea(pad, o.box);
     for (const m of markerBoxes) if (m.st !== st) s += 14 * rectOverlapArea(pad, m.box);
-    for (const z of zoneBoxes) s += 6 * rectOverlapArea(pad, z);
     const fat = { x: pad.x - LW / 2, y: pad.y - LW / 2, w: pad.w + LW, h: pad.h + LW }; // lines have width
     for (const sg of segs) if (segIntersectsRect(sg[0], sg[1], fat)) s += 420;
     const dv = unit(DIRS[dir]);
@@ -933,6 +932,32 @@ export function layout(doc, opts = {}) {
     const pv = prevOnLine.get(st);
     if (pv && pv.label && pv.label.dir === dir) s -= 35;
     return s;
+  };
+
+  const nm = (st) => st.name.replace(/\n/g, ' ');
+  const labelHits = (st, box) => {
+    const pad = { x: box.x - 2, y: box.y - 1, w: box.w + 4, h: box.h + 2 };
+    const fat = { x: pad.x - LW / 2, y: pad.y - LW / 2, w: pad.w + LW, h: pad.h + LW };
+    const hits = [];
+    const add = (t) => { if (!hits.includes(t)) hits.push(t); };
+    for (const sg of segs) if (segIntersectsRect(sg[0], sg[1], fat)) add(`line "${doc.lines[sg[2]].name}"`);
+    placedLabels.forEach((L, i) => { if (rectOverlapArea(pad, L.box) > 4) add(`the label of "${nm(labelOwners[i])}"`); });
+    for (const m of markerBoxes) if (m.st !== st && rectOverlapArea(pad, m.box) > 4) add(`station "${nm(m.st)}"`);
+    return hits;
+  };
+  const labelProblem = (st, size, inc, best) => {
+    const hits = labelHits(st, best.box);
+    const what = hits.length ? hits.slice(0, 3).join(', ') + (hits.length > 3 ? ' and more' : '') : 'something';
+    const free = CANDIDATE_DIRS.filter((d) => [0, 1].some((k) => scoreBox(st, boxFor(st.marker, d, size.w, size.h, k * FS * 0.9), d, inc) < 300));
+    const nameW = Math.max(...size.nameLines.map((t) => textWidth(t, size.fs, size.bold)));
+    const noteW = size.noteLines.length ? Math.max(...size.noteLines.map((t) => textWidth(t, NFS))) : 0;
+    const narrower = noteW > nameW * 1.15
+      ? 'shorten its note or break the note with \\n (it is the widest part of the label)'
+      : 'break the name with \\n';
+    if (st.dir && free.length) {
+      return `The label of "${nm(st)}" is forced to [${st.dir}] and hits ${what} there. Free sides: ${free.join(', ')}. Use one of those or remove [${st.dir}].`;
+    }
+    return `The label of "${nm(st)}" hits ${what}, and no side of the station is free. Move "${nm(st)}" or its neighbour about one grid unit, or ${narrower}.`;
   };
 
   for (const st of order) {
@@ -950,10 +975,45 @@ export function layout(doc, opts = {}) {
       }
     }
     st.label = { ...size, dir: best.dir, box: best.box, anchor: best.box.anchor, score: best.score };
+    if (best.score >= 400) warn('label', labelProblem(st, size, inc, best), st.ln);
     placedLabels.push(st.label);
-    if (best.score >= 400) {
-      warn('label', `The label of "${st.name.replace(/\n/g, ' ')}" overlaps a line or another label. Move the station, give it a direction like [n] or [se], or shorten it with \\n.`, st.ln);
+    labelOwners.push(st);
+  }
+
+  /* ---------- zones grow around their stations' labels; each zone name takes the freest corner ---------- */
+  const zoneLabelBoxes = [];
+  for (const z of zones) {
+    const inside = placed.filter((st) => st.x >= z.x1 - 1e-9 && st.x <= z.x2 + 1e-9 && st.y >= z.y1 - 1e-9 && st.y <= z.y2 + 1e-9);
+    let x0 = z.rect.x, y0 = z.rect.y, x1 = z.rect.x + z.rect.w, y1 = z.rect.y + z.rect.h;
+    for (const st of inside) {
+      for (const b of [st.marker.box, st.label.box]) {
+        x0 = Math.min(x0, b.x - 10); y0 = Math.min(y0, b.y - 8); x1 = Math.max(x1, b.x + b.w + 10); y1 = Math.max(y1, b.y + b.h + 8);
+      }
     }
+    z.rect = { x: x0, y: y0, w: x1 - x0, h: y1 - y0 };
+    if (!z.name) continue;
+    const { w, h } = z.lbl, r = z.rect, ix = 12, iy = 10;
+    const cands = [
+      [r.x + ix, r.y + iy], [r.x + r.w - ix - w, r.y + iy], [r.x + ix, r.y + r.h - iy - h], [r.x + r.w - ix - w, r.y + r.h - iy - h],
+      [r.x + ix, r.y - h - 2], [r.x + ix, r.y + r.h + 2],
+    ];
+    let pick = null;
+    cands.forEach(([x, y], i) => {
+      const box = { x, y, w, h };
+      const fat = { x: x - LW / 2 - 2, y: y - LW / 2 - 2, w: w + LW + 4, h: h + LW + 4 };
+      let sc = i * 4;
+      for (const sg of segs) if (segIntersectsRect(sg[0], sg[1], fat)) sc += 400;
+      for (const m of markerBoxes) sc += 12 * rectOverlapArea(box, m.box);
+      for (const L of placedLabels) sc += 12 * rectOverlapArea(box, L.box);
+      for (const o of zoneLabelBoxes) sc += 12 * rectOverlapArea(box, o);
+      if (!pick || sc < pick.sc) pick = { box, sc, i };
+    });
+    // a name that had to go above or below the box pulls the zone's edge out to enclose it
+    if (pick.i === 4) z.rect = { ...r, y: pick.box.y - iy, h: r.y + r.h - (pick.box.y - iy) };
+    if (pick.i === 5) z.rect = { ...r, h: pick.box.y + h + iy - r.y };
+    z.lbl = { ...z.lbl, x: pick.box.x, y: pick.box.y };
+    zoneLabelBoxes.push(pick.box);
+    if (pick.sc >= 400) warn('zone', `The name of zone "${z.name}" is crossed by a line in every corner. Make the zone a unit bigger on a side no line uses, or route the lines away from its corners.`, z.ln);
   }
 
   /* ---------- river labels: the stretch of river with the fewest lines crossing it ---------- */
@@ -980,7 +1040,7 @@ export function layout(doc, opts = {}) {
   const bb = new Box();
   for (const g of geoms) for (const v of g.verts) bb.point(v.p, LW);
   for (const st of placed) { bb.rect(st.marker.box); bb.rect(st.label.box); }
-  for (const z of zones) bb.rect(z.rect);
+  for (const z of zones) { bb.rect(z.rect); if (z.name) bb.rect(z.lbl); }
   for (const rv of rivers) for (const p of rv.px) bb.point(p, riverW);
   if (bb.empty) bb.point([0, 0], G);
 
@@ -1117,6 +1177,20 @@ export function lint(scene) {
     if (longest > 24) add('info', 'long-label', `"${st.name}" is long. Break it with \\n, e.g. "${st.name.slice(0, 14).trim()}\\n${st.name.slice(14).trim()}".`, st.ln);
   }
 
+  for (const st of placed) {
+    const mk = st.marker;
+    if (!mk || mk.type !== 'capsule') continue;
+    const deg = (Math.atan2(mk.q[1] - mk.p[1], mk.q[0] - mk.p[0]) * 180 / Math.PI + 360) % 45;
+    if (Math.min(deg, 45 - deg) > 4) {
+      add('warn', 'tilt', `"${st.name.replace(/\n/g, ' ')}" sits exactly where its parallel lines bend, so its interchange marker is drawn at a slant. Move the station one grid unit onto the straight part, or add a waypoint ("- @x,y") on each line so the bend happens beside the station.`, st.ln);
+    }
+  }
+
+  const ratio = scene.W / Math.max(1, scene.H);
+  if (placed.length > 1 && ratio > 2.6) {
+    add('info', 'shape', `The map is about ${ratio.toFixed(1)}:1, so it will shrink a lot in chats, slides and READMEs. If the story allows, fold the longest stretch into a second row or move a line above or below the others.`);
+  }
+
   const interchanges = placed.filter((st) => st.lines.length > 1).length;
   if (placed.length > 90) add('info', 'size', `${placed.length} stations is a lot for one map. Consider splitting it or merging minor stops.`);
 
@@ -1196,10 +1270,19 @@ export function renderSVG(scene, opts = {}) {
     const ys = scene.bounds;
     const gx0 = Math.floor(ys.x0 / scene.G), gx1 = Math.ceil(ys.x1 / scene.G);
     const gy0 = Math.floor(ys.y0 / scene.G), gy1 = Math.ceil(ys.y1 / scene.G);
+    const G = scene.G;
     o.push('<g class="grid">');
-    for (let gx = gx0; gx <= gx1; gx++) o.push(`<line x1="${gx * scene.G}" y1="${gy0 * scene.G}" x2="${gx * scene.G}" y2="${gy1 * scene.G}" stroke="${T.grid}" stroke-width="1"/>`);
-    for (let gy = gy0; gy <= gy1; gy++) o.push(`<line x1="${gx0 * scene.G}" y1="${gy * scene.G}" x2="${gx1 * scene.G}" y2="${gy * scene.G}" stroke="${T.grid}" stroke-width="1"/>`);
-    for (let gx = gx0; gx <= gx1; gx++) for (let gy = gy0; gy <= gy1; gy++) o.push(`<text x="${gx * scene.G + 3}" y="${gy * scene.G - 3}" font-size="9" fill="${T.muted}" opacity="0.7">${gx},${gy}</text>`);
+    for (let gx = gx0; gx <= gx1; gx++) o.push(`<line x1="${gx * G}" y1="${gy0 * G}" x2="${gx * G}" y2="${gy1 * G}" stroke="${T.grid}" stroke-width="${gx % 5 ? 1 : 2.2}"/>`);
+    for (let gy = gy0; gy <= gy1; gy++) o.push(`<line x1="${gx0 * G}" y1="${gy * G}" x2="${gx1 * G}" y2="${gy * G}" stroke="${T.grid}" stroke-width="${gy % 5 ? 1 : 2.2}"/>`);
+    // coordinates along the edges only, so they never sit on top of station labels
+    for (let gx = gx0; gx <= gx1; gx++) {
+      o.push(`<text x="${gx * G}" y="${gy0 * G - 8}" text-anchor="middle" font-size="11" font-weight="600" fill="${T.muted}">${gx}</text>`);
+      o.push(`<text x="${gx * G}" y="${gy1 * G + 17}" text-anchor="middle" font-size="11" font-weight="600" fill="${T.muted}">${gx}</text>`);
+    }
+    for (let gy = gy0; gy <= gy1; gy++) {
+      o.push(`<text x="${gx0 * G - 8}" y="${gy * G + 4}" text-anchor="end" font-size="11" font-weight="600" fill="${T.muted}">${gy}</text>`);
+      o.push(`<text x="${gx1 * G + 8}" y="${gy * G + 4}" font-size="11" font-weight="600" fill="${T.muted}">${gy}</text>`);
+    }
     o.push('</g>');
   }
 

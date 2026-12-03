@@ -82,7 +82,11 @@ So moving from row 0 to row 3 takes 3 units of x: `@6,0` to `@9,3`. Plan the col
 
 **Y-branch on one line**: use `+ Station` to restart from a station the line already visited.
 
-**Architecture zones**: place the stations of each layer in a column band, then add `zone: Layer @ x1,y1 x2,y2` covering exactly those stations. Leave at least one unit between zones.
+**Architecture zones**: place the stations of each layer in a column band, then add `zone: Layer @ x1,y1 x2,y2` from the first to the last of those stations. The zone grows by itself to fit their labels and its own name, so don't pad it by hand. Leave at least one unit between zones.
+
+**Bundles that turn**: when several parallel lines change direction, let them turn one unit before or after a shared station, never exactly on it. A turn on an interchange tilts its marker (`check` reports `tilt`). Add a waypoint on each line, such as `- @12,3`, to put the turn where you want it.
+
+**Entry points → shared pipeline → outputs** (the usual codebase shape): bring each entry point in on its own row, merge them into one trunk on the middle row, then fan out to the outputs. A long trunk leaves empty bands above and below its middle; hang a short spur or branch into one (for example errors or diagnostics), or tighten the trunk's spacing to 2.
 
 **River**: a river is decoration, not data. Run it between two rows, from just outside the left edge to just outside the right edge, with gentle y wobble (±0.3): `river: -1,1.6 6,1.3 12,1.8 20,1.4 | THE DATA STREAM`.
 
@@ -92,12 +96,13 @@ So moving from row 0 to row 3 takes 3 units of x: `@6,0` to `@9,3`. Plan the col
 | --- | --- |
 | `overlap`: two lines drawn on the same track | Give them shared stations along that stretch, or move one line to another row. |
 | `through`: a line passes over a station it doesn't serve | Move the station up or down half a row, or add a waypoint `- @x,y` to steer the line around it. |
-| `label`: a label could not be placed | Space the stations further apart, shorten the name with `\n`, or force a side with `[n]`, `[s]`, `[ne]` … |
+| `label`: a label could not be placed | The message says what the label hits. Space the stations further apart, break the name or the note with `\n`, or, if the message lists free sides, force one with `[n]`, `[se]` … |
+| `tilt`: an interchange marker is slanted | Parallel lines bend exactly on the station. Move it one unit onto the straight part, or add a waypoint so the bend happens beside it. |
 | Lines cross between stations | Swap the order of rows, or cross at an interchange instead. A few crossings are fine. |
 | Zigzag (a line keeps bending) | Put consecutive stations on the same row, or on exact diagonals. |
-| Map too wide and flat | Wrap later stations onto a lower row with a diagonal, or reduce spacing to 2. |
+| Map too wide and flat (`shape` note) | Wrap later stations onto a lower row with a diagonal, or reduce spacing to 2. |
 | Big empty corner | Move the shortest line into it, or add a zone or river there. |
 
 ## 6. Iterate with the grid
 
-`metro render map.metro --debug -o draft.png` draws the coordinate grid with labels under the map. Look at it, adjust coordinates, re-run `check`, and render again.
+`metro render map.metro --debug -o draft.png` draws the coordinate grid under the map, with the numbers along all four edges and a darker line every 5 units. Look at it, adjust coordinates, re-run `check`, and render again. For a big map, render at `--scale 1` and crop the area you are checking.

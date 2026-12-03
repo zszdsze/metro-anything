@@ -20,7 +20,7 @@ A `.metro` file is plain text that also reads as Markdown. One statement per lin
 | `footnote` | Any text, shown in small print at the bottom left. | none |
 | `grid` | Pixels per grid unit, 30 to 200. Line width and text scale with it. | `64` |
 | `line-width` | Override the line thickness in pixels. | grid × 0.13 |
-| `zone` | `Name @ x1,y1 x2,y2 [#hex]`: a shaded rounded rectangle behind the stations from corner to corner (half a unit of padding is added). Repeatable. | none |
+| `zone` | `Name @ x1,y1 x2,y2 [#hex]`: a shaded rounded rectangle behind the stations from corner to corner. Give the corners of the stations it should hold: it adds half a unit of padding and then grows to fit those stations' labels. The zone name goes in whichever corner no line crosses (the zone grows a little to hold it if needed). Repeatable. | none |
 | `river` | `x,y x,y x,y … \| Label`: a smooth decorative river through the points, drawn under the lines. Repeatable. | none |
 | `transfer` | `Station A ~ Station B`: a walking connection drawn between two stations. Repeatable. | none |
 
@@ -46,7 +46,7 @@ Unknown keys produce a warning and are ignored.
 - `@x,y` places the station on the grid. Also accepted: `@ x, y`, `@(x, y)`, `@x y`. Give each station its position **once**; when the same name appears again (on this or another line), leave the position off or repeat the exact same one. A different position is an error.
 - Names are matched case-insensitively with whitespace collapsed, so `Machine Learning` and `machine  learning` are the same station.
 - `\n` in a name breaks the label onto two lines. The first appearance of the name decides how it is displayed.
-- The note after `|` is drawn small under the label. Good for years, numbers, one-line context.
+- The note after `|` is drawn small under the label. Good for years, numbers, one-line context. `\n` breaks a note onto two lines, which makes a label narrower.
 - Options can go in brackets anywhere after the name or bare after the coordinates:
   - label side: `n`, `s`, `e`, `w`, `ne`, `nw`, `se`, `sw` (also `up`, `down`, `left`, `right`, `above`, `below`, `^`, `v`, `<`, `>`)
   - `major` (or `!`): bold, slightly larger label and marker
@@ -92,11 +92,13 @@ End a line on the station it started from and it becomes a loop.
 | `through` | warn | A line passes over a station it does not stop at. |
 | `overlap` | warn | Two different lines are drawn on top of each other. |
 | `crowded` | warn | Two stations are less than one grid unit apart. |
-| `label` | warn | A label could not be placed without touching something. |
+| `label` | warn | A label could not be placed without touching something. The message names what it hits and, when you forced a side, which sides are free. |
+| `tilt` | warn | Parallel lines bend exactly at an interchange, so its marker is slanted. Move the station onto the straight part or add a waypoint. |
 | `option`, `token`, `syntax`, `zone`, `river`, `transfer`, `theme` | warn | Something was not understood and was ignored. |
 | `crossings` | note | Lines cross between stations (fine, but fewer reads better). |
 | `long-label` | note | A label is long; consider `\n`. |
 | `size` | note | Very many stations for one map. |
+| `shape` | note | The map is much wider than tall (over about 2.6:1). |
 
 `metro check --json` prints `{ ok, diagnostics: [{level, code, message, line}], stats }`. Exit code 1 means errors (or warnings with `--strict`).
 
