@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="assets/banner.png" width="760" alt="一张地铁图：路线图、代码库、学习路线、历史、故事五条彩色线路汇入「Your Agent」站，再并行驶向终点站「Subway Map」。">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
+    <img src="assets/banner.png" width="760" alt="一张地铁图：路线图、代码库、学习路线、历史、故事五条彩色线路汇入「Your Agent」站，再并行驶向终点站「Subway Map」。">
+  </picture>
 </p>
 
 <h3 align="center">万物皆可画成地铁图。</h3>

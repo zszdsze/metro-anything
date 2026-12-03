@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="assets/banner.png" width="760" alt="A subway map whose five coloured lines (Roadmaps, Codebases, Learning Paths, Histories, Stories) converge on a station called Your Agent, then run side by side through '.metro file' to a terminus called Subway Map.">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
+    <img src="assets/banner.png" width="760" alt="A subway map whose five coloured lines (Roadmaps, Codebases, Learning Paths, Histories, Stories) converge on a station called Your Agent, then run side by side through '.metro file' to a terminus called Subway Map.">
+  </picture>
 </p>
 
 <h3 align="center">Turn anything into a subway map.</h3>
