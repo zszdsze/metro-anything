@@ -1,0 +1,23 @@
+name: Request a map
+description: Suggest a topic for the gallery. Good ones get drawn and added to the examples.
+title: "[Map] "
+labels: ["map request"]
+body:
+  - type: input
+    id: topic
+    attributes:
+      label: Topic
+      description: What should be drawn as a subway map?
+      placeholder: The history of the internet / how auth works in Django / Journey to the West
+    validations:
+      required: true
+  - type: textarea
+    id: lines
+    attributes:
+      label: Lines and interchanges (optional)
+      description: Which threads should be lines, and where do they meet?
+  - type: dropdown
+    id: language
+    attributes:
+      label: Language of the labels
+      options: [English, 中文, Other]
