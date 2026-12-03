@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2585 802" width="2585" height="802" role="img" aria-label="三国演义 · 地铁线路图" class="metro-map" data-theme="paper">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2585 803" width="2585" height="803" role="img" aria-label="三国演义 · 地铁线路图" class="metro-map" data-theme="paper">
 <title>三国演义 · 地铁线路图</title>
 <desc>魏、蜀、吴三条线路，从桃园结义到三分归晋（公元 184 – 280 年）</desc>
-<metadata id="metro-source" data-generator="metro-anything 0.2.0"><![CDATA[# 三国演义 · 地铁线路图
+<metadata id="metro-source" data-generator="metro-anything 0.3.0"><![CDATA[# 三国演义 · 地铁线路图
 > 魏、蜀、吴三条线路，从桃园结义到三分归晋（公元 184 – 280 年）
 
 theme: paper
@@ -62,8 +62,8 @@ footnote: 依《三国演义》情节绘制，部分为小说演绎，与正史�
 .metro-map .ft{font-size:11px;fill:#7C705F;}
 .metro-map .ln,.metro-map .cs{fill:none;stroke-linecap:round;stroke-linejoin:round;}
 </style>
-<rect width="2585" height="802" fill="#F4EEE1"/>
-<g transform="translate(140.1,143.6)">
+<rect width="2585" height="803" fill="#F4EEE1"/>
+<g transform="translate(140.1,144.3)">
 <g class="rivers">
 <path id="river-0" d="M-64,364.8 C0,361.6 192,343.5 320,345.6 C448,347.7 565.3,376.5 704,377.6 C842.7,378.7 1002.7,352 1152,352 C1301.3,352 1461.3,377.6 1600,377.6 C1738.7,377.6 1856,354.1 1984,352 C2112,349.9 2304,362.7 2368,364.8" fill="none" stroke="#C9DBD8" stroke-width="22.1" stroke-linecap="round" stroke-linejoin="round"/>
 <text class="rv" dy="-16.6"><textPath href="#river-0" startOffset="48%" text-anchor="middle">长  江</textPath></text>
@@ -84,22 +84,22 @@ footnote: 依《三国演义》情节绘制，部分为小说演绎，与正史�
 </g>
 <g class="stations">
 <circle class="stn" data-lines="0" cx="0" cy="64" r="5.4" fill="#FBF8F1" stroke="#2C5C8F" stroke-width="3.6"><title>曹操起兵 · 189</title></circle>
-<circle class="stn" data-lines="0 1 2" cx="192" cy="256" r="8.6" fill="#FBF8F1" stroke="#2A2520" stroke-width="3.1"><title>讨伐董卓 · 190 · 十八路诸侯</title></circle>
+<circle class="stn" data-lines="0 1 2" cx="192" cy="256" r="10" fill="#FBF8F1" stroke="#2A2520" stroke-width="3.1"><title>讨伐董卓 · 190 · 十八路诸侯</title></circle>
 <circle class="stn" data-lines="0" cx="384" cy="64" r="5.4" fill="#FBF8F1" stroke="#2C5C8F" stroke-width="3.6"><title>官渡之战 · 200 · 以少胜多</title></circle>
 <circle class="stn" data-lines="0" cx="576" cy="64" r="5.4" fill="#FBF8F1" stroke="#2C5C8F" stroke-width="3.6"><title>北征乌桓 · 207 · 统一北方</title></circle>
-<circle class="stn" data-lines="0 1 2" cx="768" cy="256" r="8.6" fill="#FBF8F1" stroke="#2A2520" stroke-width="3.1"><title>赤壁之战 · 208 · 火烧连环船</title></circle>
+<circle class="stn" data-lines="0 1 2" cx="768" cy="256" r="10" fill="#FBF8F1" stroke="#2A2520" stroke-width="3.1"><title>赤壁之战 · 208 · 火烧连环船</title></circle>
 <circle class="stn" data-lines="0" cx="960" cy="64" r="5.4" fill="#FBF8F1" stroke="#2C5C8F" stroke-width="3.6"><title>曹操称魏王 · 216</title></circle>
 <circle class="stn" data-lines="0" cx="1152" cy="64" r="5.4" fill="#FBF8F1" stroke="#2C5C8F" stroke-width="3.6"><title>曹丕称帝 · 220 · 汉室终结</title></circle>
 <circle class="stn" data-lines="0" cx="1472" cy="64" r="5.4" fill="#FBF8F1" stroke="#2C5C8F" stroke-width="3.6"><title>街亭之战 · 228 · 挥泪斩马谡</title></circle>
-<circle class="stn" data-lines="0 1" cx="1856" cy="64" r="8.6" fill="#FBF8F1" stroke="#2A2520" stroke-width="3.1"><title>五丈原 · 234 · 星落秋风</title></circle>
+<circle class="stn" data-lines="0 1" cx="1856" cy="64" r="9.3" fill="#FBF8F1" stroke="#2A2520" stroke-width="3.1"><title>五丈原 · 234 · 星落秋风</title></circle>
 <circle class="stn" data-lines="0" cx="2048" cy="64" r="5.4" fill="#FBF8F1" stroke="#2C5C8F" stroke-width="3.6"><title>高平陵之变 · 249 · 司马氏掌权</title></circle>
-<circle class="stn" data-lines="0 1 2" cx="2240" cy="256" r="8.6" fill="#FBF8F1" stroke="#2A2520" stroke-width="3.1"><title>三分归晋 · 280 · 天下一统</title></circle>
+<circle class="stn" data-lines="0 1 2" cx="2240" cy="256" r="10" fill="#FBF8F1" stroke="#2A2520" stroke-width="3.1"><title>三分归晋 · 280 · 天下一统</title></circle>
 <circle class="stn" data-lines="1" cx="0" cy="256" r="5.4" fill="#FBF8F1" stroke="#3E7B4F" stroke-width="3.6"><title>桃园结义 · 184</title></circle>
 <circle class="stn" data-lines="1" cx="480" cy="256" r="5.4" fill="#FBF8F1" stroke="#3E7B4F" stroke-width="3.6"><title>三顾茅庐 · 207 · 隆中对</title></circle>
 <circle class="stn" data-lines="1" cx="960" cy="256" r="5.4" fill="#FBF8F1" stroke="#3E7B4F" stroke-width="3.6"><title>入主益州 · 214</title></circle>
 <circle class="stn" data-lines="1" cx="1088" cy="256" r="5.4" fill="#FBF8F1" stroke="#3E7B4F" stroke-width="3.6"><title>汉中称王 · 219</title></circle>
-<circle class="stn" data-lines="1 2" cx="1278.2" cy="448" r="13.8" fill="#FBF8F1" stroke="#2A2520" stroke-width="3.1"><title>败走麦城 · 219 · 关羽殒命</title></circle>
-<circle class="stn" data-lines="1 2" cx="1473.8" cy="448" r="15.2" fill="#FBF8F1" stroke="#2A2520" stroke-width="3.1"><title>夷陵之战 · 222 · 火烧连营</title></circle>
+<circle class="stn" data-lines="1 2" cx="1277.2" cy="448" r="13.3" fill="#FBF8F1" stroke="#2A2520" stroke-width="3.1"><title>败走麦城 · 219 · 关羽殒命</title></circle>
+<circle class="stn" data-lines="1 2" cx="1474.8" cy="448" r="15.5" fill="#FBF8F1" stroke="#2A2520" stroke-width="3.1"><title>夷陵之战 · 222 · 火烧连营</title></circle>
 <circle class="stn" data-lines="1" cx="1664" cy="256" r="5.4" fill="#FBF8F1" stroke="#3E7B4F" stroke-width="3.6"><title>白帝城托孤 · 223</title></circle>
 <circle class="stn" data-lines="1" cx="2048" cy="256" r="5.4" fill="#FBF8F1" stroke="#3E7B4F" stroke-width="3.6"><title>蜀汉灭亡 · 263</title></circle>
 <circle class="stn" data-lines="2" cx="0" cy="448" r="5.4" fill="#FBF8F1" stroke="#C4122F" stroke-width="3.6"><title>孙坚起兵 · 184</title></circle>
@@ -110,22 +110,22 @@ footnote: 依《三国演义》情节绘制，部分为小说演绎，与正史�
 </g>
 <g class="labels">
 <text class="lbl" data-lines="0" text-anchor="middle"><tspan x="0" y="33.1">曹操起兵</tspan><tspan class="nt" x="0" y="49.2">189</tspan></text>
-<text class="lbl" data-lines="0 1 2" text-anchor="middle"><tspan x="192" y="184.1" class="b" font-size="15.4">讨伐董卓</tspan><tspan class="nt" x="192" y="200.6">190 · 十八路诸侯</tspan></text>
+<text class="lbl" data-lines="0 1 2" text-anchor="middle"><tspan x="192" y="182.6" class="b" font-size="15.4">讨伐董卓</tspan><tspan class="nt" x="192" y="199.1">190 · 十八路诸侯</tspan></text>
 <text class="lbl" data-lines="0" text-anchor="middle"><tspan x="384" y="33.1">官渡之战</tspan><tspan class="nt" x="384" y="49.2">200 · 以少胜多</tspan></text>
 <text class="lbl" data-lines="0" text-anchor="middle"><tspan x="576" y="33.1">北征乌桓</tspan><tspan class="nt" x="576" y="49.2">207 · 统一北方</tspan></text>
-<text class="lbl" data-lines="0 1 2" text-anchor="middle"><tspan x="768" y="184.1" class="b" font-size="15.4">赤壁之战</tspan><tspan class="nt" x="768" y="200.6">208 · 火烧连环船</tspan></text>
+<text class="lbl" data-lines="0 1 2" text-anchor="middle"><tspan x="768" y="182.6" class="b" font-size="15.4">赤壁之战</tspan><tspan class="nt" x="768" y="199.1">208 · 火烧连环船</tspan></text>
 <text class="lbl" data-lines="0" text-anchor="middle"><tspan x="960" y="33.1">曹操称魏王</tspan><tspan class="nt" x="960" y="49.2">216</tspan></text>
 <text class="lbl" data-lines="0" text-anchor="middle"><tspan x="1152" y="33.1">曹丕称帝</tspan><tspan class="nt" x="1152" y="49.2">220 · 汉室终结</tspan></text>
 <text class="lbl" data-lines="0" text-anchor="middle"><tspan x="1472" y="33.1">街亭之战</tspan><tspan class="nt" x="1472" y="49.2">228 · 挥泪斩马谡</tspan></text>
-<text class="lbl" data-lines="0 1" text-anchor="middle"><tspan x="1856" y="29.9" class="b" font-size="15.4">五丈原</tspan><tspan class="nt" x="1856" y="46.4">234 · 星落秋风</tspan></text>
+<text class="lbl" data-lines="0 1" text-anchor="middle"><tspan x="1856" y="29.2" class="b" font-size="15.4">五丈原</tspan><tspan class="nt" x="1856" y="45.7">234 · 星落秋风</tspan></text>
 <text class="lbl" data-lines="0" text-anchor="middle"><tspan x="2048" y="33.1">高平陵之变</tspan><tspan class="nt" x="2048" y="49.2">249 · 司马氏掌权</tspan></text>
-<text class="lbl" data-lines="0 1 2" text-anchor="start"><tspan x="2255.2" y="253.7" class="b" font-size="15.4">三分归晋</tspan><tspan class="nt" x="2255.2" y="270.2">280 · 天下一统</tspan></text>
+<text class="lbl" data-lines="0 1 2" text-anchor="start"><tspan x="2256.7" y="253.7" class="b" font-size="15.4">三分归晋</tspan><tspan class="nt" x="2256.7" y="270.2">280 · 天下一统</tspan></text>
 <text class="lbl" data-lines="1" text-anchor="middle"><tspan x="0" y="225.1">桃园结义</tspan><tspan class="nt" x="0" y="241.2">184</tspan></text>
 <text class="lbl" data-lines="1" text-anchor="middle"><tspan x="480" y="225.1">三顾茅庐</tspan><tspan class="nt" x="480" y="241.2">207 · 隆中对</tspan></text>
 <text class="lbl" data-lines="1" text-anchor="middle"><tspan x="960" y="225.1">入主益州</tspan><tspan class="nt" x="960" y="241.2">214</tspan></text>
 <text class="lbl" data-lines="1" text-anchor="middle"><tspan x="1088" y="225.1">汉中称王</tspan><tspan class="nt" x="1088" y="241.2">219</tspan></text>
-<text class="lbl" data-lines="1 2" text-anchor="middle"><tspan x="1278.2" y="481.4" class="b">败走麦城</tspan><tspan class="nt" x="1278.2" y="497.5">219 · 关羽殒命</tspan></text>
-<text class="lbl" data-lines="1 2" text-anchor="middle"><tspan x="1473.8" y="484.2" class="b" font-size="15.4">夷陵之战</tspan><tspan class="nt" x="1473.8" y="500.6">222 · 火烧连营</tspan></text>
+<text class="lbl" data-lines="1 2" text-anchor="middle"><tspan x="1277.2" y="481" class="b">败走麦城</tspan><tspan class="nt" x="1277.2" y="497.1">219 · 关羽殒命</tspan></text>
+<text class="lbl" data-lines="1 2" text-anchor="middle"><tspan x="1474.8" y="484.4" class="b" font-size="15.4">夷陵之战</tspan><tspan class="nt" x="1474.8" y="500.9">222 · 火烧连营</tspan></text>
 <text class="lbl" data-lines="1" text-anchor="start"><tspan x="1672" y="277">白帝城托孤</tspan><tspan class="nt" x="1672" y="293.1">223</tspan></text>
 <text class="lbl" data-lines="1" text-anchor="middle"><tspan x="2048" y="281.3">蜀汉灭亡</tspan><tspan class="nt" x="2048" y="297.4">263</tspan></text>
 <text class="lbl" data-lines="2" text-anchor="middle"><tspan x="0" y="473.3">孙坚起兵</tspan><tspan class="nt" x="0" y="489.4">184</tspan></text>
@@ -140,10 +140,10 @@ footnote: 依《三国演义》情节绘制，部分为小说演绎，与正史�
 <text class="sub" x="54" y="119.4">魏、蜀、吴三条线路，从桃园结义到三分归晋（公元 184 – 280 年）</text>
 </g>
 <g class="legend">
-<g class="lgi" data-line="0"><line x1="58.3" y1="693.3" x2="85.8" y2="693.3" stroke="#2C5C8F" stroke-width="8.5" stroke-linecap="round"/><text class="lg" x="100" y="698.4">魏</text><text class="lgd" x="100" y="713.7">曹操 · 曹丕 · 司马懿</text></g>
-<g class="lgi" data-line="1"><line x1="233.5" y1="693.3" x2="261" y2="693.3" stroke="#3E7B4F" stroke-width="8.5" stroke-linecap="round"/><text class="lg" x="275.3" y="698.4">蜀</text><text class="lgd" x="275.3" y="713.7">刘备 · 关羽 · 诸葛亮</text></g>
-<g class="lgi" data-line="2"><line x1="408.8" y1="693.3" x2="436.3" y2="693.3" stroke="#C4122F" stroke-width="8.5" stroke-linecap="round"/><text class="lg" x="450.5" y="698.4">吴</text><text class="lgd" x="450.5" y="713.7">孙坚 · 孙策 · 孙权</text></g>
+<g class="lgi" data-line="0"><line x1="58.3" y1="694.3" x2="85.8" y2="694.3" stroke="#2C5C8F" stroke-width="8.5" stroke-linecap="round"/><text class="lg" x="100" y="699.3">魏</text><text class="lgd" x="100" y="714.7">曹操 · 曹丕 · 司马懿</text></g>
+<g class="lgi" data-line="1"><line x1="233.5" y1="694.3" x2="261" y2="694.3" stroke="#3E7B4F" stroke-width="8.5" stroke-linecap="round"/><text class="lg" x="275.3" y="699.3">蜀</text><text class="lgd" x="275.3" y="714.7">刘备 · 关羽 · 诸葛亮</text></g>
+<g class="lgi" data-line="2"><line x1="408.8" y1="694.3" x2="436.3" y2="694.3" stroke="#C4122F" stroke-width="8.5" stroke-linecap="round"/><text class="lg" x="450.5" y="699.3">吴</text><text class="lgd" x="450.5" y="714.7">孙坚 · 孙策 · 孙权</text></g>
 </g>
-<text class="ft" x="54" y="762.9">依《三国演义》情节绘制，部分为小说演绎，与正史不尽相同。年份为公元纪年。</text>
-<text class="ft" x="2531" y="762.9" text-anchor="end" opacity="0.8">用 metro-anything 绘制</text>
+<text class="ft" x="54" y="763.8">依《三国演义》情节绘制，部分为小说演绎，与正史不尽相同。年份为公元纪年。</text>
+<text class="ft" x="2531" y="763.8" text-anchor="end" opacity="0.8">用 metro-anything 绘制</text>
 </svg>

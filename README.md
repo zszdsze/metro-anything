@@ -68,6 +68,12 @@ No API keys, no `npm install`. The renderer is one zero-dependency JavaScript fi
 
 <table>
   <tr>
+    <td colspan="2"><a href="examples/claude-code.svg"><img src="examples/claude-code.png" alt="The Claude Code Metro in the paper theme: six lines (Subagents, Instructions and Memory, Skills and Commands, Tools and MCP, Automation, Permissions and Control) run from CLAUDE.md, SKILL.md, settings.json and the built-in tools to a four-line hub at Plugins, with interchanges at Auto memory, context: fork, settings.json and PreToolUse."></a></td>
+  </tr>
+  <tr>
+    <td colspan="2"><sub><b>Product.</b> The Claude Code Metro: six ways to extend, customize and automate Claude Code, and the stations where they meet (Plugins is the four-line hub). An agent drew it with the skill and checked every station against the Claude Code docs and CLI help. <a href="examples/claude-code.metro">source</a></sub></td>
+  </tr>
+  <tr>
     <td colspan="2"><a href="examples/how-metro-works.svg"><img src="examples/how-metro-works.png" alt="How a .metro File Becomes a Picture: the CLI, the playground and the gallery build each enter on their own line, merge into one trunk through compile(), parse(), routing, parallel tracks, label placement and lint() inside a metro-core.mjs zone, then fan out to the HTML page, the live preview and a png.mjs zone that drives headless Chrome."></a></td>
   </tr>
   <tr>

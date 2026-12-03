@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1329 739" width="1329" height="739" role="img" aria-label="metro-anything" class="metro-map" data-theme="classic">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1268 739" width="1268" height="739" role="img" aria-label="metro-anything" class="metro-map" data-theme="classic">
 <title>metro-anything</title>
 <desc>Turn anything into a subway map</desc>
-<metadata id="metro-source" data-generator="metro-anything 0.2.0"><![CDATA[# metro-anything
+<metadata id="metro-source" data-generator="metro-anything 0.3.0"><![CDATA[# metro-anything
 > Turn anything into a subway map
 
 ## Roadmaps [red]
@@ -58,7 +58,7 @@ credit: off
 .metro-map .ft{font-size:11px;fill:#6F7079;}
 .metro-map .ln,.metro-map .cs{fill:none;stroke-linecap:round;stroke-linejoin:round;}
 </style>
-<rect width="1329" height="739" fill="#FFFFFF"/>
+<rect width="1268" height="739" fill="#FFFFFF"/>
 <g transform="translate(12.5,188.3)">
 <g class="lines">
 <g class="line" data-line="0"><title>Roadmaps</title>
@@ -85,9 +85,9 @@ credit: off
 <g class="stations">
 <circle class="stn" data-lines="0" cx="192" cy="0" r="5.4" fill="#FFFFFF" stroke="#E1251B" stroke-width="3.6"><title>Q1 Plan</title></circle>
 <circle class="stn" data-lines="0" cx="384" cy="0" r="5.4" fill="#FFFFFF" stroke="#E1251B" stroke-width="3.6"><title>Launch Day</title></circle>
-<circle class="stn" data-lines="0 1 2 3 4" cx="635.6" cy="256" r="31.1" fill="#FFFFFF" stroke="#1B1B1F" stroke-width="3.1"><title>Your Agent · Claude Code · Codex · Cursor …</title></circle>
-<path class="stn" data-lines="0 1 2 3 4" d="M888.9,233.9 L888.9,278.1 A7.1 7.1 0 0 0 903.1,278.1 L903.1,233.9 A7.1 7.1 0 0 0 888.9,233.9 Z" fill="#FFFFFF" stroke="#1B1B1F" stroke-width="3.1"><title>.metro file · ~40 lines of text</title></path>
-<path class="stn" data-lines="0 1 2 3 4" d="M1143.4,233.9 L1143.4,278.1 A8.6 8.6 0 0 0 1160.6,278.1 L1160.6,233.9 A8.6 8.6 0 0 0 1143.4,233.9 Z" fill="#FFFFFF" stroke="#1B1B1F" stroke-width="3.1"><title>Subway Map · SVG · HTML · PNG</title></path>
+<circle class="stn" data-lines="0 1 2 3 4" cx="640" cy="256" r="33.6" fill="#FFFFFF" stroke="#1B1B1F" stroke-width="3.1"><title>Your Agent · Claude Code · Codex · Cursor …</title></circle>
+<path class="stn" data-lines="0 1 2 3 4" d="M887.1,233.9 L887.1,278.1 A8.9 8.9 0 0 0 904.9,278.1 L904.9,233.9 A8.9 8.9 0 0 0 887.1,233.9 Z" fill="#FFFFFF" stroke="#1B1B1F" stroke-width="3.1"><title>.metro file · ~40 lines of text</title></path>
+<path class="stn" data-lines="0 1 2 3 4" d="M1140.5,233.9 L1140.5,278.1 A11.5 11.5 0 0 0 1163.5,278.1 L1163.5,233.9 A11.5 11.5 0 0 0 1140.5,233.9 Z" fill="#FFFFFF" stroke="#1B1B1F" stroke-width="3.1"><title>Subway Map · SVG · HTML · PNG</title></path>
 <circle class="stn" data-lines="1" cx="192" cy="128" r="5.4" fill="#FFFFFF" stroke="#0F62C9" stroke-width="3.6"><title>Auth Flow</title></circle>
 <circle class="stn" data-lines="1" cx="512" cy="128" r="5.4" fill="#FFFFFF" stroke="#0F62C9" stroke-width="3.6"><title>Data Pipeline</title></circle>
 <circle class="stn" data-lines="2" cx="64" cy="256" r="5.4" fill="#FFFFFF" stroke="#00A04A" stroke-width="3.6"><title>Python</title></circle>
@@ -100,9 +100,9 @@ credit: off
 <g class="labels">
 <text class="lbl" data-lines="0" text-anchor="middle"><tspan x="192" y="-16.1">Q1 Plan</tspan></text>
 <text class="lbl" data-lines="0" text-anchor="middle"><tspan x="384" y="-16.1">Launch Day</tspan></text>
-<text class="lbl" data-lines="0 1 2 3 4" text-anchor="start"><tspan x="668.8" y="203.9" class="b" font-size="15.4">Your Agent</tspan><tspan class="nt" x="668.8" y="220.3">Claude Code · Codex · Cursor …</tspan></text>
-<text class="lbl" data-lines="0 1 2 3 4" text-anchor="start"><tspan x="907.5" y="203.9" class="b">.metro file</tspan><tspan class="nt" x="907.5" y="220">~40 lines of text</tspan></text>
-<text class="lbl" data-lines="0 1 2 3 4" text-anchor="start"><tspan x="1164.9" y="202.1" class="b" font-size="15.4">Subway Map</tspan><tspan class="nt" x="1164.9" y="218.6">SVG · HTML · PNG</tspan></text>
+<text class="lbl" data-lines="0 1 2 3 4" text-anchor="start"><tspan x="668.1" y="209" class="b" font-size="15.4">Your Agent</tspan><tspan class="nt" x="668.1" y="225.5">Claude Code · Codex · Cursor …</tspan></text>
+<text class="lbl" data-lines="0 1 2 3 4" text-anchor="start"><tspan x="909.2" y="202.2" class="b">.metro file</tspan><tspan class="nt" x="909.2" y="218.3">~40 lines of text</tspan></text>
+<text class="lbl" data-lines="0 1 2 3 4" text-anchor="middle"><tspan x="1152" y="196.9" class="b" font-size="15.4">Subway Map</tspan><tspan class="nt" x="1152" y="213.3">SVG · HTML · PNG</tspan></text>
 <text class="lbl" data-lines="1" text-anchor="middle"><tspan x="192" y="111.9">Auth Flow</tspan></text>
 <text class="lbl" data-lines="1" text-anchor="middle"><tspan x="512" y="111.9">Data Pipeline</tspan></text>
 <text class="lbl" data-lines="2" text-anchor="middle"><tspan x="64" y="239.9">Python</tspan></text>

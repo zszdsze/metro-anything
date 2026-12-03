@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3501 1174" width="3501" height="1174" role="img" aria-label="The History of the Internet" class="metro-map" data-theme="classic">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3501 1175" width="3501" height="1175" role="img" aria-label="The History of the Internet" class="metro-map" data-theme="classic">
 <title>The History of the Internet</title>
 <desc>Five threads, from the Memex to ChatGPT · 1945 → 2022</desc>
-<metadata id="metro-source" data-generator="metro-anything 0.2.0"><![CDATA[# The History of the Internet
+<metadata id="metro-source" data-generator="metro-anything 0.3.0"><![CDATA[# The History of the Internet
 > Five threads, from the Memex to ChatGPT · 1945 → 2022
 
 footnote: Time runs left to right, not to scale. Years are first launch, release or publication.
@@ -83,8 +83,8 @@ zone: Dot-com bubble @ 30,2 36,4
 .metro-map .ft{font-size:11px;fill:#6F7079;}
 .metro-map .ln,.metro-map .cs{fill:none;stroke-linecap:round;stroke-linejoin:round;}
 </style>
-<rect width="3501" height="1174" fill="#FFFFFF"/>
-<g transform="translate(127.4,205.8)">
+<rect width="3501" height="1175" fill="#FFFFFF"/>
+<g transform="translate(127.4,206.3)">
 <g class="zones">
 <rect x="1884.8" y="92.8" width="454.4" height="198.4" rx="17.9" fill="#F3F4F6"/>
 <text class="zn" x="1896.8" y="113.7">DOT-COM BUBBLE</text>
@@ -116,21 +116,21 @@ zone: Dot-com bubble @ 30,2 36,4
 <circle class="stn" data-lines="0" cx="192" cy="192" r="5.4" fill="#FFFFFF" stroke="#E1251B" stroke-width="3.6"><title>Hypertext · 1965 · Ted Nelson</title></circle>
 <circle class="stn" data-lines="0" cx="384" cy="192" r="5.4" fill="#FFFFFF" stroke="#E1251B" stroke-width="3.6"><title>Mother of All Demos · 1968 · Douglas Engelbart</title></circle>
 <circle class="stn" data-lines="0" cx="1088" cy="192" r="5.4" fill="#FFFFFF" stroke="#E1251B" stroke-width="3.6"><title>HyperCard · 1987 · Apple</title></circle>
-<circle class="stn" data-lines="0 2" cx="1344" cy="192" r="8.6" fill="#FFFFFF" stroke="#1B1B1F" stroke-width="3.1"><title>World Wide Web · 1991 · Berners-Lee, CERN</title></circle>
+<circle class="stn" data-lines="0 2" cx="1344" cy="192" r="9.3" fill="#FFFFFF" stroke="#1B1B1F" stroke-width="3.1"><title>World Wide Web · 1991 · Berners-Lee, CERN</title></circle>
 <circle class="stn" data-lines="0" cx="1536" cy="192" r="5.4" fill="#FFFFFF" stroke="#E1251B" stroke-width="3.6"><title>Mosaic · 1993 · NCSA browser</title></circle>
 <circle class="stn" data-lines="0 1" cx="1728" cy="0" r="7.1" fill="#FFFFFF" stroke="#1B1B1F" stroke-width="3.1"><title>Netscape · 1994 · browser; IPO 1995</title></circle>
 <circle class="stn" data-lines="0" cx="2048" cy="0" r="5.4" fill="#FFFFFF" stroke="#E1251B" stroke-width="3.6"><title>Google · 1998 · PageRank search</title></circle>
 <circle class="stn" data-lines="0" cx="2304" cy="0" r="5.4" fill="#FFFFFF" stroke="#E1251B" stroke-width="3.6"><title>Wikipedia · 2001 · anyone can edit</title></circle>
 <circle class="stn" data-lines="0" cx="2880" cy="0" r="5.4" fill="#FFFFFF" stroke="#E1251B" stroke-width="3.6"><title>Chrome · 2008 · Google's browser</title></circle>
-<circle class="stn" data-lines="0" cx="3264" cy="0" r="6.5" fill="#FFFFFF" stroke="#E1251B" stroke-width="3.6"><title>ChatGPT · 2022 · OpenAI chatbot</title></circle>
+<circle class="stn" data-lines="0" cx="3264" cy="0" r="7.1" fill="#FFFFFF" stroke="#E1251B" stroke-width="3.6"><title>ChatGPT · 2022 · OpenAI chatbot</title></circle>
 <circle class="stn" data-lines="1" cx="1920" cy="192" r="5.4" fill="#FFFFFF" stroke="#8A3FA8" stroke-width="3.6"><title>Amazon · 1995 · online bookstore</title></circle>
 <circle class="stn" data-lines="1" cx="2240" cy="192" r="5.4" fill="#FFFFFF" stroke="#8A3FA8" stroke-width="3.6"><title>Dot-com Crash · 2000 · the bubble bursts</title></circle>
 <circle class="stn" data-lines="1 2" cx="2624" cy="384" r="7.1" fill="#FFFFFF" stroke="#1B1B1F" stroke-width="3.1"><title>AWS · 2006 · cloud for rent</title></circle>
 <circle class="stn" data-lines="1" cx="2880" cy="192" r="5.4" fill="#FFFFFF" stroke="#8A3FA8" stroke-width="3.6"><title>Bitcoin · 2009 · genesis block</title></circle>
 <circle class="stn" data-lines="2" cx="192" cy="384" r="5.4" fill="#FFFFFF" stroke="#0F62C9" stroke-width="3.6"><title>Packet Switching · 1964 · Paul Baran, RAND</title></circle>
-<circle class="stn" data-lines="2" cx="384" cy="384" r="6.5" fill="#FFFFFF" stroke="#0F62C9" stroke-width="3.6"><title>ARPANET · 1969 · UCLA to SRI</title></circle>
+<circle class="stn" data-lines="2" cx="384" cy="384" r="7.1" fill="#FFFFFF" stroke="#0F62C9" stroke-width="3.6"><title>ARPANET · 1969 · UCLA to SRI</title></circle>
 <circle class="stn" data-lines="2 3" cx="576" cy="384" r="7.1" fill="#FFFFFF" stroke="#1B1B1F" stroke-width="3.1"><title>Email · 1971 · Ray Tomlinson's @</title></circle>
-<circle class="stn" data-lines="2" cx="960" cy="384" r="6.5" fill="#FFFFFF" stroke="#0F62C9" stroke-width="3.6"><title>TCP/IP · 1983 · ARPANET switches over</title></circle>
+<circle class="stn" data-lines="2" cx="960" cy="384" r="7.1" fill="#FFFFFF" stroke="#0F62C9" stroke-width="3.6"><title>TCP/IP · 1983 · ARPANET switches over</title></circle>
 <circle class="stn" data-lines="2" cx="1152" cy="384" r="5.4" fill="#FFFFFF" stroke="#0F62C9" stroke-width="3.6"><title>NSFNET · 1986 · university backbone</title></circle>
 <circle class="stn" data-lines="2" cx="1728" cy="384" r="5.4" fill="#FFFFFF" stroke="#0F62C9" stroke-width="3.6"><title>Commercial Internet · 1995 · NSFNET retired</title></circle>
 <circle class="stn" data-lines="2" cx="1920" cy="384" r="5.4" fill="#FFFFFF" stroke="#0F62C9" stroke-width="3.6"><title>Wi-Fi · 1997 · IEEE 802.11</title></circle>
@@ -145,7 +145,7 @@ zone: Dot-com bubble @ 30,2 36,4
 <circle class="stn" data-lines="3" cx="2112" cy="576" r="5.4" fill="#FFFFFF" stroke="#00A04A" stroke-width="3.6"><title>Blogger · 1999 · blogs for everyone</title></circle>
 <circle class="stn" data-lines="3" cx="2432" cy="576" r="5.4" fill="#FFFFFF" stroke="#00A04A" stroke-width="3.6"><title>Facebook · 2004 · from a Harvard dorm</title></circle>
 <circle class="stn" data-lines="3" cx="2592" cy="576" r="5.4" fill="#FFFFFF" stroke="#00A04A" stroke-width="3.6"><title>YouTube · 2005 · &quot;Me at the zoo&quot;</title></circle>
-<circle class="stn" data-lines="3 4" cx="2752" cy="672" r="8.6" fill="#FFFFFF" stroke="#1B1B1F" stroke-width="3.1"><title>iPhone · 2007 · Apple</title></circle>
+<circle class="stn" data-lines="3 4" cx="2752" cy="672" r="9.3" fill="#FFFFFF" stroke="#1B1B1F" stroke-width="3.1"><title>iPhone · 2007 · Apple</title></circle>
 <circle class="stn" data-lines="3" cx="2976" cy="576" r="5.4" fill="#FFFFFF" stroke="#00A04A" stroke-width="3.6"><title>TikTok · 2016 · launches as Douyin</title></circle>
 <circle class="stn" data-lines="4" cx="0" cy="768" r="5.4" fill="#FFFFFF" stroke="#F08A00" stroke-width="3.6"><title>Car Phone · 1946 · Bell System, St. Louis</title></circle>
 <circle class="stn" data-lines="4" cx="576" cy="768" r="5.4" fill="#FFFFFF" stroke="#F08A00" stroke-width="3.6"><title>First Cell Call · 1973 · Martin Cooper</title></circle>
@@ -160,21 +160,21 @@ zone: Dot-com bubble @ 30,2 36,4
 <text class="lbl" data-lines="0" text-anchor="middle"><tspan x="192" y="161.1">Hypertext</tspan><tspan class="nt" x="192" y="177.2">1965 · Ted Nelson</tspan></text>
 <text class="lbl" data-lines="0" text-anchor="middle"><tspan x="384" y="161.1">Mother of All Demos</tspan><tspan class="nt" x="384" y="177.2">1968 · Douglas Engelbart</tspan></text>
 <text class="lbl" data-lines="0" text-anchor="middle"><tspan x="1088" y="161.1">HyperCard</tspan><tspan class="nt" x="1088" y="177.2">1987 · Apple</tspan></text>
-<text class="lbl" data-lines="0 2" text-anchor="middle"><tspan x="1344" y="157.9" class="b" font-size="15.4">World Wide Web</tspan><tspan class="nt" x="1344" y="174.4">1991 · Berners-Lee, CERN</tspan></text>
+<text class="lbl" data-lines="0 2" text-anchor="middle"><tspan x="1344" y="157.2" class="b" font-size="15.4">World Wide Web</tspan><tspan class="nt" x="1344" y="173.7">1991 · Berners-Lee, CERN</tspan></text>
 <text class="lbl" data-lines="0" text-anchor="middle"><tspan x="1536" y="217.3">Mosaic</tspan><tspan class="nt" x="1536" y="233.4">1993 · NCSA browser</tspan></text>
 <text class="lbl" data-lines="0 1" text-anchor="middle"><tspan x="1728" y="-32.3" class="b">Netscape</tspan><tspan class="nt" x="1728" y="-16.2">1994 · browser; IPO 1995</tspan></text>
 <text class="lbl" data-lines="0" text-anchor="middle"><tspan x="2048" y="-30.9">Google</tspan><tspan class="nt" x="2048" y="-14.8">1998 · PageRank search</tspan></text>
 <text class="lbl" data-lines="0" text-anchor="middle"><tspan x="2304" y="-30.9">Wikipedia</tspan><tspan class="nt" x="2304" y="-14.8">2001 · anyone can edit</tspan></text>
 <text class="lbl" data-lines="0" text-anchor="middle"><tspan x="2880" y="-30.9">Chrome</tspan><tspan class="nt" x="2880" y="-14.8">2008 · Google's browser</tspan></text>
-<text class="lbl" data-lines="0" text-anchor="middle"><tspan x="3264" y="-32.3" class="b" font-size="15.4">ChatGPT</tspan><tspan class="nt" x="3264" y="-15.8">2022 · OpenAI chatbot</tspan></text>
+<text class="lbl" data-lines="0" text-anchor="middle"><tspan x="3264" y="-32.9" class="b" font-size="15.4">ChatGPT</tspan><tspan class="nt" x="3264" y="-16.4">2022 · OpenAI chatbot</tspan></text>
 <text class="lbl" data-lines="1" text-anchor="start"><tspan x="1928" y="213">Amazon</tspan><tspan class="nt" x="1928" y="229.1">1995 · online bookstore</tspan></text>
 <text class="lbl" data-lines="1" text-anchor="middle"><tspan x="2240" y="217.3">Dot-com Crash</tspan><tspan class="nt" x="2240" y="233.4">2000 · the bubble bursts</tspan></text>
 <text class="lbl" data-lines="1 2" text-anchor="middle"><tspan x="2624" y="410.8" class="b">AWS</tspan><tspan class="nt" x="2624" y="426.9">2006 · cloud for rent</tspan></text>
 <text class="lbl" data-lines="1" text-anchor="middle"><tspan x="2880" y="217.3">Bitcoin</tspan><tspan class="nt" x="2880" y="233.4">2009 · genesis block</tspan></text>
 <text class="lbl" data-lines="2" text-anchor="middle"><tspan x="192" y="353.1">Packet Switching</tspan><tspan class="nt" x="192" y="369.2">1964 · Paul Baran, RAND</tspan></text>
-<text class="lbl" data-lines="2" text-anchor="middle"><tspan x="384" y="351.7" class="b" font-size="15.4">ARPANET</tspan><tspan class="nt" x="384" y="368.2">1969 · UCLA to SRI</tspan></text>
+<text class="lbl" data-lines="2" text-anchor="middle"><tspan x="384" y="351.1" class="b" font-size="15.4">ARPANET</tspan><tspan class="nt" x="384" y="367.6">1969 · UCLA to SRI</tspan></text>
 <text class="lbl" data-lines="2 3" text-anchor="middle"><tspan x="576" y="351.7" class="b">Email</tspan><tspan class="nt" x="576" y="367.8">1971 · Ray Tomlinson's @</tspan></text>
-<text class="lbl" data-lines="2" text-anchor="middle"><tspan x="960" y="351.7" class="b" font-size="15.4">TCP/IP</tspan><tspan class="nt" x="960" y="368.2">1983 · ARPANET switches over</tspan></text>
+<text class="lbl" data-lines="2" text-anchor="middle"><tspan x="960" y="351.1" class="b" font-size="15.4">TCP/IP</tspan><tspan class="nt" x="960" y="367.6">1983 · ARPANET switches over</tspan></text>
 <text class="lbl" data-lines="2" text-anchor="middle"><tspan x="1152" y="409.3">NSFNET</tspan><tspan class="nt" x="1152" y="425.4">1986 · university backbone</tspan></text>
 <text class="lbl" data-lines="2" text-anchor="middle"><tspan x="1728" y="353.1">Commercial Internet</tspan><tspan class="nt" x="1728" y="369.2">1995 · NSFNET retired</tspan></text>
 <text class="lbl" data-lines="2" text-anchor="middle"><tspan x="1920" y="353.1">Wi-Fi</tspan><tspan class="nt" x="1920" y="369.2">1997 · IEEE 802.11</tspan></text>
@@ -189,7 +189,7 @@ zone: Dot-com bubble @ 30,2 36,4
 <text class="lbl" data-lines="3" text-anchor="middle"><tspan x="2112" y="601.3">Blogger</tspan><tspan class="nt" x="2112" y="617.4">1999 · blogs for everyone</tspan></text>
 <text class="lbl" data-lines="3" text-anchor="middle"><tspan x="2432" y="601.3">Facebook</tspan><tspan class="nt" x="2432" y="617.4">2004 · from a Harvard dorm</tspan></text>
 <text class="lbl" data-lines="3" text-anchor="middle"><tspan x="2592" y="601.3">YouTube</tspan><tspan class="nt" x="2592" y="617.4">2005 · &quot;Me at the zoo&quot;</tspan></text>
-<text class="lbl" data-lines="3 4" text-anchor="middle"><tspan x="2752" y="701.5" class="b" font-size="15.4">iPhone</tspan><tspan class="nt" x="2752" y="718">2007 · Apple</tspan></text>
+<text class="lbl" data-lines="3 4" text-anchor="middle"><tspan x="2752" y="702.2" class="b" font-size="15.4">iPhone</tspan><tspan class="nt" x="2752" y="718.7">2007 · Apple</tspan></text>
 <text class="lbl" data-lines="3" text-anchor="middle"><tspan x="2976" y="601.3">TikTok</tspan><tspan class="nt" x="2976" y="617.4">2016 · launches as Douyin</tspan></text>
 <text class="lbl" data-lines="4" text-anchor="middle"><tspan x="0" y="737.1">Car Phone</tspan><tspan class="nt" x="0" y="753.2">1946 · Bell System, St. Louis</tspan></text>
 <text class="lbl" data-lines="4" text-anchor="middle"><tspan x="576" y="737.1">First Cell Call</tspan><tspan class="nt" x="576" y="753.2">1973 · Martin Cooper</tspan></text>
@@ -205,12 +205,12 @@ zone: Dot-com bubble @ 30,2 36,4
 <text class="sub" x="54" y="119.4">Five threads, from the Memex to ChatGPT · 1945 → 2022</text>
 </g>
 <g class="legend">
-<g class="lgi" data-line="0"><line x1="58.3" y1="1065.8" x2="85.8" y2="1065.8" stroke="#E1251B" stroke-width="8.5" stroke-linecap="round"/><text class="lg" x="100" y="1070.8">The Web</text><text class="lgd" x="100" y="1086.2">Linking the world's knowledge</text></g>
-<g class="lgi" data-line="1"><line x1="291.7" y1="1065.8" x2="319.2" y2="1065.8" stroke="#8A3FA8" stroke-width="8.5" stroke-linecap="round"/><text class="lg" x="333.4" y="1070.8">Commerce</text><text class="lgd" x="333.4" y="1086.2">The internet goes to market</text></g>
-<g class="lgi" data-line="2"><line x1="511.4" y1="1065.8" x2="538.9" y2="1065.8" stroke="#0F62C9" stroke-width="8.5" stroke-linecap="round"/><text class="lg" x="553.1" y="1070.8">Networks</text><text class="lgd" x="553.1" y="1086.2">Protocols and pipes</text></g>
-<g class="lgi" data-line="3"><line x1="690.4" y1="1065.8" x2="717.9" y2="1065.8" stroke="#00A04A" stroke-width="8.5" stroke-linecap="round"/><text class="lg" x="732.1" y="1070.8">Social</text><text class="lgd" x="732.1" y="1086.2">People find each other</text></g>
-<g class="lgi" data-line="4"><line x1="882.5" y1="1065.8" x2="910" y2="1065.8" stroke="#F08A00" stroke-width="8.5" stroke-linecap="round"/><text class="lg" x="924.2" y="1070.8">Mobile</text><text class="lgd" x="924.2" y="1086.2">The internet in your pocket</text></g>
+<g class="lgi" data-line="0"><line x1="58.3" y1="1066.3" x2="85.8" y2="1066.3" stroke="#E1251B" stroke-width="8.5" stroke-linecap="round"/><text class="lg" x="100" y="1071.4">The Web</text><text class="lgd" x="100" y="1086.7">Linking the world's knowledge</text></g>
+<g class="lgi" data-line="1"><line x1="291.7" y1="1066.3" x2="319.2" y2="1066.3" stroke="#8A3FA8" stroke-width="8.5" stroke-linecap="round"/><text class="lg" x="333.4" y="1071.4">Commerce</text><text class="lgd" x="333.4" y="1086.7">The internet goes to market</text></g>
+<g class="lgi" data-line="2"><line x1="511.4" y1="1066.3" x2="538.9" y2="1066.3" stroke="#0F62C9" stroke-width="8.5" stroke-linecap="round"/><text class="lg" x="553.1" y="1071.4">Networks</text><text class="lgd" x="553.1" y="1086.7">Protocols and pipes</text></g>
+<g class="lgi" data-line="3"><line x1="690.4" y1="1066.3" x2="717.9" y2="1066.3" stroke="#00A04A" stroke-width="8.5" stroke-linecap="round"/><text class="lg" x="732.1" y="1071.4">Social</text><text class="lgd" x="732.1" y="1086.7">People find each other</text></g>
+<g class="lgi" data-line="4"><line x1="882.5" y1="1066.3" x2="910" y2="1066.3" stroke="#F08A00" stroke-width="8.5" stroke-linecap="round"/><text class="lg" x="924.2" y="1071.4">Mobile</text><text class="lgd" x="924.2" y="1086.7">The internet in your pocket</text></g>
 </g>
-<text class="ft" x="54" y="1135.3">Time runs left to right, not to scale. Years are first launch, release or publication.</text>
-<text class="ft" x="3447" y="1135.3" text-anchor="end" opacity="0.8">drawn with metro-anything</text>
+<text class="ft" x="54" y="1135.9">Time runs left to right, not to scale. Years are first launch, release or publication.</text>
+<text class="ft" x="3447" y="1135.9" text-anchor="end" opacity="0.8">drawn with metro-anything</text>
 </svg>

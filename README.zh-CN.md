@@ -69,6 +69,12 @@ npx skills add zszdsze/metro-anything
 
 <table>
   <tr>
+    <td colspan="2"><a href="examples/claude-code.svg"><img src="examples/claude-code.png" alt="Claude Code 功能地铁图（paper 主题）：子代理、指令与记忆、技能与命令、工具与 MCP、自动化、权限与控制六条线，在 Plugins 汇成四线换乘枢纽。"></a></td>
+  </tr>
+  <tr>
+    <td colspan="2"><sub><b>产品功能。</b>The Claude Code Metro：扩展、定制和自动化 Claude Code 的六条路线，以及它们交汇的车站（Plugins 是四线换乘枢纽）。由 agent 用这个 skill 画出，每个车站都对照了 Claude Code 官方文档和命令行帮助。<a href="examples/claude-code.metro">源文件</a></sub></td>
+  </tr>
+  <tr>
     <td colspan="2"><a href="examples/journey-to-the-west.zh.svg"><img src="examples/journey-to-the-west.zh.png" alt="西游记取经线路图：唐僧、孙悟空、猪八戒、沙僧、白龙马五条线在五行山、鹰愁涧、高老庄、流沙河依次汇入取经主线，观音菩萨的紫线从灵山东行点化四徒，灵山之后五线散开，各成正果。"></a></td>
   </tr>
   <tr>

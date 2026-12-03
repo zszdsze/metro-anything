@@ -1,6 +1,6 @@
 {
   "name": "metro",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "Turn anything into a subway map: learning paths, codebases, roadmaps, histories and stories drawn as transit-style maps (SVG, interactive HTML, PNG).",
   "author": { "name": "zszdsze", "url": "https://github.com/zszdsze" },
   "homepage": "https://github.com/zszdsze/metro-anything",

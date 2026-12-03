@@ -100,14 +100,14 @@ So moving from row 0 to row 3 takes 3 units of x: `@6,0` to `@9,3`. Plan the col
 | --- | --- |
 | `overlap`: two lines drawn on the same track | Give them shared stations along that stretch, or move one line to another row. |
 | `through`: a line passes over a station it doesn't serve | Move the station up or down half a row, or add a waypoint `- @x,y` to steer the line around it. |
-| `label`: a label could not be placed | The message says what the label hits. Space the stations further apart, break the name or the note with `\n`, or, if the message lists free sides, force one with `[n]`, `[se]` … |
+| `label`: a label could not be placed | The message says what the label hits. Space the stations further apart, break the name or the note with `\n`, or, if the message lists free sides, force one with `[n]`, `[se]` … At a hub where lines leave in most directions, no wording helps: reroute one line with a waypoint so two lines leave in the same direction. |
 | `swap`: one line seems to turn into another | Both lines turn at the interchange and line up across it. Let one pass straight through. |
-| `tilt`: an interchange marker is slanted | Parallel lines bend exactly on the station. Move it one unit onto the straight part, or add a waypoint so the bend happens beside it. |
+| `tilt`: an interchange marker is slanted | A line turns exactly on the station while it shares track there (the message names it). This also happens when one line starts or ends where another turns into the bundle. Add a waypoint on the turning line one unit before the station, or move the station one unit along the shared track. |
 | Lines cross between stations | Swap the order of rows, or cross at an interchange instead. A few crossings are fine. |
 | Zigzag (a line keeps bending) | Put consecutive stations on the same row, or on exact diagonals. |
 | Map too wide and flat (`shape` note) | Cut minor stations, or reduce spacing to 2 to 2.5. If it is still too wide, let the line turn down and come back right to left on a lower row (a U-turn); readers follow the line, so the order still reads. |
-| Big empty corner or band (`empty` note, with its coordinates) | Move the shortest line or a branch into it, tighten the spacing there, or add a zone or river. The title, legend and footnote always sit outside the map, so they can't fill it. |
+| Big empty corner or band (`space` note, with its coordinates) | Move the shortest line or a branch into it, tighten the spacing there, or add a zone or river. The title, legend and footnote always sit outside the map, so they can't fill it. |
 
 ## 6. Iterate with the grid
 
-`metro render map.metro --debug -o draft.png` draws the coordinate grid under the map, with the numbers along all four edges and a darker line every 5 units. Look at it, adjust coordinates, re-run `check`, and render again. For a big map, render at `--scale 1` and crop the area you are checking.
+`metro render map.metro --debug -o draft.png` draws the coordinate grid under the map, with the numbers along all four edges and a darker line every 5 units. Look at it, adjust coordinates, re-run `check`, and render again. For a big map, look at one area at a time: `metro png map.metro --crop 10,0,18,6 -o hub.png` (add `--debug` to keep the grid numbers) draws only the window from x 10 to 18 and y 0 to 6, plus half a unit of margin.

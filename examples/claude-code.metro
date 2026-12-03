@@ -1,0 +1,61 @@
+# The Claude Code Metro
+> Six ways to extend, customize and automate Claude Code, and where they meet
+
+theme: paper
+footnote: Unofficial guide · Claude Code features as of December 2026 · checked against the CLI help and code.claude.com/docs
+
+## Subagents [purple] | Delegate to isolated workers
+- Explore @0,0 | built-in code searcher
+- .claude/agents/ @5,0 | define your own
+- Worktrees @10,0 | isolated repo copy
+- Auto memory @12.5,2.5 | notes Claude writes itself
+- context: fork @15,5 | skill runs in a subagent
+- Plugins @17.5,7.5 [major] | one installable bundle
+
+## Instructions & Memory [blue] | What Claude reads and remembers
+- /init @0,2.5 | generates a CLAUDE.md
+- CLAUDE.md @3.25,2.5 [major] | read at session start
+- .claude/rules/ @6.5,2.5 | modular, path-scoped
+- AGENTS.md @9.5,2.5 | read if no CLAUDE.md
+- Auto memory
+- /memory @15,0 | edit and browse memory
+- Output styles @19,0 | role, tone and format
+
+## Skills & Commands [orange] | Know-how loaded on demand
+- SKILL.md @0,5 [major] | loads when relevant
+- Bundled skills @5,5 | /code-review, /loop …
+- Custom commands @10,5 | merged into skills
+- context: fork
+- Plugins
+- /plugin @20,10 | browse and install
+- Marketplaces @24,10 | catalogs of plugins
+
+## Tools & MCP [green] | Built-in tools, outside services
+- Built-in tools @0,7.5 | Read, Edit, Bash …
+- claude mcp add @4.4,7.5 | connect a server
+- .mcp.json @8.8,7.5 | shared project servers
+- /mcp @13.1,7.5 | connections and OAuth
+- Plugins
+- Tool search @21.25,7.5 | loads tools on demand
+- claude mcp serve @25,7.5 | Claude Code as a server
+
+## Automation [red] | Hooks, scripts and CI
+- settings.json @3.5,10 [major] | holds hooks and permissions
+- PreToolUse @7.5,10 | can block a tool call
+- PostToolUse @11,10 | e.g. format after edits
+- Stop @14.5,10 | when Claude finishes
+- @17.5,10
+- Plugins
+- claude -p @20,5 | non-interactive mode
+- Agent SDK @22.5,2.5 [major] | Python and TypeScript
+- GitHub Actions @25,0 [nw] | @claude in issues and PRs
+
+## Permissions & Control [grey] | What runs without asking
+- Managed settings @0,12.5 | org-wide policy
+- @2.5,10
+- settings.json
+- PreToolUse
+- /permissions @10,12.5 | allow, ask, deny rules
+- Plan mode @14,12.5 | analyze before you edit
+- Auto mode @18,12.5 | classifier reviews actions
+- Sandboxing @22,12.5 | OS limits on shell commands

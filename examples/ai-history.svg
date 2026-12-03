@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2521 981" width="2521" height="981" role="img" aria-label="The AI Metro" class="metro-map" data-theme="classic">
 <title>The AI Metro</title>
 <desc>Seventy-five years of artificial intelligence, 1950 → 2025</desc>
-<metadata id="metro-source" data-generator="metro-anything 0.2.0"><![CDATA[# The AI Metro
+<metadata id="metro-source" data-generator="metro-anything 0.3.0"><![CDATA[# The AI Metro
 > Seventy-five years of artificial intelligence, 1950 → 2025
 
 ## Symbolic AI [red] | Logic, search and hand-written rules
@@ -71,7 +71,7 @@ river: -1,2.7 4,2.4 9,2.9 15,2.5 21,2.8 27,2.4 32,2.7 36,2.5 | THE DATA STREAM
 .metro-map .ln,.metro-map .cs{fill:none;stroke-linecap:round;stroke-linejoin:round;}
 </style>
 <rect width="2521" height="981" fill="#FFFFFF"/>
-<g transform="translate(140.1,141.8)">
+<g transform="translate(140.1,142.3)">
 <g class="rivers">
 <path id="river-0" d="M-64,172.8 C-10.7,169.6 149.3,151.5 256,153.6 C362.7,155.7 458.7,184.5 576,185.6 C693.3,186.7 832,161.1 960,160 C1088,158.9 1216,180.3 1344,179.2 C1472,178.1 1610.7,154.7 1728,153.6 C1845.3,152.5 1952,171.7 2048,172.8 C2144,173.9 2261.3,162.1 2304,160" fill="none" stroke="#D4E7F5" stroke-width="22.1" stroke-linecap="round" stroke-linejoin="round"/>
 <text class="rv" dy="-16.6"><textPath href="#river-0" startOffset="52%" text-anchor="middle">THE DATA STREAM</textPath></text>
@@ -99,7 +99,7 @@ river: -1,2.7 4,2.4 9,2.9 15,2.5 21,2.8 27,2.4 32,2.7 36,2.5 | THE DATA STREAM
 </g>
 </g>
 <g class="stations">
-<circle class="stn" data-lines="0" cx="0" cy="64" r="6.5" fill="#FFFFFF" stroke="#E1251B" stroke-width="3.6"><title>Turing Test · 1950</title></circle>
+<circle class="stn" data-lines="0" cx="0" cy="64" r="7.1" fill="#FFFFFF" stroke="#E1251B" stroke-width="3.6"><title>Turing Test · 1950</title></circle>
 <circle class="stn" data-lines="0" cx="192" cy="64" r="5.4" fill="#FFFFFF" stroke="#E1251B" stroke-width="3.6"><title>Dartmouth · 1956 · &quot;AI&quot; gets its name</title></circle>
 <circle class="stn" data-lines="0 1" cx="384" cy="64" r="7.1" fill="#FFFFFF" stroke="#1B1B1F" stroke-width="3.1"><title>ELIZA · 1966 · the first chatbot</title></circle>
 <circle class="stn" data-lines="0" cx="576" cy="64" r="5.4" fill="#FFFFFF" stroke="#E1251B" stroke-width="3.6"><title>Expert Systems · 1970s–80s</title></circle>
@@ -109,22 +109,22 @@ river: -1,2.7 4,2.4 9,2.9 15,2.5 21,2.8 27,2.4 32,2.7 36,2.5 | THE DATA STREAM
 <circle class="stn" data-lines="1" cx="576" cy="256" r="5.4" fill="#FFFFFF" stroke="#F08A00" stroke-width="3.6"><title>Statistical NLP · 1990s</title></circle>
 <circle class="stn" data-lines="1" cx="832" cy="256" r="5.4" fill="#FFFFFF" stroke="#F08A00" stroke-width="3.6"><title>word2vec · 2013</title></circle>
 <circle class="stn" data-lines="1" cx="1024" cy="256" r="5.4" fill="#FFFFFF" stroke="#F08A00" stroke-width="3.6"><title>Seq2seq · 2014 · plus attention</title></circle>
-<circle class="stn" data-lines="1 2" cx="1216" cy="256" r="8.6" fill="#FFFFFF" stroke="#1B1B1F" stroke-width="3.1"><title>Transformer · 2017 · attention is all you need</title></circle>
+<circle class="stn" data-lines="1 2" cx="1216" cy="256" r="9.3" fill="#FFFFFF" stroke="#1B1B1F" stroke-width="3.1"><title>Transformer · 2017 · attention is all you need</title></circle>
 <circle class="stn" data-lines="1" cx="1408" cy="256" r="5.4" fill="#FFFFFF" stroke="#F08A00" stroke-width="3.6"><title>BERT · 2018</title></circle>
 <circle class="stn" data-lines="1" cx="1536" cy="256" r="5.4" fill="#FFFFFF" stroke="#F08A00" stroke-width="3.6"><title>GPT-3 · 2020 · 175B parameters</title></circle>
-<circle class="stn" data-lines="1 3" cx="1728" cy="256" r="8.6" fill="#FFFFFF" stroke="#1B1B1F" stroke-width="3.1"><title>ChatGPT · 2022 · AI goes mainstream</title></circle>
+<circle class="stn" data-lines="1 3" cx="1728" cy="256" r="9.3" fill="#FFFFFF" stroke="#1B1B1F" stroke-width="3.1"><title>ChatGPT · 2022 · AI goes mainstream</title></circle>
 <circle class="stn" data-lines="1" cx="1856" cy="256" r="5.4" fill="#FFFFFF" stroke="#F08A00" stroke-width="3.6"><title>GPT-4 · 2023</title></circle>
 <circle class="stn" data-lines="1" cx="1984" cy="256" r="5.4" fill="#FFFFFF" stroke="#F08A00" stroke-width="3.6"><title>Llama · 2023 · open weights</title></circle>
 <circle class="stn" data-lines="1" cx="2176" cy="256" r="5.4" fill="#FFFFFF" stroke="#F08A00" stroke-width="3.6"><title>Agents · 2025 · AI that does the work</title></circle>
 <circle class="stn" data-lines="2" cx="128" cy="448" r="5.4" fill="#FFFFFF" stroke="#0F62C9" stroke-width="3.6"><title>Perceptron · 1958</title></circle>
 <circle class="stn" data-lines="2" cx="320" cy="448" r="5.4" fill="#FFFFFF" stroke="#0F62C9" stroke-width="3.6"><title>Backprop · 1986</title></circle>
 <circle class="stn" data-lines="2" cx="512" cy="448" r="5.4" fill="#FFFFFF" stroke="#0F62C9" stroke-width="3.6"><title>LeNet · 1989</title></circle>
-<circle class="stn" data-lines="2" cx="704" cy="448" r="6.5" fill="#FFFFFF" stroke="#0F62C9" stroke-width="3.6"><title>AlexNet · 2012 · the ImageNet moment</title></circle>
+<circle class="stn" data-lines="2" cx="704" cy="448" r="7.1" fill="#FFFFFF" stroke="#0F62C9" stroke-width="3.6"><title>AlexNet · 2012 · the ImageNet moment</title></circle>
 <circle class="stn" data-lines="2 4" cx="832" cy="448" r="7.1" fill="#FFFFFF" stroke="#1B1B1F" stroke-width="3.1"><title>GANs · 2014</title></circle>
 <circle class="stn" data-lines="2" cx="1024" cy="448" r="5.4" fill="#FFFFFF" stroke="#0F62C9" stroke-width="3.6"><title>ResNet · 2015</title></circle>
 <circle class="stn" data-lines="3" cx="512" cy="640" r="5.4" fill="#FFFFFF" stroke="#00A04A" stroke-width="3.6"><title>TD-Gammon · 1992</title></circle>
 <circle class="stn" data-lines="3" cx="960" cy="640" r="5.4" fill="#FFFFFF" stroke="#00A04A" stroke-width="3.6"><title>DQN · 2013 · Atari from pixels</title></circle>
-<circle class="stn" data-lines="3" cx="1152" cy="448" r="6.5" fill="#FFFFFF" stroke="#00A04A" stroke-width="3.6"><title>AlphaGo · 2016 · move 37</title></circle>
+<circle class="stn" data-lines="3" cx="1152" cy="448" r="7.1" fill="#FFFFFF" stroke="#00A04A" stroke-width="3.6"><title>AlphaGo · 2016 · move 37</title></circle>
 <circle class="stn" data-lines="3" cx="1344" cy="448" r="5.4" fill="#FFFFFF" stroke="#00A04A" stroke-width="3.6"><title>AlphaZero · 2017</title></circle>
 <circle class="stn" data-lines="3" cx="1536" cy="448" r="5.4" fill="#FFFFFF" stroke="#00A04A" stroke-width="3.6"><title>RLHF · 2022 · human feedback</title></circle>
 <circle class="stn" data-lines="3" cx="1920" cy="448" r="5.4" fill="#FFFFFF" stroke="#00A04A" stroke-width="3.6"><title>o1 · 2024 · thinks before answering</title></circle>
@@ -136,7 +136,7 @@ river: -1,2.7 4,2.4 9,2.9 15,2.5 21,2.8 27,2.4 32,2.7 36,2.5 | THE DATA STREAM
 <circle class="stn" data-lines="4" cx="1792" cy="640" r="5.4" fill="#FFFFFF" stroke="#8A3FA8" stroke-width="3.6"><title>Sora · 2024 · text to video</title></circle>
 </g>
 <g class="labels">
-<text class="lbl" data-lines="0" text-anchor="middle"><tspan x="0" y="31.7" class="b" font-size="15.4">Turing Test</tspan><tspan class="nt" x="0" y="48.2">1950</tspan></text>
+<text class="lbl" data-lines="0" text-anchor="middle"><tspan x="0" y="31.1" class="b" font-size="15.4">Turing Test</tspan><tspan class="nt" x="0" y="47.6">1950</tspan></text>
 <text class="lbl" data-lines="0" text-anchor="middle"><tspan x="192" y="33.1">Dartmouth</tspan><tspan class="nt" x="192" y="49.2">1956 · &quot;AI&quot; gets its name</tspan></text>
 <text class="lbl" data-lines="0 1" text-anchor="middle"><tspan x="384" y="31.7" class="b">ELIZA</tspan><tspan class="nt" x="384" y="47.8">1966 · the first chatbot</tspan></text>
 <text class="lbl" data-lines="0" text-anchor="middle"><tspan x="576" y="33.1">Expert Systems</tspan><tspan class="nt" x="576" y="49.2">1970s–80s</tspan></text>
@@ -146,22 +146,22 @@ river: -1,2.7 4,2.4 9,2.9 15,2.5 21,2.8 27,2.4 32,2.7 36,2.5 | THE DATA STREAM
 <text class="lbl" data-lines="1" text-anchor="middle"><tspan x="576" y="281.3">Statistical NLP</tspan><tspan class="nt" x="576" y="297.4">1990s</tspan></text>
 <text class="lbl" data-lines="1" text-anchor="middle"><tspan x="832" y="281.3">word2vec</tspan><tspan class="nt" x="832" y="297.4">2013</tspan></text>
 <text class="lbl" data-lines="1" text-anchor="middle"><tspan x="1024" y="281.3">Seq2seq</tspan><tspan class="nt" x="1024" y="297.4">2014 · plus attention</tspan></text>
-<text class="lbl" data-lines="1 2" text-anchor="middle"><tspan x="1216" y="221.9" class="b" font-size="15.4">Transformer</tspan><tspan class="nt" x="1216" y="238.4">2017 · attention is all you need</tspan></text>
+<text class="lbl" data-lines="1 2" text-anchor="middle"><tspan x="1216" y="221.2" class="b" font-size="15.4">Transformer</tspan><tspan class="nt" x="1216" y="237.7">2017 · attention is all you need</tspan></text>
 <text class="lbl" data-lines="1" text-anchor="middle"><tspan x="1408" y="225.1">BERT</tspan><tspan class="nt" x="1408" y="241.2">2018</tspan></text>
 <text class="lbl" data-lines="1" text-anchor="middle"><tspan x="1536" y="225.1">GPT-3</tspan><tspan class="nt" x="1536" y="241.2">2020 · 175B parameters</tspan></text>
-<text class="lbl" data-lines="1 3" text-anchor="middle"><tspan x="1728" y="221.9" class="b" font-size="15.4">ChatGPT</tspan><tspan class="nt" x="1728" y="238.4">2022 · AI goes mainstream</tspan></text>
+<text class="lbl" data-lines="1 3" text-anchor="middle"><tspan x="1728" y="221.2" class="b" font-size="15.4">ChatGPT</tspan><tspan class="nt" x="1728" y="237.7">2022 · AI goes mainstream</tspan></text>
 <text class="lbl" data-lines="1" text-anchor="middle"><tspan x="1856" y="225.1">GPT-4</tspan><tspan class="nt" x="1856" y="241.2">2023</tspan></text>
 <text class="lbl" data-lines="1" text-anchor="middle"><tspan x="1984" y="225.1">Llama</tspan><tspan class="nt" x="1984" y="241.2">2023 · open weights</tspan></text>
 <text class="lbl" data-lines="1" text-anchor="middle"><tspan x="2176" y="225.1">Agents</tspan><tspan class="nt" x="2176" y="241.2">2025 · AI that does the work</tspan></text>
 <text class="lbl" data-lines="2" text-anchor="middle"><tspan x="128" y="417.1">Perceptron</tspan><tspan class="nt" x="128" y="433.2">1958</tspan></text>
 <text class="lbl" data-lines="2" text-anchor="middle"><tspan x="320" y="417.1">Backprop</tspan><tspan class="nt" x="320" y="433.2">1986</tspan></text>
 <text class="lbl" data-lines="2" text-anchor="middle"><tspan x="512" y="417.1">LeNet</tspan><tspan class="nt" x="512" y="433.2">1989</tspan></text>
-<text class="lbl" data-lines="2" text-anchor="middle"><tspan x="704" y="415.7" class="b" font-size="15.4">AlexNet</tspan><tspan class="nt" x="704" y="432.2">2012 · the ImageNet moment</tspan></text>
+<text class="lbl" data-lines="2" text-anchor="middle"><tspan x="704" y="415.1" class="b" font-size="15.4">AlexNet</tspan><tspan class="nt" x="704" y="431.6">2012 · the ImageNet moment</tspan></text>
 <text class="lbl" data-lines="2 4" text-anchor="middle"><tspan x="832" y="415.7" class="b">GANs</tspan><tspan class="nt" x="832" y="431.8">2014</tspan></text>
 <text class="lbl" data-lines="2" text-anchor="middle"><tspan x="1024" y="473.3">ResNet</tspan><tspan class="nt" x="1024" y="489.4">2015</tspan></text>
 <text class="lbl" data-lines="3" text-anchor="middle"><tspan x="512" y="609.1">TD-Gammon</tspan><tspan class="nt" x="512" y="625.2">1992</tspan></text>
 <text class="lbl" data-lines="3" text-anchor="middle"><tspan x="960" y="665.3">DQN</tspan><tspan class="nt" x="960" y="681.4">2013 · Atari from pixels</tspan></text>
-<text class="lbl" data-lines="3" text-anchor="middle"><tspan x="1152" y="415.7" class="b" font-size="15.4">AlphaGo</tspan><tspan class="nt" x="1152" y="432.2">2016 · move 37</tspan></text>
+<text class="lbl" data-lines="3" text-anchor="middle"><tspan x="1152" y="415.1" class="b" font-size="15.4">AlphaGo</tspan><tspan class="nt" x="1152" y="431.6">2016 · move 37</tspan></text>
 <text class="lbl" data-lines="3" text-anchor="middle"><tspan x="1344" y="417.1">AlphaZero</tspan><tspan class="nt" x="1344" y="433.2">2017</tspan></text>
 <text class="lbl" data-lines="3" text-anchor="middle"><tspan x="1536" y="473.3">RLHF</tspan><tspan class="nt" x="1536" y="489.4">2022 · human feedback</tspan></text>
 <text class="lbl" data-lines="3" text-anchor="middle"><tspan x="1920" y="473.3">o1</tspan><tspan class="nt" x="1920" y="489.4">2024 · thinks before answering</tspan></text>
@@ -178,12 +178,12 @@ river: -1,2.7 4,2.4 9,2.9 15,2.5 21,2.8 27,2.4 32,2.7 36,2.5 | THE DATA STREAM
 <text class="sub" x="54" y="119.4">Seventy-five years of artificial intelligence, 1950 → 2025</text>
 </g>
 <g class="legend">
-<g class="lgi" data-line="0"><line x1="58.3" y1="872.4" x2="85.8" y2="872.4" stroke="#E1251B" stroke-width="8.5" stroke-linecap="round"/><text class="lg" x="100" y="877.4">Symbolic AI</text><text class="lgd" x="100" y="892.7">Logic, search and hand-written rules</text></g>
-<g class="lgi" data-line="1"><line x1="322.5" y1="872.4" x2="350" y2="872.4" stroke="#F08A00" stroke-width="8.5" stroke-linecap="round"/><text class="lg" x="364.2" y="877.4">Language Models</text><text class="lgd" x="364.2" y="892.7">From word counts to chat</text></g>
-<g class="lgi" data-line="2"><line x1="532.6" y1="872.4" x2="560.1" y2="872.4" stroke="#0F62C9" stroke-width="8.5" stroke-linecap="round"/><text class="lg" x="574.4" y="877.4">Neural Networks</text><text class="lgd" x="574.4" y="892.7">Learning from data</text></g>
-<g class="lgi" data-line="3"><line x1="727.2" y1="872.4" x2="754.7" y2="872.4" stroke="#00A04A" stroke-width="8.5" stroke-linecap="round"/><text class="lg" x="769" y="877.4">Reinforcement Learning</text><text class="lgd" x="769" y="892.7">Learning by trial and reward</text></g>
-<g class="lgi" data-line="4"><line x1="971.9" y1="872.4" x2="999.4" y2="872.4" stroke="#8A3FA8" stroke-width="8.5" stroke-linecap="round"/><text class="lg" x="1013.6" y="877.4">Generative Media</text><text class="lgd" x="1013.6" y="892.7">Machines that make images and video</text></g>
+<g class="lgi" data-line="0"><line x1="58.3" y1="872.9" x2="85.8" y2="872.9" stroke="#E1251B" stroke-width="8.5" stroke-linecap="round"/><text class="lg" x="100" y="877.9">Symbolic AI</text><text class="lgd" x="100" y="893.3">Logic, search and hand-written rules</text></g>
+<g class="lgi" data-line="1"><line x1="322.5" y1="872.9" x2="350" y2="872.9" stroke="#F08A00" stroke-width="8.5" stroke-linecap="round"/><text class="lg" x="364.2" y="877.9">Language Models</text><text class="lgd" x="364.2" y="893.3">From word counts to chat</text></g>
+<g class="lgi" data-line="2"><line x1="532.6" y1="872.9" x2="560.1" y2="872.9" stroke="#0F62C9" stroke-width="8.5" stroke-linecap="round"/><text class="lg" x="574.4" y="877.9">Neural Networks</text><text class="lgd" x="574.4" y="893.3">Learning from data</text></g>
+<g class="lgi" data-line="3"><line x1="727.2" y1="872.9" x2="754.7" y2="872.9" stroke="#00A04A" stroke-width="8.5" stroke-linecap="round"/><text class="lg" x="769" y="877.9">Reinforcement Learning</text><text class="lgd" x="769" y="893.3">Learning by trial and reward</text></g>
+<g class="lgi" data-line="4"><line x1="971.9" y1="872.9" x2="999.4" y2="872.9" stroke="#8A3FA8" stroke-width="8.5" stroke-linecap="round"/><text class="lg" x="1013.6" y="877.9">Generative Media</text><text class="lgd" x="1013.6" y="893.3">Machines that make images and video</text></g>
 </g>
-<text class="ft" x="54" y="941.9">Dates are the year each idea became widely known. Not to scale.</text>
-<text class="ft" x="2467" y="941.9" text-anchor="end" opacity="0.8">drawn with metro-anything</text>
+<text class="ft" x="54" y="942.4">Dates are the year each idea became widely known. Not to scale.</text>
+<text class="ft" x="2467" y="942.4" text-anchor="end" opacity="0.8">drawn with metro-anything</text>
 </svg>

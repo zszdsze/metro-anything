@@ -51,9 +51,11 @@ Unknown keys produce a warning and are ignored.
 - The note after `|` is drawn small under the label. Good for years, numbers, one-line context. `\n` breaks a note onto two lines, which makes a label narrower.
 - Options can go in brackets anywhere after the name or bare after the coordinates, and several can share one bracket: `[major nw]`.
   - label side: `n`, `s`, `e`, `w`, `ne`, `nw`, `se`, `sw` (also `up`, `down`, `left`, `right`, `above`, `below`, `^`, `v`, `<`, `>`)
-  - `major` (or `!`): bold, slightly larger label and marker
+  - `major` (or `!`): bold, slightly larger label and a bigger marker; an interchange across one to three tracks becomes a ring
   - `planned` (or `?`, `future`): dashed marker; track to and from it is dashed
-- A station served by two or more lines becomes an interchange automatically and is drawn as a white capsule or ring.
+- A station served by two or more lines becomes an interchange automatically and is drawn in white: a capsule across parallel tracks, a ring where lines meet from different directions. Markers grow a little with every line beyond the second.
+- Names can contain any characters except `|` (which starts the note) and square brackets (which hold options): `context: fork`, `/init`, `.claude/`, `claude -p`, `C#` all work. `@` starts the position only when numbers follow it, so `@claude` in a note is fine.
+- Coordinates can be decimals: `@4.5,7.25`.
 - `*` and `•` work as bullets too. A line inside a `## block` that contains `@x,y` but no bullet is accepted as a station.
 
 ### Waypoints
@@ -96,13 +98,13 @@ End a line on the station it started from and it becomes a loop.
 | `crowded` | warn | Two stations are less than one grid unit apart. |
 | `label` | warn | A label could not be placed without touching something. The message names what it hits and, when you forced a side, which sides are free. |
 | `swap` | warn | Two lines both turn at an interchange and line up across it, so one seems to turn into the other. A note instead of a warning where three or more lines meet. |
-| `tilt` | warn | Parallel lines bend exactly at an interchange, so its marker is slanted. Move the station onto the straight part or add a waypoint. |
+| `tilt` | warn | A line turns exactly at an interchange while sharing track, so the marker is slanted. The message names the line; add a waypoint on it or move the station along the shared track. |
 | `option`, `token`, `syntax`, `zone`, `river`, `transfer`, `theme` | warn | Something was not understood and was ignored. |
 | `crossings` | note | Lines cross between stations (fine, but fewer reads better). |
 | `long-label` | note | A label is long; consider `\n`. |
 | `size` | note | Very many stations for one map. |
 | `shape` | note | The rendered map is much wider than tall (over about 2.6:1, measured on the image, not the grid). |
-| `empty` | note | A large empty area inside the map; the message gives its grid coordinates. |
+| `space` | note | A large empty area inside the map; the message gives its grid coordinates. |
 | `auto` | note | Stations placed automatically along their row, with the positions chosen. |
 
 `metro check --json` prints `{ ok, diagnostics: [{level, code, message, line}], stats }`. Exit code 1 means errors (or warnings with `--strict`).

@@ -1,0 +1,197 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1779 1202" width="1779" height="1202" role="img" aria-label="The Claude Code Metro" class="metro-map" data-theme="paper">
+<title>The Claude Code Metro</title>
+<desc>Six ways to extend, customize and automate Claude Code, and where they meet</desc>
+<metadata id="metro-source" data-generator="metro-anything 0.3.0"><![CDATA[# The Claude Code Metro
+> Six ways to extend, customize and automate Claude Code, and where they meet
+
+theme: paper
+footnote: Unofficial guide · Claude Code features as of December 2026 · checked against the CLI help and code.claude.com/docs
+
+## Subagents [purple] | Delegate to isolated workers
+- Explore @0,0 | built-in code searcher
+- .claude/agents/ @5,0 | define your own
+- Worktrees @10,0 | isolated repo copy
+- Auto memory @12.5,2.5 | notes Claude writes itself
+- context: fork @15,5 | skill runs in a subagent
+- Plugins @17.5,7.5 [major] | one installable bundle
+
+## Instructions & Memory [blue] | What Claude reads and remembers
+- /init @0,2.5 | generates a CLAUDE.md
+- CLAUDE.md @3.25,2.5 [major] | read at session start
+- .claude/rules/ @6.5,2.5 | modular, path-scoped
+- AGENTS.md @9.5,2.5 | read if no CLAUDE.md
+- Auto memory
+- /memory @15,0 | edit and browse memory
+- Output styles @19,0 | role, tone and format
+
+## Skills & Commands [orange] | Know-how loaded on demand
+- SKILL.md @0,5 [major] | loads when relevant
+- Bundled skills @5,5 | /code-review, /loop …
+- Custom commands @10,5 | merged into skills
+- context: fork
+- Plugins
+- /plugin @20,10 | browse and install
+- Marketplaces @24,10 | catalogs of plugins
+
+## Tools & MCP [green] | Built-in tools, outside services
+- Built-in tools @0,7.5 | Read, Edit, Bash …
+- claude mcp add @4.4,7.5 | connect a server
+- .mcp.json @8.8,7.5 | shared project servers
+- /mcp @13.1,7.5 | connections and OAuth
+- Plugins
+- Tool search @21.25,7.5 | loads tools on demand
+- claude mcp serve @25,7.5 | Claude Code as a server
+
+## Automation [red] | Hooks, scripts and CI
+- settings.json @3.5,10 [major] | holds hooks and permissions
+- PreToolUse @7.5,10 | can block a tool call
+- PostToolUse @11,10 | e.g. format after edits
+- Stop @14.5,10 | when Claude finishes
+- @17.5,10
+- Plugins
+- claude -p @20,5 | non-interactive mode
+- Agent SDK @22.5,2.5 [major] | Python and TypeScript
+- GitHub Actions @25,0 [nw] | @claude in issues and PRs
+
+## Permissions & Control [grey] | What runs without asking
+- Managed settings @0,12.5 | org-wide policy
+- @2.5,10
+- settings.json
+- PreToolUse
+- /permissions @10,12.5 | allow, ask, deny rules
+- Plan mode @14,12.5 | analyze before you edit
+- Auto mode @18,12.5 | classifier reviews actions
+- Sandboxing @22,12.5 | OS limits on shell commands
+]]></metadata>
+<style>
+.metro-map text{font-family:"Helvetica Neue", Helvetica, Arial, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", "Noto Sans SC", sans-serif;}
+.metro-map .lbl{font-size:14px;font-weight:500;fill:#2A2520;paint-order:stroke;stroke:#F4EEE1;stroke-width:3.9px;stroke-linejoin:round;}
+.metro-map .lbl .b{font-weight:700;}
+.metro-map .lbl .nt{font-size:11px;font-weight:400;fill:#7C705F;}
+.metro-map .ttl{font-family:Georgia, "Times New Roman", "Songti SC", STSong, "Noto Serif CJK SC", "Noto Serif SC", serif;font-size:33px;font-weight:700;fill:#2A2520;letter-spacing:-0.01em;}
+.metro-map .sub{font-size:16px;fill:#7C705F;}
+.metro-map .lg{font-size:14px;font-weight:600;fill:#2A2520;}
+.metro-map .lgd{font-size:11px;fill:#7C705F;}
+.metro-map .zn{font-size:10.9px;font-weight:700;letter-spacing:0.08em;fill:#9B8A71;}
+.metro-map .rv{font-size:12.6px;font-style:italic;fill:#5F8781;letter-spacing:0.12em;}
+.metro-map .ft{font-size:11px;fill:#7C705F;}
+.metro-map .ln,.metro-map .cs{fill:none;stroke-linecap:round;stroke-linejoin:round;}
+</style>
+<rect width="1779" height="1202" fill="#F4EEE1"/>
+<g transform="translate(116.5,203)">
+<g class="lines">
+<g class="line" data-line="0"><title>Subagents · Delegate to isolated workers</title>
+<path class="cs" d="M0,0 L320,0 L633.2,0 A16.4 16.4 0 0 1 644.8,4.8 L800,160 L960,320 L963.9,316.1 L1123.9,476.1" stroke="#F4EEE1" stroke-width="12.8"/>
+<path class="ln" d="M0,0 L320,0 L633.2,0 A16.4 16.4 0 0 1 644.8,4.8 L800,160 L960,320 L963.9,316.1 L1123.9,476.1" stroke="#6B4E8E" stroke-width="8.5"/>
+</g>
+<g class="line" data-line="1"><title>Instructions &amp; Memory · What Claude reads and remembers</title>
+<path class="cs" d="M0,160 L208,160 L416,160 L608,160 L793.2,160 A16.4 16.4 0 0 0 804.8,155.2 L955.2,4.8 A16.4 16.4 0 0 1 966.8,0 L1216,0" stroke="#F4EEE1" stroke-width="12.8"/>
+<path class="ln" d="M0,160 L208,160 L416,160 L608,160 L793.2,160 A16.4 16.4 0 0 0 804.8,155.2 L955.2,4.8 A16.4 16.4 0 0 1 966.8,0 L1216,0" stroke="#2C5C8F" stroke-width="8.5"/>
+</g>
+<g class="line" data-line="2"><title>Skills &amp; Commands · Know-how loaded on demand</title>
+<path class="cs" d="M0,320 L320,320 L640,320 L945.4,320 A16.4 16.4 0 0 1 957,324.8 L1116.1,483.9 L1120,480 L1275.2,635.2 A16.4 16.4 0 0 0 1286.8,640 L1536,640" stroke="#F4EEE1" stroke-width="12.8"/>
+<path class="ln" d="M0,320 L320,320 L640,320 L945.4,320 A16.4 16.4 0 0 1 957,324.8 L1116.1,483.9 L1120,480 L1275.2,635.2 A16.4 16.4 0 0 0 1286.8,640 L1536,640" stroke="#D47B22" stroke-width="8.5"/>
+</g>
+<g class="line" data-line="3"><title>Tools &amp; MCP · Built-in tools, outside services</title>
+<path class="cs" d="M0,480 L281.6,480 L563.2,480 L838.4,480 L1120,480 L1360,480 L1600,480" stroke="#F4EEE1" stroke-width="12.8"/>
+<path class="ln" d="M0,480 L281.6,480 L563.2,480 L838.4,480 L1120,480 L1360,480 L1600,480" stroke="#3E7B4F" stroke-width="8.5"/>
+</g>
+<g class="line" data-line="4"><title>Automation · Hooks, scripts and CI</title>
+<path class="cs" d="M224,634.5 L480,634.5 L480,640 L704,640 L928,640 L1091.2,640 A28.8 28.8 0 0 0 1120,611.2 L1120,486.8 A16.4 16.4 0 0 1 1124.8,475.2 L1280,320 L1440,160 L1600,0" stroke="#F4EEE1" stroke-width="12.8"/>
+<path class="ln" d="M224,634.5 L480,634.5 L480,640 L704,640 L928,640 L1091.2,640 A28.8 28.8 0 0 0 1120,611.2 L1120,486.8 A16.4 16.4 0 0 1 1124.8,475.2 L1280,320 L1440,160 L1600,0" stroke="#C4122F" stroke-width="8.5"/>
+</g>
+<g class="line" data-line="5"><title>Permissions &amp; Control · What runs without asking</title>
+<path class="cs" d="M0,800 L151.6,648.4 A28.8 28.8 0 0 1 171.9,640 L224,640 L224,645.5 L478.7,645.5 A16.4 16.4 0 0 1 490.3,650.3 L635.2,795.2 A16.4 16.4 0 0 0 646.8,800 L896,800 L1152,800 L1408,800" stroke="#F4EEE1" stroke-width="12.8"/>
+<path class="ln" d="M0,800 L151.6,648.4 A28.8 28.8 0 0 1 171.9,640 L224,640 L224,645.5 L478.7,645.5 A16.4 16.4 0 0 1 490.3,650.3 L635.2,795.2 A16.4 16.4 0 0 0 646.8,800 L896,800 L1152,800 L1408,800" stroke="#857B6E" stroke-width="8.5"/>
+</g>
+</g>
+<g class="stations">
+<circle class="stn" data-lines="0" cx="0" cy="0" r="5.4" fill="#FBF8F1" stroke="#6B4E8E" stroke-width="3.6"><title>Explore · built-in code searcher</title></circle>
+<circle class="stn" data-lines="0" cx="320" cy="0" r="5.4" fill="#FBF8F1" stroke="#6B4E8E" stroke-width="3.6"><title>.claude/agents/ · define your own</title></circle>
+<circle class="stn" data-lines="0" cx="640" cy="0" r="5.4" fill="#FBF8F1" stroke="#6B4E8E" stroke-width="3.6"><title>Worktrees · isolated repo copy</title></circle>
+<circle class="stn" data-lines="0 1" cx="800" cy="160" r="7.1" fill="#FBF8F1" stroke="#2A2520" stroke-width="3.1"><title>Auto memory · notes Claude writes itself</title></circle>
+<circle class="stn" data-lines="0 2" cx="958" cy="318" r="13.3" fill="#FBF8F1" stroke="#2A2520" stroke-width="3.1"><title>context: fork · skill runs in a subagent</title></circle>
+<circle class="stn" data-lines="0 2 3 4" cx="1120" cy="480" r="16.3" fill="#FBF8F1" stroke="#2A2520" stroke-width="3.1"><title>Plugins · one installable bundle</title></circle>
+<circle class="stn" data-lines="1" cx="0" cy="160" r="5.4" fill="#FBF8F1" stroke="#2C5C8F" stroke-width="3.6"><title>/init · generates a CLAUDE.md</title></circle>
+<circle class="stn" data-lines="1" cx="208" cy="160" r="7.1" fill="#FBF8F1" stroke="#2C5C8F" stroke-width="3.6"><title>CLAUDE.md · read at session start</title></circle>
+<circle class="stn" data-lines="1" cx="416" cy="160" r="5.4" fill="#FBF8F1" stroke="#2C5C8F" stroke-width="3.6"><title>.claude/rules/ · modular, path-scoped</title></circle>
+<circle class="stn" data-lines="1" cx="608" cy="160" r="5.4" fill="#FBF8F1" stroke="#2C5C8F" stroke-width="3.6"><title>AGENTS.md · read if no CLAUDE.md</title></circle>
+<circle class="stn" data-lines="1" cx="960" cy="0" r="5.4" fill="#FBF8F1" stroke="#2C5C8F" stroke-width="3.6"><title>/memory · edit and browse memory</title></circle>
+<circle class="stn" data-lines="1" cx="1216" cy="0" r="5.4" fill="#FBF8F1" stroke="#2C5C8F" stroke-width="3.6"><title>Output styles · role, tone and format</title></circle>
+<circle class="stn" data-lines="2" cx="0" cy="320" r="7.1" fill="#FBF8F1" stroke="#D47B22" stroke-width="3.6"><title>SKILL.md · loads when relevant</title></circle>
+<circle class="stn" data-lines="2" cx="320" cy="320" r="5.4" fill="#FBF8F1" stroke="#D47B22" stroke-width="3.6"><title>Bundled skills · /code-review, /loop …</title></circle>
+<circle class="stn" data-lines="2" cx="640" cy="320" r="5.4" fill="#FBF8F1" stroke="#D47B22" stroke-width="3.6"><title>Custom commands · merged into skills</title></circle>
+<circle class="stn" data-lines="2" cx="1280" cy="640" r="5.4" fill="#FBF8F1" stroke="#D47B22" stroke-width="3.6"><title>/plugin · browse and install</title></circle>
+<circle class="stn" data-lines="2" cx="1536" cy="640" r="5.4" fill="#FBF8F1" stroke="#D47B22" stroke-width="3.6"><title>Marketplaces · catalogs of plugins</title></circle>
+<circle class="stn" data-lines="3" cx="0" cy="480" r="5.4" fill="#FBF8F1" stroke="#3E7B4F" stroke-width="3.6"><title>Built-in tools · Read, Edit, Bash …</title></circle>
+<circle class="stn" data-lines="3" cx="281.6" cy="480" r="5.4" fill="#FBF8F1" stroke="#3E7B4F" stroke-width="3.6"><title>claude mcp add · connect a server</title></circle>
+<circle class="stn" data-lines="3" cx="563.2" cy="480" r="5.4" fill="#FBF8F1" stroke="#3E7B4F" stroke-width="3.6"><title>.mcp.json · shared project servers</title></circle>
+<circle class="stn" data-lines="3" cx="838.4" cy="480" r="5.4" fill="#FBF8F1" stroke="#3E7B4F" stroke-width="3.6"><title>/mcp · connections and OAuth</title></circle>
+<circle class="stn" data-lines="3" cx="1360" cy="480" r="5.4" fill="#FBF8F1" stroke="#3E7B4F" stroke-width="3.6"><title>Tool search · loads tools on demand</title></circle>
+<circle class="stn" data-lines="3" cx="1600" cy="480" r="5.4" fill="#FBF8F1" stroke="#3E7B4F" stroke-width="3.6"><title>claude mcp serve · Claude Code as a server</title></circle>
+<circle class="stn" data-lines="4 5" cx="224" cy="640" r="14.8" fill="#FBF8F1" stroke="#2A2520" stroke-width="3.1"><title>settings.json · holds hooks and permissions</title></circle>
+<circle class="stn" data-lines="4 5" cx="482.8" cy="640" r="13.3" fill="#FBF8F1" stroke="#2A2520" stroke-width="3.1"><title>PreToolUse · can block a tool call</title></circle>
+<circle class="stn" data-lines="4" cx="704" cy="640" r="5.4" fill="#FBF8F1" stroke="#C4122F" stroke-width="3.6"><title>PostToolUse · e.g. format after edits</title></circle>
+<circle class="stn" data-lines="4" cx="928" cy="640" r="5.4" fill="#FBF8F1" stroke="#C4122F" stroke-width="3.6"><title>Stop · when Claude finishes</title></circle>
+<circle class="stn" data-lines="4" cx="1280" cy="320" r="5.4" fill="#FBF8F1" stroke="#C4122F" stroke-width="3.6"><title>claude -p · non-interactive mode</title></circle>
+<circle class="stn" data-lines="4" cx="1440" cy="160" r="7.1" fill="#FBF8F1" stroke="#C4122F" stroke-width="3.6"><title>Agent SDK · Python and TypeScript</title></circle>
+<circle class="stn" data-lines="4" cx="1600" cy="0" r="5.4" fill="#FBF8F1" stroke="#C4122F" stroke-width="3.6"><title>GitHub Actions · @claude in issues and PRs</title></circle>
+<circle class="stn" data-lines="5" cx="0" cy="800" r="5.4" fill="#FBF8F1" stroke="#857B6E" stroke-width="3.6"><title>Managed settings · org-wide policy</title></circle>
+<circle class="stn" data-lines="5" cx="640" cy="800" r="5.4" fill="#FBF8F1" stroke="#857B6E" stroke-width="3.6"><title>/permissions · allow, ask, deny rules</title></circle>
+<circle class="stn" data-lines="5" cx="896" cy="800" r="5.4" fill="#FBF8F1" stroke="#857B6E" stroke-width="3.6"><title>Plan mode · analyze before you edit</title></circle>
+<circle class="stn" data-lines="5" cx="1152" cy="800" r="5.4" fill="#FBF8F1" stroke="#857B6E" stroke-width="3.6"><title>Auto mode · classifier reviews actions</title></circle>
+<circle class="stn" data-lines="5" cx="1408" cy="800" r="5.4" fill="#FBF8F1" stroke="#857B6E" stroke-width="3.6"><title>Sandboxing · OS limits on shell commands</title></circle>
+</g>
+<g class="labels">
+<text class="lbl" data-lines="0" text-anchor="middle"><tspan x="0" y="-30.9">Explore</tspan><tspan class="nt" x="0" y="-14.8">built-in code searcher</tspan></text>
+<text class="lbl" data-lines="0" text-anchor="middle"><tspan x="320" y="-30.9">.claude/agents/</tspan><tspan class="nt" x="320" y="-14.8">define your own</tspan></text>
+<text class="lbl" data-lines="0" text-anchor="middle"><tspan x="640" y="-30.9">Worktrees</tspan><tspan class="nt" x="640" y="-14.8">isolated repo copy</tspan></text>
+<text class="lbl" data-lines="0 1" text-anchor="end"><tspan x="791" y="182.1" class="b">Auto memory</tspan><tspan class="nt" x="791" y="198.2">notes Claude writes itself</tspan></text>
+<text class="lbl" data-lines="0 2" text-anchor="end"><tspan x="944.6" y="344.6" class="b">context: fork</tspan><tspan class="nt" x="944.6" y="360.7">skill runs in a subagent</tspan></text>
+<text class="lbl" data-lines="0 2 3 4" text-anchor="end"><tspan x="1104.4" y="510" class="b" font-size="15.4">Plugins</tspan><tspan class="nt" x="1104.4" y="526.4">one installable bundle</tspan></text>
+<text class="lbl" data-lines="1" text-anchor="middle"><tspan x="0" y="129.1">/init</tspan><tspan class="nt" x="0" y="145.2">generates a CLAUDE.md</tspan></text>
+<text class="lbl" data-lines="1" text-anchor="middle"><tspan x="208" y="127.1" class="b" font-size="15.4">CLAUDE.md</tspan><tspan class="nt" x="208" y="143.6">read at session start</tspan></text>
+<text class="lbl" data-lines="1" text-anchor="middle"><tspan x="416" y="129.1">.claude/rules/</tspan><tspan class="nt" x="416" y="145.2">modular, path-scoped</tspan></text>
+<text class="lbl" data-lines="1" text-anchor="middle"><tspan x="608" y="129.1">AGENTS.md</tspan><tspan class="nt" x="608" y="145.2">read if no CLAUDE.md</tspan></text>
+<text class="lbl" data-lines="1" text-anchor="middle"><tspan x="960" y="-30.9">/memory</tspan><tspan class="nt" x="960" y="-14.8">edit and browse memory</tspan></text>
+<text class="lbl" data-lines="1" text-anchor="middle"><tspan x="1216" y="-30.9">Output styles</tspan><tspan class="nt" x="1216" y="-14.8">role, tone and format</tspan></text>
+<text class="lbl" data-lines="2" text-anchor="middle"><tspan x="0" y="287.1" class="b" font-size="15.4">SKILL.md</tspan><tspan class="nt" x="0" y="303.6">loads when relevant</tspan></text>
+<text class="lbl" data-lines="2" text-anchor="middle"><tspan x="320" y="289.1">Bundled skills</tspan><tspan class="nt" x="320" y="305.2">/code-review, /loop …</tspan></text>
+<text class="lbl" data-lines="2" text-anchor="middle"><tspan x="640" y="289.1">Custom commands</tspan><tspan class="nt" x="640" y="305.2">merged into skills</tspan></text>
+<text class="lbl" data-lines="2" text-anchor="end"><tspan x="1272" y="661">/plugin</tspan><tspan class="nt" x="1272" y="677.1">browse and install</tspan></text>
+<text class="lbl" data-lines="2" text-anchor="end"><tspan x="1528" y="661">Marketplaces</tspan><tspan class="nt" x="1528" y="677.1">catalogs of plugins</tspan></text>
+<text class="lbl" data-lines="3" text-anchor="middle"><tspan x="0" y="449.1">Built-in tools</tspan><tspan class="nt" x="0" y="465.2">Read, Edit, Bash …</tspan></text>
+<text class="lbl" data-lines="3" text-anchor="middle"><tspan x="281.6" y="449.1">claude mcp add</tspan><tspan class="nt" x="281.6" y="465.2">connect a server</tspan></text>
+<text class="lbl" data-lines="3" text-anchor="middle"><tspan x="563.2" y="449.1">.mcp.json</tspan><tspan class="nt" x="563.2" y="465.2">shared project servers</tspan></text>
+<text class="lbl" data-lines="3" text-anchor="middle"><tspan x="838.4" y="449.1">/mcp</tspan><tspan class="nt" x="838.4" y="465.2">connections and OAuth</tspan></text>
+<text class="lbl" data-lines="3" text-anchor="end"><tspan x="1352" y="501">Tool search</tspan><tspan class="nt" x="1352" y="517.1">loads tools on demand</tspan></text>
+<text class="lbl" data-lines="3" text-anchor="end"><tspan x="1592" y="501">claude mcp serve</tspan><tspan class="nt" x="1592" y="517.1">Claude Code as a server</tspan></text>
+<text class="lbl" data-lines="4 5" text-anchor="middle"><tspan x="224" y="599.7" class="b" font-size="15.4">settings.json</tspan><tspan class="nt" x="224" y="616.1">holds hooks and permissions</tspan></text>
+<text class="lbl" data-lines="4 5" text-anchor="middle"><tspan x="482.8" y="601.5" class="b">PreToolUse</tspan><tspan class="nt" x="482.8" y="617.6">can block a tool call</tspan></text>
+<text class="lbl" data-lines="4" text-anchor="middle"><tspan x="704" y="609.1">PostToolUse</tspan><tspan class="nt" x="704" y="625.2">e.g. format after edits</tspan></text>
+<text class="lbl" data-lines="4" text-anchor="middle"><tspan x="928" y="609.1">Stop</tspan><tspan class="nt" x="928" y="625.2">when Claude finishes</tspan></text>
+<text class="lbl" data-lines="4" text-anchor="start"><tspan x="1288" y="341">claude -p</tspan><tspan class="nt" x="1288" y="357.1">non-interactive mode</tspan></text>
+<text class="lbl" data-lines="4" text-anchor="start"><tspan x="1449.2" y="183.5" class="b" font-size="15.4">Agent SDK</tspan><tspan class="nt" x="1449.2" y="200">Python and TypeScript</tspan></text>
+<text class="lbl" data-lines="4" text-anchor="end"><tspan x="1592" y="-26.5">GitHub Actions</tspan><tspan class="nt" x="1592" y="-10.4">@claude in issues and PRs</tspan></text>
+<text class="lbl" data-lines="5" text-anchor="middle"><tspan x="0" y="825.3">Managed settings</tspan><tspan class="nt" x="0" y="841.4">org-wide policy</tspan></text>
+<text class="lbl" data-lines="5" text-anchor="middle"><tspan x="640" y="825.3">/permissions</tspan><tspan class="nt" x="640" y="841.4">allow, ask, deny rules</tspan></text>
+<text class="lbl" data-lines="5" text-anchor="middle"><tspan x="896" y="825.3">Plan mode</tspan><tspan class="nt" x="896" y="841.4">analyze before you edit</tspan></text>
+<text class="lbl" data-lines="5" text-anchor="middle"><tspan x="1152" y="825.3">Auto mode</tspan><tspan class="nt" x="1152" y="841.4">classifier reviews actions</tspan></text>
+<text class="lbl" data-lines="5" text-anchor="middle"><tspan x="1408" y="825.3">Sandboxing</tspan><tspan class="nt" x="1408" y="841.4">OS limits on shell commands</tspan></text>
+</g>
+</g>
+<g class="head">
+<text class="ttl" x="54" y="85.4">The Claude Code Metro</text>
+<text class="sub" x="54" y="119.4">Six ways to extend, customize and automate Claude Code, and where they meet</text>
+</g>
+<g class="legend">
+<g class="lgi" data-line="0"><line x1="58.3" y1="1093.6" x2="85.8" y2="1093.6" stroke="#6B4E8E" stroke-width="8.5" stroke-linecap="round"/><text class="lg" x="100" y="1098.6">Subagents</text><text class="lgd" x="100" y="1114">Delegate to isolated workers</text></g>
+<g class="lgi" data-line="1"><line x1="282.7" y1="1093.6" x2="310.2" y2="1093.6" stroke="#2C5C8F" stroke-width="8.5" stroke-linecap="round"/><text class="lg" x="324.4" y="1098.6">Instructions &amp; Memory</text><text class="lgd" x="324.4" y="1114">What Claude reads and remembers</text></g>
+<g class="lgi" data-line="2"><line x1="536.7" y1="1093.6" x2="564.2" y2="1093.6" stroke="#D47B22" stroke-width="8.5" stroke-linecap="round"/><text class="lg" x="578.4" y="1098.6">Skills &amp; Commands</text><text class="lgd" x="578.4" y="1114">Know-how loaded on demand</text></g>
+<g class="lgi" data-line="3"><line x1="763.6" y1="1093.6" x2="791.1" y2="1093.6" stroke="#3E7B4F" stroke-width="8.5" stroke-linecap="round"/><text class="lg" x="805.3" y="1098.6">Tools &amp; MCP</text><text class="lgd" x="805.3" y="1114">Built-in tools, outside services</text></g>
+<g class="lgi" data-line="4"><line x1="996.5" y1="1093.6" x2="1023.9" y2="1093.6" stroke="#C4122F" stroke-width="8.5" stroke-linecap="round"/><text class="lg" x="1038.2" y="1098.6">Automation</text><text class="lgd" x="1038.2" y="1114">Hooks, scripts and CI</text></g>
+<g class="lgi" data-line="5"><line x1="1183" y1="1093.6" x2="1210.5" y2="1093.6" stroke="#857B6E" stroke-width="8.5" stroke-linecap="round"/><text class="lg" x="1224.8" y="1098.6">Permissions &amp; Control</text><text class="lgd" x="1224.8" y="1114">What runs without asking</text></g>
+</g>
+<text class="ft" x="54" y="1163.1">Unofficial guide · Claude Code features as of December 2026 · checked against the CLI help and code.claude.com/docs</text>
+<text class="ft" x="1725" y="1163.1" text-anchor="end" opacity="0.8">drawn with metro-anything</text>
+</svg>

@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2329 782" width="2329" height="782" role="img" aria-label="The LLM Engineer Metro" class="metro-map" data-theme="classic">
 <title>The LLM Engineer Metro</title>
 <desc>From Python to production AI: four lines, twenty-five stops</desc>
-<metadata id="metro-source" data-generator="metro-anything 0.2.0"><![CDATA[# The LLM Engineer Metro
+<metadata id="metro-source" data-generator="metro-anything 0.3.0"><![CDATA[# The LLM Engineer Metro
 > From Python to production AI: four lines, twenty-five stops
 
 ## Foundations [blue] | Math, code and deep learning
@@ -84,19 +84,19 @@ footnote: Each line is in the order to learn it; interchanges are shared prerequ
 </g>
 </g>
 <g class="stations">
-<circle class="stn" data-lines="0" cx="0" cy="256" r="6.5" fill="#FFFFFF" stroke="#0F62C9" stroke-width="3.6"><title>Python · start here</title></circle>
+<circle class="stn" data-lines="0" cx="0" cy="256" r="7.1" fill="#FFFFFF" stroke="#0F62C9" stroke-width="3.6"><title>Python · start here</title></circle>
 <circle class="stn" data-lines="0" cx="160" cy="256" r="5.4" fill="#FFFFFF" stroke="#0F62C9" stroke-width="3.6"><title>Linear Algebra · vectors · matrices</title></circle>
 <circle class="stn" data-lines="0" cx="320" cy="256" r="5.4" fill="#FFFFFF" stroke="#0F62C9" stroke-width="3.6"><title>Probability · distributions</title></circle>
 <circle class="stn" data-lines="0" cx="480" cy="256" r="5.4" fill="#FFFFFF" stroke="#0F62C9" stroke-width="3.6"><title>Deep Learning · backprop</title></circle>
 <circle class="stn" data-lines="0" cx="640" cy="256" r="5.4" fill="#FFFFFF" stroke="#0F62C9" stroke-width="3.6"><title>PyTorch · tensors · autograd</title></circle>
-<circle class="stn" data-lines="0 1 2 3" cx="800" cy="256" r="8.6" fill="#FFFFFF" stroke="#1B1B1F" stroke-width="3.1"><title>Transformers · attention</title></circle>
+<circle class="stn" data-lines="0 1 2 3" cx="800" cy="256" r="10.8" fill="#FFFFFF" stroke="#1B1B1F" stroke-width="3.1"><title>Transformers · attention</title></circle>
 <circle class="stn" data-lines="1" cx="992" cy="64" r="5.4" fill="#FFFFFF" stroke="#E1251B" stroke-width="3.6"><title>Pretraining · next-token prediction</title></circle>
 <circle class="stn" data-lines="1" cx="1152" cy="64" r="5.4" fill="#FFFFFF" stroke="#E1251B" stroke-width="3.6"><title>Fine-tuning · SFT</title></circle>
 <circle class="stn" data-lines="1" cx="1312" cy="64" r="5.4" fill="#FFFFFF" stroke="#E1251B" stroke-width="3.6"><title>LoRA · cheap adapters</title></circle>
 <circle class="stn" data-lines="1" cx="1472" cy="64" r="5.4" fill="#FFFFFF" stroke="#E1251B" stroke-width="3.6"><title>Alignment · RLHF · DPO</title></circle>
 <circle class="stn" data-lines="1" cx="1632" cy="64" r="5.4" fill="#FFFFFF" stroke="#E1251B" stroke-width="3.6"><title>Reasoning · RL · chain of thought</title></circle>
 <circle class="stn" data-lines="1" cx="1792" cy="64" r="5.4" fill="#FFFFFF" stroke="#E1251B" stroke-width="3.6"><title>Distillation · big teaches small</title></circle>
-<circle class="stn" data-lines="1 2 3" cx="1984" cy="256" r="8.6" fill="#FFFFFF" stroke="#1B1B1F" stroke-width="3.1"><title>Production AI · last stop</title></circle>
+<circle class="stn" data-lines="1 2 3" cx="1984" cy="256" r="10" fill="#FFFFFF" stroke="#1B1B1F" stroke-width="3.1"><title>Production AI · last stop</title></circle>
 <circle class="stn" data-lines="2" cx="992" cy="256" r="5.4" fill="#FFFFFF" stroke="#F08A00" stroke-width="3.6"><title>KV Cache · faster decoding</title></circle>
 <circle class="stn" data-lines="2" cx="1152" cy="256" r="5.4" fill="#FFFFFF" stroke="#F08A00" stroke-width="3.6"><title>Quantization · INT8 · INT4</title></circle>
 <circle class="stn" data-lines="2" cx="1312" cy="256" r="5.4" fill="#FFFFFF" stroke="#F08A00" stroke-width="3.6"><title>vLLM · high throughput</title></circle>
@@ -111,19 +111,19 @@ footnote: Each line is in the order to learn it; interchanges are shared prerequ
 <circle class="stn" data-lines="3" cx="1792" cy="448" r="5.4" fill="#FFFFFF" stroke="#00A04A" stroke-width="3.6"><title>Evals · benchmarks · judges</title></circle>
 </g>
 <g class="labels">
-<text class="lbl" data-lines="0" text-anchor="middle"><tspan x="0" y="223.7" class="b" font-size="15.4">Python</tspan><tspan class="nt" x="0" y="240.2">start here</tspan></text>
+<text class="lbl" data-lines="0" text-anchor="middle"><tspan x="0" y="223.1" class="b" font-size="15.4">Python</tspan><tspan class="nt" x="0" y="239.6">start here</tspan></text>
 <text class="lbl" data-lines="0" text-anchor="middle"><tspan x="160" y="225.1">Linear Algebra</tspan><tspan class="nt" x="160" y="241.2">vectors · matrices</tspan></text>
 <text class="lbl" data-lines="0" text-anchor="middle"><tspan x="320" y="225.1">Probability</tspan><tspan class="nt" x="320" y="241.2">distributions</tspan></text>
 <text class="lbl" data-lines="0" text-anchor="middle"><tspan x="480" y="225.1">Deep Learning</tspan><tspan class="nt" x="480" y="241.2">backprop</tspan></text>
 <text class="lbl" data-lines="0" text-anchor="middle"><tspan x="640" y="281.3">PyTorch</tspan><tspan class="nt" x="640" y="297.4">tensors · autograd</tspan></text>
-<text class="lbl" data-lines="0 1 2 3" text-anchor="end"><tspan x="789.9" y="227" class="b" font-size="15.4">Transformers</tspan><tspan class="nt" x="789.9" y="243.5">attention</tspan></text>
+<text class="lbl" data-lines="0 1 2 3" text-anchor="end"><tspan x="788.3" y="225.4" class="b" font-size="15.4">Transformers</tspan><tspan class="nt" x="788.3" y="241.9">attention</tspan></text>
 <text class="lbl" data-lines="1" text-anchor="end"><tspan x="984" y="37.5">Pretraining</tspan><tspan class="nt" x="984" y="53.6">next-token prediction</tspan></text>
 <text class="lbl" data-lines="1" text-anchor="end"><tspan x="1144" y="37.5">Fine-tuning</tspan><tspan class="nt" x="1144" y="53.6">SFT</tspan></text>
 <text class="lbl" data-lines="1" text-anchor="end"><tspan x="1304" y="37.5">LoRA</tspan><tspan class="nt" x="1304" y="53.6">cheap adapters</tspan></text>
 <text class="lbl" data-lines="1" text-anchor="end"><tspan x="1464" y="37.5">Alignment</tspan><tspan class="nt" x="1464" y="53.6">RLHF · DPO</tspan></text>
 <text class="lbl" data-lines="1" text-anchor="end"><tspan x="1624" y="37.5">Reasoning</tspan><tspan class="nt" x="1624" y="53.6">RL · chain of thought</tspan></text>
 <text class="lbl" data-lines="1" text-anchor="end"><tspan x="1784" y="37.5">Distillation</tspan><tspan class="nt" x="1784" y="53.6">big teaches small</tspan></text>
-<text class="lbl" data-lines="1 2 3" text-anchor="start"><tspan x="1999.2" y="253.7" class="b" font-size="15.4">Production AI</tspan><tspan class="nt" x="1999.2" y="270.2">last stop</tspan></text>
+<text class="lbl" data-lines="1 2 3" text-anchor="start"><tspan x="2000.7" y="253.7" class="b" font-size="15.4">Production AI</tspan><tspan class="nt" x="2000.7" y="270.2">last stop</tspan></text>
 <text class="lbl" data-lines="2" text-anchor="end"><tspan x="984" y="229.5">KV Cache</tspan><tspan class="nt" x="984" y="245.6">faster decoding</tspan></text>
 <text class="lbl" data-lines="2" text-anchor="end"><tspan x="1144" y="229.5">Quantization</tspan><tspan class="nt" x="1144" y="245.6">INT8 · INT4</tspan></text>
 <text class="lbl" data-lines="2" text-anchor="end"><tspan x="1304" y="229.5">vLLM</tspan><tspan class="nt" x="1304" y="245.6">high throughput</tspan></text>

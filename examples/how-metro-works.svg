@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2357 827" width="2357" height="827" role="img" aria-label="How a .metro File Becomes a Picture" class="metro-map" data-theme="classic">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2357 824" width="2357" height="824" role="img" aria-label="How a .metro File Becomes a Picture" class="metro-map" data-theme="classic">
 <title>How a .metro File Becomes a Picture</title>
 <desc>metro-anything: three ways in, one shared compile(), three kinds of picture</desc>
-<metadata id="metro-source" data-generator="metro-anything 0.2.0"><![CDATA[# How a .metro File Becomes a Picture
+<metadata id="metro-source" data-generator="metro-anything 0.3.0"><![CDATA[# How a .metro File Becomes a Picture
 > metro-anything: three ways in, one shared compile(), three kinds of picture
 
 footnote: Traced from metro.mjs, metro-core.mjs, png.mjs, site/index.html and scripts/build-examples.mjs
@@ -72,13 +72,13 @@ zone: png.mjs @ 28,6 31,6
 .metro-map .ft{font-size:11px;fill:#6F7079;}
 .metro-map .ln,.metro-map .cs{fill:none;stroke-linecap:round;stroke-linejoin:round;}
 </style>
-<rect width="2357" height="827" fill="#FFFFFF"/>
+<rect width="2357" height="824" fill="#FFFFFF"/>
 <g transform="translate(118.2,203)">
 <g class="zones">
-<rect x="347.3" y="104.8" width="1223.9" height="146.3" rx="17.9" fill="#F3F4F6"/>
-<text class="zn" x="359.3" y="125.7">METRO-CORE.MJS</text>
-<rect x="1625.5" y="348.8" width="393.7" height="120" rx="17.9" fill="#F3F4F6"/>
-<text class="zn" x="1637.5" y="456.6">PNG.MJS</text>
+<rect x="344.6" y="104.2" width="1226.6" height="148.1" rx="17.9" fill="#F3F4F6"/>
+<text class="zn" x="356.6" y="125.2">METRO-CORE.MJS</text>
+<rect x="1623.9" y="348.8" width="395.3" height="116.9" rx="17.9" fill="#F3F4F6"/>
+<text class="zn" x="1635.9" y="453.5">PNG.MJS</text>
 </g>
 <g class="lines">
 <g class="line" data-line="0"><title>CLI · metro.mjs: render, check, png</title>
@@ -105,19 +105,19 @@ zone: png.mjs @ 28,6 31,6
 <g class="stations">
 <circle class="stn" data-lines="0" cx="0" cy="192" r="5.4" fill="#FFFFFF" stroke="#E1251B" stroke-width="3.6"><title>map.metro · write it, or run metro new</title></circle>
 <circle class="stn" data-lines="0" cx="192" cy="192" r="5.4" fill="#FFFFFF" stroke="#E1251B" stroke-width="3.6"><title>metro.mjs · parses args, reads the file</title></circle>
-<circle class="stn" data-lines="0 1 2" cx="381.2" cy="192" r="22.4" fill="#FFFFFF" stroke="#1B1B1F" stroke-width="3.1"><title>compile() · one call, Node or browser</title></circle>
-<path class="stn" data-lines="0 1 2" d="M568.9,181 L568.9,203.1 A7.1 7.1 0 0 0 583.1,203.1 L583.1,181 A7.1 7.1 0 0 0 568.9,181 Z" fill="#FFFFFF" stroke="#1B1B1F" stroke-width="3.1"><title>parse() · text → lines + stations</title></path>
-<path class="stn" data-lines="0 1 2" d="M760.9,181 L760.9,203.1 A7.1 7.1 0 0 0 775.1,203.1 L775.1,181 A7.1 7.1 0 0 0 760.9,181 Z" fill="#FFFFFF" stroke="#1B1B1F" stroke-width="3.1"><title>Route at 45° · layout(): bends picked by cost</title></path>
-<path class="stn" data-lines="0 1 2" d="M952.9,181 L952.9,203.1 A7.1 7.1 0 0 0 967.1,203.1 L967.1,181 A7.1 7.1 0 0 0 952.9,181 Z" fill="#FFFFFF" stroke="#1B1B1F" stroke-width="3.1"><title>Parallel tracks · layout(): fewest crossings</title></path>
-<path class="stn" data-lines="0 1 2" d="M1144.9,181 L1144.9,203.1 A7.1 7.1 0 0 0 1159.1,203.1 L1159.1,181 A7.1 7.1 0 0 0 1144.9,181 Z" fill="#FFFFFF" stroke="#1B1B1F" stroke-width="3.1"><title>Place labels · layout(): 8 sides, scored</title></path>
-<circle class="stn" data-lines="0 1 2" cx="1344" cy="192" r="18.2" fill="#FFFFFF" stroke="#1B1B1F" stroke-width="3.1"><title>lint() · through · overlap · crowded</title></circle>
-<circle class="stn" data-lines="0 1 2" cx="1537.4" cy="191.2" r="20.5" fill="#FFFFFF" stroke="#1B1B1F" stroke-width="3.1"><title>renderSVG() · base for .svg, .html and .png</title></circle>
+<circle class="stn" data-lines="0 1 2" cx="378.5" cy="192" r="22.4" fill="#FFFFFF" stroke="#1B1B1F" stroke-width="3.1"><title>compile() · one call, Node or browser</title></circle>
+<path class="stn" data-lines="0 1 2" d="M568.3,181 L568.3,203.1 A7.7 7.7 0 0 0 583.7,203.1 L583.7,181 A7.7 7.7 0 0 0 568.3,181 Z" fill="#FFFFFF" stroke="#1B1B1F" stroke-width="3.1"><title>parse() · text → lines + stations</title></path>
+<path class="stn" data-lines="0 1 2" d="M760.3,181 L760.3,203.1 A7.7 7.7 0 0 0 775.7,203.1 L775.7,181 A7.7 7.7 0 0 0 760.3,181 Z" fill="#FFFFFF" stroke="#1B1B1F" stroke-width="3.1"><title>Route at 45° · layout(): bends picked by cost</title></path>
+<path class="stn" data-lines="0 1 2" d="M952.3,181 L952.3,203.1 A7.7 7.7 0 0 0 967.7,203.1 L967.7,181 A7.7 7.7 0 0 0 952.3,181 Z" fill="#FFFFFF" stroke="#1B1B1F" stroke-width="3.1"><title>Parallel tracks · layout(): fewest crossings</title></path>
+<path class="stn" data-lines="0 1 2" d="M1144.3,181 L1144.3,203.1 A7.7 7.7 0 0 0 1159.7,203.1 L1159.7,181 A7.7 7.7 0 0 0 1144.3,181 Z" fill="#FFFFFF" stroke="#1B1B1F" stroke-width="3.1"><title>Place labels · layout(): 8 sides, scored</title></path>
+<circle class="stn" data-lines="0 1 2" cx="1344" cy="192" r="18.8" fill="#FFFFFF" stroke="#1B1B1F" stroke-width="3.1"><title>lint() · through · overlap · crowded</title></circle>
+<circle class="stn" data-lines="0 1 2" cx="1537.6" cy="192" r="21.2" fill="#FFFFFF" stroke="#1B1B1F" stroke-width="3.1"><title>renderSVG() · base for .svg, .html and .png</title></circle>
 <circle class="stn" data-lines="0" cx="1728" cy="192" r="5.4" fill="#FFFFFF" stroke="#E1251B" stroke-width="3.6"><title>renderHTML() · zoom · pan · line focus</title></circle>
 <circle class="stn" data-lines="0" cx="1920" cy="192" r="5.4" fill="#FFFFFF" stroke="#E1251B" stroke-width="3.6"><title>map.html</title></circle>
-<path class="stn" data-lines="0 2" d="M1783.4,378.5 L1783.4,389.5 A8.6 8.6 0 0 0 1800.6,389.5 L1800.6,378.5 A8.6 8.6 0 0 0 1783.4,378.5 Z" fill="#FFFFFF" stroke="#1B1B1F" stroke-width="3.1"><title>svgToPng() · finds Chrome, Edge or Brave</title></path>
+<circle class="stn" data-lines="0 2" cx="1792" cy="384" r="14.8" fill="#FFFFFF" stroke="#1B1B1F" stroke-width="3.1"><title>svgToPng() · finds Chrome, Edge or Brave</title></circle>
 <path class="stn" data-lines="0 2" d="M1976.9,378.5 L1976.9,389.5 A7.1 7.1 0 0 0 1991.1,389.5 L1991.1,378.5 A7.1 7.1 0 0 0 1976.9,378.5 Z" fill="#FFFFFF" stroke="#1B1B1F" stroke-width="3.1"><title>Headless Chrome · --screenshot at 2×</title></path>
 <path class="stn" data-lines="0 2" d="M2168.9,378.5 L2168.9,389.5 A7.1 7.1 0 0 0 2183.1,389.5 L2183.1,378.5 A7.1 7.1 0 0 0 2168.9,378.5 Z" fill="#FFFFFF" stroke="#1B1B1F" stroke-width="3.1"><title>PNG file · map.png · examples/*.png</title></path>
-<path class="stn" data-lines="0 1 2" d="M1355.1,376.9 L1333,376.9 A7.1 7.1 0 0 0 1333,391.1 L1355.1,391.1 A7.1 7.1 0 0 0 1355.1,376.9 Z" fill="#FFFFFF" stroke="#1B1B1F" stroke-width="3.1"><title>Diagnostics · check · live panel · CI gate</title></path>
+<path class="stn" data-lines="0 1 2" d="M1355.1,376.3 L1333,376.3 A7.7 7.7 0 0 0 1333,391.7 L1355.1,391.7 A7.7 7.7 0 0 0 1355.1,376.3 Z" fill="#FFFFFF" stroke="#1B1B1F" stroke-width="3.1"><title>Diagnostics · check · live panel · CI gate</title></path>
 <circle class="stn" data-lines="1" cx="0" cy="0" r="5.4" fill="#FFFFFF" stroke="#0F62C9" stroke-width="3.6"><title>Editor · type or open an example</title></circle>
 <circle class="stn" data-lines="1" cx="192" cy="0" r="5.4" fill="#FFFFFF" stroke="#0F62C9" stroke-width="3.6"><title>render() · 140 ms after typing stops</title></circle>
 <circle class="stn" data-lines="1" cx="1728" cy="0" r="5.4" fill="#FFFFFF" stroke="#0F62C9" stroke-width="3.6"><title>Live preview · SVG dropped into the page</title></circle>
@@ -128,19 +128,19 @@ zone: png.mjs @ 28,6 31,6
 <g class="labels">
 <text class="lbl" data-lines="0" text-anchor="middle"><tspan x="0" y="161.1">map.metro</tspan><tspan class="nt" x="0" y="177.2">write it, or run metro new</tspan></text>
 <text class="lbl" data-lines="0" text-anchor="middle"><tspan x="192" y="161.1">metro.mjs</tspan><tspan class="nt" x="192" y="177.2">parses args, reads the file</tspan></text>
-<text class="lbl" data-lines="0 1 2" text-anchor="start"><tspan x="401.3" y="153.1" class="b" font-size="15.4">compile()</tspan><tspan class="nt" x="401.3" y="169.5">one call, Node or browser</tspan></text>
-<text class="lbl" data-lines="0 1 2" text-anchor="start"><tspan x="587.5" y="150.9" class="b">parse()</tspan><tspan class="nt" x="587.5" y="167">text → lines + stations</tspan></text>
-<text class="lbl" data-lines="0 1 2" text-anchor="start"><tspan x="779.5" y="150.9" class="b">Route at 45°</tspan><tspan class="nt" x="779.5" y="167">layout(): bends picked by cost</tspan></text>
-<text class="lbl" data-lines="0 1 2" text-anchor="start"><tspan x="971.5" y="150.9" class="b">Parallel tracks</tspan><tspan class="nt" x="971.5" y="167">layout(): fewest crossings</tspan></text>
-<text class="lbl" data-lines="0 1 2" text-anchor="start"><tspan x="1163.5" y="150.9" class="b">Place labels</tspan><tspan class="nt" x="1163.5" y="167">layout(): 8 sides, scored</tspan></text>
-<text class="lbl" data-lines="0 1 2" text-anchor="start"><tspan x="1361" y="156.5" class="b">lint()</tspan><tspan class="nt" x="1361" y="172.6">through · overlap · crowded</tspan></text>
-<text class="lbl" data-lines="0 1 2" text-anchor="end"><tspan x="1518.7" y="224.2" class="b" font-size="15.4">renderSVG()</tspan><tspan class="nt" x="1518.7" y="240.7">base for .svg, .html and .png</tspan></text>
+<text class="lbl" data-lines="0 1 2" text-anchor="start"><tspan x="398.5" y="153.1" class="b" font-size="15.4">compile()</tspan><tspan class="nt" x="398.5" y="169.6">one call, Node or browser</tspan></text>
+<text class="lbl" data-lines="0 1 2" text-anchor="start"><tspan x="588" y="150.4" class="b">parse()</tspan><tspan class="nt" x="588" y="166.5">text → lines + stations</tspan></text>
+<text class="lbl" data-lines="0 1 2" text-anchor="start"><tspan x="780" y="150.4" class="b">Route at 45°</tspan><tspan class="nt" x="780" y="166.5">layout(): bends picked by cost</tspan></text>
+<text class="lbl" data-lines="0 1 2" text-anchor="start"><tspan x="972" y="150.4" class="b">Parallel tracks</tspan><tspan class="nt" x="972" y="166.5">layout(): fewest crossings</tspan></text>
+<text class="lbl" data-lines="0 1 2" text-anchor="start"><tspan x="1164" y="150.4" class="b">Place labels</tspan><tspan class="nt" x="1164" y="166.5">layout(): 8 sides, scored</tspan></text>
+<text class="lbl" data-lines="0 1 2" text-anchor="start"><tspan x="1361.4" y="156.1" class="b">lint()</tspan><tspan class="nt" x="1361.4" y="172.2">through · overlap · crowded</tspan></text>
+<text class="lbl" data-lines="0 1 2" text-anchor="end"><tspan x="1518.5" y="225.5" class="b" font-size="15.4">renderSVG()</tspan><tspan class="nt" x="1518.5" y="242">base for .svg, .html and .png</tspan></text>
 <text class="lbl" data-lines="0" text-anchor="end"><tspan x="1720" y="213">renderHTML()</tspan><tspan class="nt" x="1720" y="229.1">zoom · pan · line focus</tspan></text>
 <text class="lbl" data-lines="0" text-anchor="end"><tspan x="1912" y="213">map.html</tspan></text>
-<text class="lbl" data-lines="0 2" text-anchor="end"><tspan x="1779.1" y="416.8" class="b" font-size="15.4">svgToPng()</tspan><tspan class="nt" x="1779.1" y="433.2">finds Chrome, Edge or Brave</tspan></text>
+<text class="lbl" data-lines="0 2" text-anchor="end"><tspan x="1777.4" y="412.9" class="b" font-size="15.4">svgToPng()</tspan><tspan class="nt" x="1777.4" y="429.4">finds Chrome, Edge or Brave</tspan></text>
 <text class="lbl" data-lines="0 2" text-anchor="end"><tspan x="1972.5" y="414" class="b">Headless Chrome</tspan><tspan class="nt" x="1972.5" y="430.1">--screenshot at 2×</tspan></text>
 <text class="lbl" data-lines="0 2" text-anchor="end"><tspan x="2164.5" y="414" class="b">PNG file</tspan><tspan class="nt" x="2164.5" y="430.1">map.png · examples/*.png</tspan></text>
-<text class="lbl" data-lines="0 1 2" text-anchor="start"><tspan x="1366.5" y="354" class="b">Diagnostics</tspan><tspan class="nt" x="1366.5" y="370.1">check · live panel · CI gate</tspan></text>
+<text class="lbl" data-lines="0 1 2" text-anchor="start"><tspan x="1367.1" y="353.4" class="b">Diagnostics</tspan><tspan class="nt" x="1367.1" y="369.5">check · live panel · CI gate</tspan></text>
 <text class="lbl" data-lines="1" text-anchor="middle"><tspan x="0" y="-30.9">Editor</tspan><tspan class="nt" x="0" y="-14.8">type or open an example</tspan></text>
 <text class="lbl" data-lines="1" text-anchor="middle"><tspan x="192" y="-30.9">render()</tspan><tspan class="nt" x="192" y="-14.8">140 ms after typing stops</tspan></text>
 <text class="lbl" data-lines="1" text-anchor="middle"><tspan x="1728" y="-30.9">Live preview</tspan><tspan class="nt" x="1728" y="-14.8">SVG dropped into the page</tspan></text>
@@ -154,10 +154,10 @@ zone: png.mjs @ 28,6 31,6
 <text class="sub" x="54" y="119.4">metro-anything: three ways in, one shared compile(), three kinds of picture</text>
 </g>
 <g class="legend">
-<g class="lgi" data-line="0"><line x1="58.3" y1="718.5" x2="85.8" y2="718.5" stroke="#E1251B" stroke-width="8.5" stroke-linecap="round"/><text class="lg" x="100" y="723.5">CLI</text><text class="lgd" x="100" y="738.8">metro.mjs: render, check, png</text></g>
-<g class="lgi" data-line="1"><line x1="287.5" y1="718.5" x2="315" y2="718.5" stroke="#0F62C9" stroke-width="8.5" stroke-linecap="round"/><text class="lg" x="329.3" y="723.5">Playground</text><text class="lgd" x="329.3" y="738.8">site/index.html, live in the browser</text></g>
-<g class="lgi" data-line="2"><line x1="541.8" y1="718.5" x2="569.3" y2="718.5" stroke="#00A04A" stroke-width="8.5" stroke-linecap="round"/><text class="lg" x="583.5" y="723.5">Gallery build</text><text class="lgd" x="583.5" y="738.8">scripts/build-examples.mjs</text></g>
+<g class="lgi" data-line="0"><line x1="58.3" y1="715.4" x2="85.8" y2="715.4" stroke="#E1251B" stroke-width="8.5" stroke-linecap="round"/><text class="lg" x="100" y="720.4">CLI</text><text class="lgd" x="100" y="735.7">metro.mjs: render, check, png</text></g>
+<g class="lgi" data-line="1"><line x1="287.5" y1="715.4" x2="315" y2="715.4" stroke="#0F62C9" stroke-width="8.5" stroke-linecap="round"/><text class="lg" x="329.3" y="720.4">Playground</text><text class="lgd" x="329.3" y="735.7">site/index.html, live in the browser</text></g>
+<g class="lgi" data-line="2"><line x1="541.8" y1="715.4" x2="569.3" y2="715.4" stroke="#00A04A" stroke-width="8.5" stroke-linecap="round"/><text class="lg" x="583.5" y="720.4">Gallery build</text><text class="lgd" x="583.5" y="735.7">scripts/build-examples.mjs</text></g>
 </g>
-<text class="ft" x="54" y="788">Traced from metro.mjs, metro-core.mjs, png.mjs, site/index.html and scripts/build-examples.mjs</text>
-<text class="ft" x="2303" y="788" text-anchor="end" opacity="0.8">drawn with metro-anything</text>
+<text class="ft" x="54" y="784.9">Traced from metro.mjs, metro-core.mjs, png.mjs, site/index.html and scripts/build-examples.mjs</text>
+<text class="ft" x="2303" y="784.9" text-anchor="end" opacity="0.8">drawn with metro-anything</text>
 </svg>

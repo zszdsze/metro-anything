@@ -2,6 +2,8 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
+import os from 'node:os';
+import { spawnSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import { parse, layout, lint, compile, renderSVG, renderHTML, textWidth, THEMES } from '../skills/metro/scripts/metro-core.mjs';
 import { TEMPLATES } from '../skills/metro/scripts/templates.mjs';
@@ -180,7 +182,7 @@ test('a blocked label says what it hits, and a forced side lists the free ones',
   const msg = hub.diagnostics.find((d) => d.code === 'label');
   assert.ok(msg, 'label warning present');
   assert.match(msg.message, /hits line "[A-D]"/);
-  assert.match(msg.message, /note/);
+  assert.match(msg.message, /8 of 8 directions/);
   const forced = compile('## A [red]\n- One @0,2\n- Two @3,2 [s]\n- Three @6,2\n## B [blue]\n- Up @3,0\n- Two\n- Down @3,4\n');
   const f = forced.diagnostics.find((d) => d.code === 'label');
   assert.ok(f, 'forced-side warning present');
@@ -252,4 +254,44 @@ test('stations without coordinates continue their line along the row', () => {
   assert.ok(res.diagnostics.some((d) => d.code === 'auto' && d.level === 'info'));
   const bad = compile('## C\n- V\n- W @1,1\n');
   assert.ok(bad.diagnostics.some((d) => d.code === 'position' && d.level === 'error'));
+});
+
+test('hubs read as hubs: [major] small hubs become rings, markers grow with lines', () => {
+  const src = '## A [red]\n- A1 @0,0\n- Hub @3,3 [major]\n- A2 @6,6\n## B [blue]\n- B1 @0,3\n- Hub\n- B2 @6,3\n## C [green]\n- C1 @0,0\n- Hub\n- C2 @6,6\n## D [orange]\n- D1 @3,0\n- Hub\n- D2 @3,6\n## E [purple]\n- E1 @9,0\n- Side @9,3\n- E2 @9,6\n## F [teal]\n- F1 @12,3\n- Side\n- F2 @6,3\n';
+  const { scene } = compile(src);
+  const hub = scene.placed.find((s) => s.name === 'Hub');
+  const side = scene.placed.find((s) => s.name === 'Side');
+  assert.equal(hub.marker.type, 'ring', 'a [major] hub across two tracks is a ring');
+  assert.ok(hub.marker.r > side.marker.r, 'the 4-line major hub is bigger than a 2-line crossing');
+});
+
+test('tilt names the line that turns at the station', () => {
+  // "Turner" arrives on a diagonal and turns onto the track it shares with "Starter", which begins at "Joint"
+  const src = '## Starter [red]\n- Joint @3,2\n- Next @7,2\n## Turner [grey]\n- Far @0,5\n- Joint\n- Next\n';
+  const tilt = compile(src).diagnostics.find((d) => d.code === 'tilt');
+  assert.ok(tilt, 'tilt reported');
+  assert.match(tilt.message, /"Turner" turns at "Joint"/);
+  assert.match(tilt.message, /waypoint \("- @x,y"\) on "Turner"/);
+});
+
+test('--crop draws only a window of the map', () => {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'metro-crop-'));
+  const map = path.join(dir, 'm.metro');
+  fs.writeFileSync(map, '## A [red]\n- One @0,0\n- Two @4,0\n- Three @8,0\n');
+  const out = path.join(dir, 'c.svg');
+  const r = spawnSync(process.execPath, [path.join(root, 'skills/metro/scripts/metro.mjs'), 'render', map, '--crop', '3,-1,5,1', '-o', out], { encoding: 'utf8' });
+  assert.equal(r.status, 0, r.stderr);
+  const head = fs.readFileSync(out, 'utf8').slice(0, 300);
+  const [, , , w, h] = /viewBox="([-\d.]+) ([-\d.]+) ([\d.]+) ([\d.]+)"/.exec(head).map(Number);
+  const G = compile(fs.readFileSync(map, 'utf8')).scene.G;
+  assert.deepEqual([w, h], [3 * G, 3 * G]);
+  const bad = spawnSync(process.execPath, [path.join(root, 'skills/metro/scripts/metro.mjs'), 'render', map, '--crop', '5,0,3,1', '-o', out], { encoding: 'utf8' });
+  assert.notEqual(bad.status, 0);
+  fs.rmSync(dir, { recursive: true, force: true });
+});
+
+test('empty areas are a "space" note; tall maps get a shape note', () => {
+  const tall = compile('## A [red]\n- A @0,0\n- B @0,3\n- C @0,6\n- D @0,9\n- E @0,12\n## B [blue]\n- F @3,0\n- G @3,3\n- H @3,6\n- I @3,9\n- J @3,12\n');
+  assert.ok(tall.diagnostics.some((d) => d.code === 'shape' && /taller than it is wide/.test(d.message)));
+  assert.ok(!tall.diagnostics.some((d) => d.code === 'empty'));
 });

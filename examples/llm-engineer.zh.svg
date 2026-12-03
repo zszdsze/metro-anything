@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2009 782" width="2009" height="782" role="img" aria-label="大模型工程师学习地铁图" class="metro-map" data-theme="classic">
 <title>大模型工程师学习地铁图</title>
 <desc>从 Python 到生产级 AI 应用：四条线路，二十五个站点</desc>
-<metadata id="metro-source" data-generator="metro-anything 0.2.0"><![CDATA[# 大模型工程师学习地铁图
+<metadata id="metro-source" data-generator="metro-anything 0.3.0"><![CDATA[# 大模型工程师学习地铁图
 > 从 Python 到生产级 AI 应用：四条线路，二十五个站点
 
 ## 基础线 [blue] | 数学、代码与深度学习
@@ -84,19 +84,19 @@ footnote: 每条线按推荐学习顺序排列；换乘站是几条路线共同�
 </g>
 </g>
 <g class="stations">
-<circle class="stn" data-lines="0" cx="0" cy="256" r="6.5" fill="#FFFFFF" stroke="#0F62C9" stroke-width="3.6"><title>Python · 起点站</title></circle>
+<circle class="stn" data-lines="0" cx="0" cy="256" r="7.1" fill="#FFFFFF" stroke="#0F62C9" stroke-width="3.6"><title>Python · 起点站</title></circle>
 <circle class="stn" data-lines="0" cx="128" cy="256" r="5.4" fill="#FFFFFF" stroke="#0F62C9" stroke-width="3.6"><title>线性代数 · 矩阵·向量</title></circle>
 <circle class="stn" data-lines="0" cx="256" cy="256" r="5.4" fill="#FFFFFF" stroke="#0F62C9" stroke-width="3.6"><title>概率统计 · 分布·贝叶斯</title></circle>
 <circle class="stn" data-lines="0" cx="384" cy="256" r="5.4" fill="#FFFFFF" stroke="#0F62C9" stroke-width="3.6"><title>深度学习 · 反向传播</title></circle>
 <circle class="stn" data-lines="0" cx="512" cy="256" r="5.4" fill="#FFFFFF" stroke="#0F62C9" stroke-width="3.6"><title>PyTorch · 张量·自动求导</title></circle>
-<circle class="stn" data-lines="0 1 2 3" cx="640" cy="256" r="8.6" fill="#FFFFFF" stroke="#1B1B1F" stroke-width="3.1"><title>Transformer · 注意力机制</title></circle>
+<circle class="stn" data-lines="0 1 2 3" cx="640" cy="256" r="10.8" fill="#FFFFFF" stroke="#1B1B1F" stroke-width="3.1"><title>Transformer · 注意力机制</title></circle>
 <circle class="stn" data-lines="1" cx="832" cy="64" r="5.4" fill="#FFFFFF" stroke="#E1251B" stroke-width="3.6"><title>预训练 · 下一个词预测</title></circle>
 <circle class="stn" data-lines="1" cx="960" cy="64" r="5.4" fill="#FFFFFF" stroke="#E1251B" stroke-width="3.6"><title>监督微调 · SFT</title></circle>
 <circle class="stn" data-lines="1" cx="1088" cy="64" r="5.4" fill="#FFFFFF" stroke="#E1251B" stroke-width="3.6"><title>LoRA · 低成本微调</title></circle>
 <circle class="stn" data-lines="1" cx="1216" cy="64" r="5.4" fill="#FFFFFF" stroke="#E1251B" stroke-width="3.6"><title>偏好对齐 · RLHF·DPO</title></circle>
 <circle class="stn" data-lines="1" cx="1344" cy="64" r="5.4" fill="#FFFFFF" stroke="#E1251B" stroke-width="3.6"><title>推理模型 · 强化学习·思维链</title></circle>
 <circle class="stn" data-lines="1" cx="1472" cy="64" r="5.4" fill="#FFFFFF" stroke="#E1251B" stroke-width="3.6"><title>模型蒸馏 · 大模型教小模型</title></circle>
-<circle class="stn" data-lines="1 2 3" cx="1664" cy="256" r="8.6" fill="#FFFFFF" stroke="#1B1B1F" stroke-width="3.1"><title>生产级 AI 应用 · 终点站</title></circle>
+<circle class="stn" data-lines="1 2 3" cx="1664" cy="256" r="10" fill="#FFFFFF" stroke="#1B1B1F" stroke-width="3.1"><title>生产级 AI 应用 · 终点站</title></circle>
 <circle class="stn" data-lines="2" cx="832" cy="256" r="5.4" fill="#FFFFFF" stroke="#F08A00" stroke-width="3.6"><title>KV 缓存 · 推理加速</title></circle>
 <circle class="stn" data-lines="2" cx="960" cy="256" r="5.4" fill="#FFFFFF" stroke="#F08A00" stroke-width="3.6"><title>量化 · INT8·INT4</title></circle>
 <circle class="stn" data-lines="2" cx="1088" cy="256" r="5.4" fill="#FFFFFF" stroke="#F08A00" stroke-width="3.6"><title>vLLM · 高吞吐服务</title></circle>
@@ -111,19 +111,19 @@ footnote: 每条线按推荐学习顺序排列；换乘站是几条路线共同�
 <circle class="stn" data-lines="3" cx="1472" cy="448" r="5.4" fill="#FFFFFF" stroke="#00A04A" stroke-width="3.6"><title>评测 · Evals·基准</title></circle>
 </g>
 <g class="labels">
-<text class="lbl" data-lines="0" text-anchor="middle"><tspan x="0" y="223.7" class="b" font-size="15.4">Python</tspan><tspan class="nt" x="0" y="240.2">起点站</tspan></text>
+<text class="lbl" data-lines="0" text-anchor="middle"><tspan x="0" y="223.1" class="b" font-size="15.4">Python</tspan><tspan class="nt" x="0" y="239.6">起点站</tspan></text>
 <text class="lbl" data-lines="0" text-anchor="middle"><tspan x="128" y="225.1">线性代数</tspan><tspan class="nt" x="128" y="241.2">矩阵·向量</tspan></text>
 <text class="lbl" data-lines="0" text-anchor="middle"><tspan x="256" y="225.1">概率统计</tspan><tspan class="nt" x="256" y="241.2">分布·贝叶斯</tspan></text>
 <text class="lbl" data-lines="0" text-anchor="middle"><tspan x="384" y="225.1">深度学习</tspan><tspan class="nt" x="384" y="241.2">反向传播</tspan></text>
 <text class="lbl" data-lines="0" text-anchor="middle"><tspan x="512" y="281.3">PyTorch</tspan><tspan class="nt" x="512" y="297.4">张量·自动求导</tspan></text>
-<text class="lbl" data-lines="0 1 2 3" text-anchor="end"><tspan x="629.9" y="227" class="b" font-size="15.4">Transformer</tspan><tspan class="nt" x="629.9" y="243.5">注意力机制</tspan></text>
+<text class="lbl" data-lines="0 1 2 3" text-anchor="end"><tspan x="628.3" y="225.4" class="b" font-size="15.4">Transformer</tspan><tspan class="nt" x="628.3" y="241.9">注意力机制</tspan></text>
 <text class="lbl" data-lines="1" text-anchor="end"><tspan x="824" y="37.5">预训练</tspan><tspan class="nt" x="824" y="53.6">下一个词预测</tspan></text>
 <text class="lbl" data-lines="1" text-anchor="end"><tspan x="952" y="37.5">监督微调</tspan><tspan class="nt" x="952" y="53.6">SFT</tspan></text>
 <text class="lbl" data-lines="1" text-anchor="end"><tspan x="1080" y="37.5">LoRA</tspan><tspan class="nt" x="1080" y="53.6">低成本微调</tspan></text>
 <text class="lbl" data-lines="1" text-anchor="end"><tspan x="1208" y="37.5">偏好对齐</tspan><tspan class="nt" x="1208" y="53.6">RLHF·DPO</tspan></text>
 <text class="lbl" data-lines="1" text-anchor="end"><tspan x="1336" y="37.5">推理模型</tspan><tspan class="nt" x="1336" y="53.6">强化学习·思维链</tspan></text>
 <text class="lbl" data-lines="1" text-anchor="end"><tspan x="1464" y="37.5">模型蒸馏</tspan><tspan class="nt" x="1464" y="53.6">大模型教小模型</tspan></text>
-<text class="lbl" data-lines="1 2 3" text-anchor="start"><tspan x="1679.2" y="253.7" class="b" font-size="15.4">生产级 AI 应用</tspan><tspan class="nt" x="1679.2" y="270.2">终点站</tspan></text>
+<text class="lbl" data-lines="1 2 3" text-anchor="start"><tspan x="1680.7" y="253.7" class="b" font-size="15.4">生产级 AI 应用</tspan><tspan class="nt" x="1680.7" y="270.2">终点站</tspan></text>
 <text class="lbl" data-lines="2" text-anchor="end"><tspan x="824" y="229.5">KV 缓存</tspan><tspan class="nt" x="824" y="245.6">推理加速</tspan></text>
 <text class="lbl" data-lines="2" text-anchor="end"><tspan x="952" y="229.5">量化</tspan><tspan class="nt" x="952" y="245.6">INT8·INT4</tspan></text>
 <text class="lbl" data-lines="2" text-anchor="end"><tspan x="1080" y="229.5">vLLM</tspan><tspan class="nt" x="1080" y="245.6">高吞吐服务</tspan></text>

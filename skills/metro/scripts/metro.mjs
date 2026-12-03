@@ -14,7 +14,7 @@ const HELP = `metro-anything ${VERSION}: turn anything into a subway map
 Usage
   metro render <map.metro> [-o out.svg|out.html|out.png] [--theme NAME] [--png] [--scale N] [--debug] [--open]
   metro check  <map.metro> [--json] [--strict]
-  metro png    <map.metro> [-o out.png] [--scale N] [--theme NAME]
+  metro png    <map.metro> [-o out.png] [--scale N] [--theme NAME] [--crop x1,y1,x2,y2]
   metro new    <${Object.keys(TEMPLATES.en).join('|')}> [--lang zh] [-o map.metro]
   metro themes
 
@@ -25,6 +25,8 @@ Options
   --png            Also write <name>.png (needs a local Chrome, Edge, Brave or Chromium)
   --scale N        PNG pixel ratio, default 2
   --debug          Draw the coordinate grid under the map (handy while laying out)
+  --crop X1,Y1,X2,Y2  Only draw this part of the map, in grid units (SVG and PNG), to check
+                   a busy area up close: metro png map.metro --crop 10,0,18,6 -o hub.png
   --open           Open the HTML in your browser when done
   --json           Machine-readable output for check
   --strict         check exits with code 1 on warnings too
@@ -45,6 +47,7 @@ function parseArgs(argv) {
     else if (t === '--lang') a.lang = next();
     else if (t === '--png') a.png = true;
     else if (t === '--debug') a.debug = true;
+    else if (t === '--crop') a.crop = next();
     else if (t === '--open') a.open = true;
     else if (t === '--json') a.json = true;
     else if (t === '--strict') a.strict = true;
@@ -104,6 +107,8 @@ function cmdRender(a, forcePng = false) {
   }
   const base = file && file !== '-' ? file.replace(/\.(metro|md|txt)$/i, '') : 'metro-map';
   const outputs = [];
+  let svg = res.svg, W = res.scene.W, H = res.scene.H;
+  if (a.crop) ({ svg, W, H } = cropSvg(res, a.crop));
   const want = [];
   if (a.out) want.push(a.out);
   else if (forcePng) want.push(`${base}.png`);
@@ -113,19 +118,30 @@ function cmdRender(a, forcePng = false) {
   for (const out of want) {
     const ext = path.extname(out).toLowerCase();
     fs.mkdirSync(path.dirname(path.resolve(out)), { recursive: true });
-    if (ext === '.svg') fs.writeFileSync(out, res.svg);
+    if (ext === '.svg') fs.writeFileSync(out, svg);
     else if (ext === '.html' || ext === '.htm') fs.writeFileSync(out, renderHTML(res.scene, res.svg));
     else if (ext === '.png') {
-      try { svgToPng(res.svg, res.scene.W, res.scene.H, out, a.scale); }
+      try { svgToPng(svg, W, H, out, a.scale); }
       catch (e) { process.stderr.write(`metro: ${e.message}\n`); process.exitCode = 1; continue; }
     } else fail(`unknown output format "${ext}". Use .svg, .html or .png.`);
     outputs.push(out);
   }
   const { stats } = res;
   process.stdout.write(`${outputs.map((o) => `wrote ${o}`).join('\n')}\n`);
-  const pngNote = outputs.some((o) => /\.png$/i.test(o)) ? ` (PNG at ${a.scale}×: ${Math.round(stats.size.width * a.scale)}×${Math.round(stats.size.height * a.scale)}px)` : '';
+  const pngNote = outputs.some((o) => /\.png$/i.test(o)) ? ` (PNG at ${a.scale}×: ${Math.round(W * a.scale)}×${Math.round(H * a.scale)}px${a.crop ? `, cropped to grid ${a.crop}` : ''})` : '';
   process.stdout.write(`${stats.lines} lines, ${stats.stations} stations, ${stats.interchanges} interchanges, map ${stats.size.width}×${stats.size.height}px${pngNote} · ${summary(res.diagnostics)}\n`);
   if (a.open) { const html = outputs.find((o) => /\.html?$/i.test(o)) || outputs[0]; if (html) openFile(path.resolve(html)); }
+}
+
+// Keep only a window of the map, given in grid units ("x1,y1,x2,y2"), with half a unit of margin.
+function cropSvg(res, spec) {
+  const n = String(spec).split(/[\s,]+/).map(Number);
+  if (n.length !== 4 || n.some((v) => !Number.isFinite(v)) || n[2] <= n[0] || n[3] <= n[1]) fail(`--crop needs four numbers x1,y1,x2,y2 with x2 > x1 and y2 > y1, in grid units (got "${spec}")`);
+  const { G, tx, ty } = res.scene;
+  const x = Math.round(tx + (n[0] - 0.5) * G), y = Math.round(ty + (n[1] - 0.5) * G);
+  const W = Math.round((n[2] - n[0] + 1) * G), H = Math.round((n[3] - n[1] + 1) * G);
+  const svg = res.svg.replace(/^<svg([^>]*?) viewBox="[^"]*" width="[^"]*" height="[^"]*"/, `<svg$1 viewBox="${x} ${y} ${W} ${H}" width="${W}" height="${H}"`);
+  return { svg, W, H };
 }
 
 function cmdCheck(a) {

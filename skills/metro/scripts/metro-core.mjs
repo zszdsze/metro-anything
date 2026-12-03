@@ -7,7 +7,7 @@
 //
 // MIT License · https://github.com/zszdsze/metro-anything
 
-export const VERSION = '0.2.0';
+export const VERSION = '0.3.0';
 
 /* ========================================================================== */
 /* Themes                                                                     */
@@ -62,6 +62,33 @@ const unit = (a) => { const l = len(a); return l < 1e-12 ? [0, 0] : [a[0] / l, a
 // Direction in which the polyline vs leaves vertex i (step -1: backwards, +1: forwards): the direction of the
 // first segment that reaches outside(p). Jogs hidden under an interchange marker (a bundle re-centring when a
 // line joins or leaves it) are skipped that way. Returns null if the polyline never gets outside.
+// Smallest circle around a handful of points (incremental; a station has only a few attachment points).
+function enclosingCircle(pts) {
+  const inside = (z, c, r) => dist(z, c) <= r + 1e-7;
+  let c = pts[0].slice(), r = 0;
+  for (let i = 1; i < pts.length; i++) {
+    if (inside(pts[i], c, r)) continue;
+    c = pts[i].slice(); r = 0;
+    for (let j = 0; j < i; j++) {
+      if (inside(pts[j], c, r)) continue;
+      c = mul(add(pts[i], pts[j]), 0.5); r = dist(pts[i], c);
+      for (let k = 0; k < j; k++) {
+        if (inside(pts[k], c, r)) continue;
+        const cc = circumcenter(pts[i], pts[j], pts[k]);
+        if (cc) { c = cc; r = dist(pts[i], cc); }
+      }
+    }
+  }
+  return { c, r };
+}
+
+function circumcenter(a, b, c) {
+  const d = 2 * (a[0] * (b[1] - c[1]) + b[0] * (c[1] - a[1]) + c[0] * (a[1] - b[1]));
+  if (Math.abs(d) < 1e-9) return null;
+  const a2 = a[0] * a[0] + a[1] * a[1], b2 = b[0] * b[0] + b[1] * b[1], c2 = c[0] * c[0] + c[1] * c[1];
+  return [(a2 * (b[1] - c[1]) + b2 * (c[1] - a[1]) + c2 * (a[1] - b[1])) / d, (a2 * (c[0] - b[0]) + b2 * (a[0] - c[0]) + c2 * (b[0] - a[0])) / d];
+}
+
 function exitDir(vs, i, step, outside) {
   let prev = vs[i].p;
   for (let j = i + step; j >= 0 && j < vs.length; j += step) {
@@ -889,17 +916,21 @@ export function layout(doc, opts = {}) {
     const pts = st.attach.map((a) => a.p);
     if (!pts.length) pts.push(toPx([st.x, st.y]));
     const multi = st.lines.length > 1 || transferKeys.has(st.key);
-    const baseR = LW * (multi ? 0.84 : 0.64) * (st.major ? 1.2 : 1);
+    // Hubs should read as hubs: [major] and every line beyond the second make the marker larger.
+    const grow = multi ? 1 + 0.08 * Math.min(4, Math.max(0, st.lines.length - 2)) : 1;
+    const baseR = LW * (multi ? 0.84 : 0.64) * (st.major ? 1.3 : 1) * grow;
     let mk;
     if (!multi) mk = { type: 'dot', c: pts[0], r: baseR, color: st.lines.length ? doc.lines[st.lines[0]].hex : theme.ink };
     else {
       let p = pts[0], q = pts[0], best = -1;
       for (const a of pts) for (const b of pts) { const d = dist(a, b); if (d > best) { best = d; p = a; q = b; } }
+      const inLine = pts.every((z) => distToSegment(z, p, q) < 1.6);
       if (best < 1.5) mk = { type: 'ring', c: mul(add(p, q), 0.5), r: baseR };
-      else if (pts.every((z) => distToSegment(z, p, q) < 1.6)) mk = { type: 'capsule', p, q, r: baseR, c: mul(add(p, q), 0.5) };
+      // a [major] station across one to three tracks gets a ring: a short slanted capsule does not look like a hub
+      else if (inLine && !(st.major && best <= SP * 2.05)) mk = { type: 'capsule', p, q, r: baseR, c: mul(add(p, q), 0.5) };
       else {
-        const c = mul(pts.reduce((s, z) => add(s, z), [0, 0]), 1 / pts.length);
-        mk = { type: 'ring', c, r: Math.max(...pts.map((z) => dist(z, c))) + baseR };
+        const e = enclosingCircle(pts);
+        mk = { type: 'ring', c: e.c, r: e.r + baseR };
       }
     }
     const sw = mk.type === 'dot' ? LW * 0.42 : LW * 0.36;
@@ -930,6 +961,9 @@ export function layout(doc, opts = {}) {
   const placedLabels = [];
   const labelOwners = [];
   const markerBoxes = placed.map((st) => ({ st, box: st.marker.box }));
+  let netX0 = Infinity, netX1 = -Infinity; // left and right ends of the network
+  for (const sg of segs) netX0 = Math.min(netX0, sg[0][0], sg[1][0]), netX1 = Math.max(netX1, sg[0][0], sg[1][0]);
+  for (const m of markerBoxes) netX0 = Math.min(netX0, m.box.x), netX1 = Math.max(netX1, m.box.x + m.box.w);
 
   const labelSize = (st) => {
     const nameLines = st.name.split('\n');
@@ -997,6 +1031,8 @@ export function layout(doc, opts = {}) {
     const dv = unit(DIRS[dir]);
     for (const d of inc) if (dot(dv, d) > 0.9) s += 300;
     if (dir.length === 2) s += 22;
+    // a label pushed sideways past either end of the network makes the whole map wider
+    if (/[ew]/.test(dir) && Number.isFinite(netX0)) s += 1.2 * (Math.max(0, netX0 - G * 0.5 - box.x) + Math.max(0, box.x + box.w - netX1 - G * 0.5));
     const pv = prevOnLine.get(st);
     if (pv && pv.label && !pv.dir && pv.label.dir === dir) s -= 35; // follow the neighbour's side, unless that side was forced
     return s;
@@ -1024,6 +1060,10 @@ export function layout(doc, opts = {}) {
       : 'break the name with \\n';
     if (st.dir && free.length) {
       return `The label of "${nm(st)}" is forced to [${st.dir}] and hits ${what} there. Free sides: ${free.join(', ')}. Use one of those or remove [${st.dir}].`;
+    }
+    const taken = new Set(inc.map((d) => ((Math.round(Math.atan2(d[1], d[0]) / (Math.PI / 4)) % 8) + 8) % 8));
+    if (taken.size >= 5) {
+      return `The label of "${nm(st)}" hits ${what}: lines leave "${nm(st)}" in ${taken.size} of 8 directions, so no side is left for it. Free a side: add a waypoint ("- @x,y") so one line leaves in a direction another line already uses, or move one of its neighbours.`;
     }
     return `The label of "${nm(st)}" hits ${what}, and no side of the station is free. Move "${nm(st)}" or its neighbour about one grid unit, or ${narrower}.`;
   };
@@ -1250,15 +1290,6 @@ export function lint(scene) {
     if (longest > 24) add('info', 'long-label', `"${st.name}" is long. Break it with \\n, e.g. "${st.name.slice(0, 14).trim()}\\n${st.name.slice(14).trim()}".`, st.ln);
   }
 
-  for (const st of placed) {
-    const mk = st.marker;
-    if (!mk || mk.type !== 'capsule') continue;
-    const deg = (Math.atan2(mk.q[1] - mk.p[1], mk.q[0] - mk.p[0]) * 180 / Math.PI + 360) % 45;
-    if (Math.min(deg, 45 - deg) > 4) {
-      add('warn', 'tilt', `"${st.name.replace(/\n/g, ' ')}" sits exactly where its parallel lines bend, so its interchange marker is drawn at a slant. Move the station one grid unit onto the straight part, or add a waypoint ("- @x,y") on each line so the bend happens beside the station.`, st.ln);
-    }
-  }
-
   // Two lines that both turn at an interchange but line up across it read as one line changing colour.
   const dirsAt = (st) => {
     const by = new Map();
@@ -1301,6 +1332,22 @@ export function lint(scene) {
     }
   }
 
+  // A capsule off the 45° grid looks broken. Name the line whose turn at the station causes it.
+  for (const st of placed) {
+    const mk = st.marker;
+    if (!mk || mk.type !== 'capsule') continue;
+    const deg = (Math.atan2(mk.q[1] - mk.p[1], mk.q[0] - mk.p[0]) * 180 / Math.PI + 360) % 45;
+    if (Math.min(deg, 45 - deg) <= 4) continue;
+    const name = st.name.replace(/\n/g, ' ');
+    const turning = [...dirsAt(st).entries()].filter(([, list]) => list.length >= 2 && !list.some((d) => straight(list, d))).map(([li]) => `"${doc.lines[li].name}"`);
+    if (turning.length) {
+      const who = turning.join(' and ');
+      add('warn', 'tilt', `${who} ${turning.length > 1 ? 'turn' : 'turns'} at "${name}" while sharing track with another line, so its interchange marker is drawn at a slant. Add a waypoint ("- @x,y") on ${who} about one unit before "${name}" so the turn happens beside the station, or move the station one unit along the shared track.`, st.ln);
+    } else {
+      add('warn', 'tilt', `"${name}" sits exactly where its parallel lines bend, so its interchange marker is drawn at a slant. Move the station one grid unit onto the straight part, or add a waypoint ("- @x,y") on each line so the bend happens beside the station.`, st.ln);
+    }
+  }
+
   // Large empty areas inside the map (agents can't always see them in a downscaled PNG).
   if (placed.length > 3 && !scene.bounds.empty) {
     const G = scene.G, b = scene.bounds;
@@ -1339,7 +1386,7 @@ export function lint(scene) {
       }
       const share = best.area / (nx * ny);
       if (best.area >= 8 && share >= 0.12) {
-        add('info', 'empty', `There is an empty area around x ${best.x0 + cx0}–${best.x1 + cx0}, y ${best.y0 + cy0}–${best.y1 + cy0} (about ${Math.round(share * 100)}% of the map). A line, branch or spur could use it, or the layout can be tightened there.`);
+        add('info', 'space', `There is an empty area around x ${best.x0 + cx0}–${best.x1 + cx0}, y ${best.y0 + cy0}–${best.y1 + cy0} (about ${Math.round(share * 100)}% of the map). A line, branch or spur could use it, or the layout can be tightened there.`);
       }
     }
   }
@@ -1347,6 +1394,8 @@ export function lint(scene) {
   const ratio = scene.W / Math.max(1, scene.H);
   if (placed.length > 1 && ratio > 2.6) {
     add('info', 'shape', `The map is about ${ratio.toFixed(1)}:1, so it will shrink a lot in chats, slides and READMEs. If the story allows, fold the longest stretch into a second row or move a line above or below the others.`);
+  } else if (placed.length > 3 && ratio < 1) {
+    add('info', 'shape', `The map is taller than it is wide (about 1:${(1 / ratio).toFixed(1)}), so it will be small in READMEs and slides. If the story allows, spread the stations out horizontally or let two short lines share a row.`);
   }
 
   const interchanges = placed.filter((st) => st.lines.length > 1).length;
