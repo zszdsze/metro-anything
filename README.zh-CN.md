@@ -217,6 +217,15 @@ metro themes
 
 **Mermaid 也能画图，为什么还要这个？** 流程图表达的是方框和箭头；地铁图表达的是几条脉络如何并行、又在哪些点交汇，而且人人都看得懂。
 
+## 同一作者的其他项目
+
+<table>
+  <tr>
+    <td width="42%"><a href="https://github.com/zszdsze/periodic-anything"><img src="https://raw.githubusercontent.com/zszdsze/periodic-anything/main/examples/ai-agents.zh.png" alt="用 periodic-anything 做的 AI 智能体元素周期表。"></a></td>
+    <td><b><a href="https://github.com/zszdsze/periodic-anything">periodic-anything</a></b>：万物皆可做成元素周期表。AI 概念、技术栈、课程、团队、角色都能排成一张经典元素周期表海报，同样零依赖、为 AI 助手而设计。</td>
+  </tr>
+</table>
+
 ## 参与贡献
 
 欢迎提 Issue 和 PR，尤其是新的示例地图、主题和布局算法改进。提交前请运行 `npm test` 和 `npm run check`，用 `npm run examples` 重新渲染作品集。

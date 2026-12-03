@@ -222,6 +222,15 @@ Nothing is downloaded, uploaded or sent anywhere, and the generated HTML page ma
 
 **Mermaid already draws diagrams. Why this?** Flowcharts show boxes and arrows. A metro map shows several threads running in parallel and the exact places where they meet, in a form everybody already knows how to read.
 
+## Also by zszdsze
+
+<table>
+  <tr>
+    <td width="42%"><a href="https://github.com/zszdsze/periodic-anything"><img src="https://raw.githubusercontent.com/zszdsze/periodic-anything/main/examples/ai-agents.png" alt="The Periodic Table of AI Agents, made with periodic-anything."></a></td>
+    <td><b><a href="https://github.com/zszdsze/periodic-anything">periodic-anything</a></b>: turn anything into a periodic table. AI concepts, tool stacks, courses, teams and fandoms laid out as classic periodic-table posters, with the same zero-dependency, agent-first design.</td>
+  </tr>
+</table>
+
 ## Contributing
 
 Issues and pull requests are welcome, especially new example maps, themes and layout improvements. Run `npm test` and `npm run check` before sending a change, and `npm run examples` to re-render the gallery.
