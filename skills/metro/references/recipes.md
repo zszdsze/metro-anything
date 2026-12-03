@@ -1,0 +1,101 @@
+# Recipes
+
+Each recipe says what the lines, stations and interchanges stand for, then gives a skeleton that already passes `metro check`. Copy one, rename, re-space, add stations. `metro new <kind>` prints similar starters (`--lang zh` for Chinese).
+
+## Learning path or curriculum
+
+- Lines: tracks of study (Foundations, Theory, Practice, Tooling, a specialisation).
+- Stations: topics in the order to learn them. Put a short "why" or a resource in the note.
+- Interchanges: prerequisites shared by several tracks, capstone projects.
+- Mark the entry point and the milestones `[major]`.
+
+```
+# Learn LLM Engineering
+> From Python to production agents
+
+## Foundations [blue] | Math and code
+- Python @0,3 [major]
+- Linear Algebra @3,3
+- PyTorch @6,3
+- Transformers @9,3 [major]
+
+## Training [red] | Make a model
+- Transformers
+- Pretraining @12,0
+- Fine-tuning @15,0
+- RLHF @18,0
+
+## Applications [green] | Use a model
+- Transformers
+- Prompting @12,6
+- RAG @15,6
+- Agents @18,6 [major]
+```
+
+## Codebase or system architecture
+
+- Lines: request paths or data flows (Read path, Write path, Auth, Background jobs, Analytics), or one line per subsystem.
+- Stations: components, services, modules, files. Notes: the tech (`Postgres 16`, `Redis`) or the responsibility.
+- Interchanges: components that several flows pass through (gateway, database, queue).
+- Use `zone:` for layers (Client, Edge, Services, Data) and keep each layer in its own column band.
+- For a codebase, read the entry points and the main call paths first; trace two to four real flows, not a module list.
+
+```
+# How Checkout Works
+zone: Web @ 0,1 3,3
+zone: Services @ 6,0 9,4
+zone: Data @ 12,1 12,3
+
+## Order path [blue]
+- Cart Page @0,2
+- API @3,2 [major]
+- Orders @6,0
+- Database @12,2 [major]
+
+## Payment path [green]
+- Cart Page
+- API
+- Payments @6,4
+- Stripe @9,4
+- Database
+```
+
+## Product roadmap
+
+- Lines: workstreams or teams.
+- Stations: releases and milestones, with the quarter or date in the note.
+- `[planned]` for anything not shipped yet: its marker and the track into it are dashed.
+- Interchanges: launches that need several streams.
+- Put "Today" at the far left as the shared origin, or use a `zone:` per quarter.
+
+## History or timeline
+
+- x is time. Fix a scale first (for example 1 unit per 5 years early on, 1 per year recently) and keep each line's stations in order.
+- Lines: schools of thought, technologies, countries, companies, people.
+- Interchanges: the events where threads meet (a merger, a paper that joined two fields, a battle).
+- Notes: the year, then three to five words of context: `1997 · beats Kasparov`.
+- Add `footnote:` with "Not to scale" or your sources.
+
+## Process, pipeline or org
+
+- Lines: the actors or stages (Customer, Support, Engineering), or alternative paths through the process (happy path, retry path, escalation).
+- Stations: steps and hand-offs. Interchanges: the hand-offs between actors.
+- Loops are good for retries and review cycles.
+
+## Story or plot
+
+- Lines: characters. Stations: scenes or chapters in order. Interchanges: scenes where characters meet.
+- A line ends where the character leaves the story. Use `[major]` for turning points.
+- Great for novels, films, game quests, historical campaigns.
+
+## Comparison or career paths
+
+- Lines: options or paths (Frontend, Backend, ML, Management).
+- Stations: steps, skills or job levels. Interchanges: the common steps where you can switch paths.
+- The legend descriptions say who each path suits.
+
+## Writing good labels
+
+- Two to four words. Use the name people search for.
+- Put numbers and dates in the note, not the name.
+- Same language as the user. Chinese labels are about twice as wide per character as Latin letters, so give them a little more spacing or use `\n`.

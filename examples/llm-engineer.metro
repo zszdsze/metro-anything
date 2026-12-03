@@ -1,0 +1,43 @@
+# The LLM Engineer Metro
+> From Python to production AI: four lines, twenty-five stops
+
+## Foundations [blue] | Math, code and deep learning
+- Python @0,4 [major] | start here
+- Linear Algebra @2.5,4 | vectors · matrices
+- Probability @5,4 | distributions
+- Deep Learning @7.5,4 | backprop
+- PyTorch @10,4 | tensors · autograd
+- Transformers @12.5,4 [major] | attention
+
+## Training [red] | Make a model
+- Transformers
+- Pretraining @15.5,1 | next-token prediction
+- Fine-tuning @18,1 | SFT
+- LoRA @20.5,1 | cheap adapters
+- Alignment @23,1 | RLHF · DPO
+- Reasoning @25.5,1 | RL · chain of thought
+- Distillation @28,1 | big teaches small
+- Production AI @31,4 [major] | last stop
+
+## Serving [orange] | Make it fast and cheap
+- Transformers
+- KV Cache @15.5,4 | faster decoding
+- Quantization @18,4 | INT8 · INT4
+- vLLM @20.5,4 | high throughput
+- Speculative\nDecoding @23,4 | draft, then verify
+- Long Context @25.5,4 | 128K+
+- Observability @28,4 | traces · cost
+- Production AI
+
+## Applications [green] | Make it useful
+- Transformers
+- Prompting @15.5,7 | few-shot · CoT
+- RAG @18,7 | retrieval
+- Tool Calling @20.5,7 | function calls
+- MCP @23,7 | model context protocol
+- Agents @25.5,7 | plan · remember · act
+- Evals @28,7 | benchmarks · judges
+- Production AI
+
+river: -1,5.6 6,5.3 13,5.8 20,5.4 27,5.8 33,5.5 | THE COMPUTE RIVER
+footnote: Each line is in the order to learn it; interchanges are shared prerequisites.

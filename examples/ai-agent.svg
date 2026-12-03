@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1622 974" width="1622" height="974" role="img" aria-label="Anatomy of an AI Agent" class="metro-map" data-theme="night">
+<title>Anatomy of an AI Agent</title>
+<desc>One goal, many trips around the loop</desc>
+<metadata id="metro-source" data-generator="metro-anything 0.1.0"><![CDATA[# Anatomy of an AI Agent
+> One goal, many trips around the loop
+
+theme: night
+
+## Your Task [blue] | From request to answer
+- Your Goal @0,3 [major] | "fix the failing test"
+- Instructions @3,3 | system prompt · rules
+- Context @6,3 | files · history · memory
+- Think @9,3 [major] | the model plans
+- Final Answer @18,3 [major] | goal met
+
+## The Loop [red] | Think, act, observe, repeat
+- Think
+- Act @12,6 | call a tool
+- Observe @9,9 | read the result
+- Reflect @6,6 | update the plan
+- Think
+
+## Tools [green] | How the agent touches the world
+- Act
+- Read & Search @15,6 | grep · open files
+- Edit Files @18,6 | apply a diff
+- Run Commands @21,9 | tests · builds · git
+
+## Memory [orange] | What it keeps between steps
+- Long-term Memory @0,9 | AGENTS.md · notes
+- Session Notes @3,9 | what happened so far
+- Reflect
+- Context
+
+## Subagents [teal] | Split the work, run in parallel
+- Think
+- Delegate @12,0 | write a brief
+- Subagents @15,0 | parallel workers
+- Final Answer
+]]></metadata>
+<style>
+.metro-map text{font-family:"Helvetica Neue", Helvetica, Arial, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", "Noto Sans SC", sans-serif;}
+.metro-map .lbl{font-size:14px;font-weight:500;fill:#E8ECF1;paint-order:stroke;stroke:#0D1117;stroke-width:3.9px;stroke-linejoin:round;}
+.metro-map .lbl .b{font-weight:700;}
+.metro-map .lbl .nt{font-size:11px;font-weight:400;fill:#8B95A1;}
+.metro-map .ttl{font-family:"Helvetica Neue", Helvetica, Arial, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", "Noto Sans SC", sans-serif;font-size:33px;font-weight:700;fill:#E8ECF1;letter-spacing:-0.01em;}
+.metro-map .sub{font-size:16px;fill:#8B95A1;}
+.metro-map .lg{font-size:14px;font-weight:600;fill:#E8ECF1;}
+.metro-map .lgd{font-size:11px;fill:#8B95A1;}
+.metro-map .zn{font-size:10.9px;font-weight:700;letter-spacing:0.08em;fill:#66707C;}
+.metro-map .rv{font-size:12.6px;font-style:italic;fill:#4E7EA6;letter-spacing:0.12em;}
+.metro-map .ft{font-size:11px;fill:#8B95A1;}
+.metro-map .ln,.metro-map .cs{fill:none;stroke-linecap:round;stroke-linejoin:round;}
+</style>
+<rect width="1622" height="974" fill="#0D1117"/>
+<g transform="translate(115.4,198.7)">
+<g class="lines">
+<g class="line" data-line="0"><title>Your Task · From request to answer</title>
+<path class="cs" d="M0,192 L192,192 L384,192 L576,192 L1152,192" stroke="#0D1117" stroke-width="12.8"/>
+<path class="ln" d="M0,192 L192,192 L384,192 L576,192 L1152,192" stroke="#4C9BFF" stroke-width="8.5"/>
+</g>
+<g class="line" data-line="1"><title>The Loop · Think, act, observe, repeat</title>
+<path class="cs" d="M576,192 L763.2,379.2 A6.8 6.8 0 0 1 763.2,388.8 L580.8,571.2 A6.8 6.8 0 0 1 571.2,571.2 L388.8,388.8 A6.8 6.8 0 0 1 388.8,379.2 L576,192" stroke="#0D1117" stroke-width="12.8"/>
+<path class="ln" d="M576,192 L763.2,379.2 A6.8 6.8 0 0 1 763.2,388.8 L580.8,571.2 A6.8 6.8 0 0 1 571.2,571.2 L388.8,388.8 A6.8 6.8 0 0 1 388.8,379.2 L576,192" stroke="#FF5A52" stroke-width="8.5"/>
+</g>
+<g class="line" data-line="2"><title>Tools · How the agent touches the world</title>
+<path class="cs" d="M768,384 L960,384 L1145.2,384 A16.4 16.4 0 0 1 1156.8,388.8 L1344,576" stroke="#0D1117" stroke-width="12.8"/>
+<path class="ln" d="M768,384 L960,384 L1145.2,384 A16.4 16.4 0 0 1 1156.8,388.8 L1344,576" stroke="#35D07F" stroke-width="8.5"/>
+</g>
+<g class="line" data-line="3"><title>Memory · What it keeps between steps</title>
+<path class="cs" d="M0,576 L185.2,576 A16.4 16.4 0 0 0 196.8,571.2 L379.2,388.8 A16.4 16.4 0 0 0 384,377.2 L384,192" stroke="#0D1117" stroke-width="12.8"/>
+<path class="ln" d="M0,576 L185.2,576 A16.4 16.4 0 0 0 196.8,571.2 L379.2,388.8 A16.4 16.4 0 0 0 384,377.2 L384,192" stroke="#FFA23A" stroke-width="8.5"/>
+</g>
+<g class="line" data-line="4"><title>Subagents · Split the work, run in parallel</title>
+<path class="cs" d="M576,192 L763.2,4.8 A16.4 16.4 0 0 1 774.8,0 L953.2,0 A16.4 16.4 0 0 1 964.8,4.8 L1152,192" stroke="#0D1117" stroke-width="12.8"/>
+<path class="ln" d="M576,192 L763.2,4.8 A16.4 16.4 0 0 1 774.8,0 L953.2,0 A16.4 16.4 0 0 1 964.8,4.8 L1152,192" stroke="#2CCFC4" stroke-width="8.5"/>
+</g>
+</g>
+<g class="stations">
+<circle class="stn" data-lines="0" cx="0" cy="192" r="6.5" fill="#0D1117" stroke="#4C9BFF" stroke-width="3.6"><title>Your Goal · &quot;fix the failing test&quot;</title></circle>
+<circle class="stn" data-lines="0" cx="192" cy="192" r="5.4" fill="#0D1117" stroke="#4C9BFF" stroke-width="3.6"><title>Instructions · system prompt · rules</title></circle>
+<circle class="stn" data-lines="0 3" cx="384" cy="192" r="7.1" fill="#0D1117" stroke="#E8ECF1" stroke-width="3.1"><title>Context · files · history · memory</title></circle>
+<circle class="stn" data-lines="0 1 4" cx="576" cy="192" r="8.6" fill="#0D1117" stroke="#E8ECF1" stroke-width="3.1"><title>Think · the model plans</title></circle>
+<circle class="stn" data-lines="0 4" cx="1152" cy="192" r="8.6" fill="#0D1117" stroke="#E8ECF1" stroke-width="3.1"><title>Final Answer · goal met</title></circle>
+<circle class="stn" data-lines="1 2" cx="768" cy="384" r="7.1" fill="#0D1117" stroke="#E8ECF1" stroke-width="3.1"><title>Act · call a tool</title></circle>
+<circle class="stn" data-lines="1" cx="576" cy="576" r="5.4" fill="#0D1117" stroke="#FF5A52" stroke-width="3.6"><title>Observe · read the result</title></circle>
+<circle class="stn" data-lines="1 3" cx="384" cy="384" r="7.1" fill="#0D1117" stroke="#E8ECF1" stroke-width="3.1"><title>Reflect · update the plan</title></circle>
+<circle class="stn" data-lines="2" cx="960" cy="384" r="5.4" fill="#0D1117" stroke="#35D07F" stroke-width="3.6"><title>Read &amp; Search · grep · open files</title></circle>
+<circle class="stn" data-lines="2" cx="1152" cy="384" r="5.4" fill="#0D1117" stroke="#35D07F" stroke-width="3.6"><title>Edit Files · apply a diff</title></circle>
+<circle class="stn" data-lines="2" cx="1344" cy="576" r="5.4" fill="#0D1117" stroke="#35D07F" stroke-width="3.6"><title>Run Commands · tests · builds · git</title></circle>
+<circle class="stn" data-lines="3" cx="0" cy="576" r="5.4" fill="#0D1117" stroke="#FFA23A" stroke-width="3.6"><title>Long-term Memory · AGENTS.md · notes</title></circle>
+<circle class="stn" data-lines="3" cx="192" cy="576" r="5.4" fill="#0D1117" stroke="#FFA23A" stroke-width="3.6"><title>Session Notes · what happened so far</title></circle>
+<circle class="stn" data-lines="4" cx="768" cy="0" r="5.4" fill="#0D1117" stroke="#2CCFC4" stroke-width="3.6"><title>Delegate · write a brief</title></circle>
+<circle class="stn" data-lines="4" cx="960" cy="0" r="5.4" fill="#0D1117" stroke="#2CCFC4" stroke-width="3.6"><title>Subagents · parallel workers</title></circle>
+</g>
+<g class="labels">
+<text class="lbl" data-lines="0" text-anchor="middle"><tspan x="0" y="159.7" class="b" font-size="15.4">Your Goal</tspan><tspan class="nt" x="0" y="176.2">&quot;fix the failing test&quot;</tspan></text>
+<text class="lbl" data-lines="0" text-anchor="middle"><tspan x="192" y="161.1">Instructions</tspan><tspan class="nt" x="192" y="177.2">system prompt · rules</tspan></text>
+<text class="lbl" data-lines="0 3" text-anchor="middle"><tspan x="384" y="159.7" class="b">Context</tspan><tspan class="nt" x="384" y="175.8">files · history · memory</tspan></text>
+<text class="lbl" data-lines="0 1 4" text-anchor="end"><tspan x="565.9" y="163" class="b" font-size="15.4">Think</tspan><tspan class="nt" x="565.9" y="179.5">the model plans</tspan></text>
+<text class="lbl" data-lines="0 4" text-anchor="middle"><tspan x="1152" y="221.5" class="b" font-size="15.4">Final Answer</tspan><tspan class="nt" x="1152" y="238">goal met</tspan></text>
+<text class="lbl" data-lines="1 2" text-anchor="start"><tspan x="777" y="356.4" class="b">Act</tspan><tspan class="nt" x="777" y="372.5">call a tool</tspan></text>
+<text class="lbl" data-lines="1" text-anchor="middle"><tspan x="576" y="601.3">Observe</tspan><tspan class="nt" x="576" y="617.4">read the result</tspan></text>
+<text class="lbl" data-lines="1 3" text-anchor="end"><tspan x="375" y="356.4" class="b">Reflect</tspan><tspan class="nt" x="375" y="372.5">update the plan</tspan></text>
+<text class="lbl" data-lines="2" text-anchor="start"><tspan x="968" y="357.5">Read &amp; Search</tspan><tspan class="nt" x="968" y="373.6">grep · open files</tspan></text>
+<text class="lbl" data-lines="2" text-anchor="start"><tspan x="1160" y="357.5">Edit Files</tspan><tspan class="nt" x="1160" y="373.6">apply a diff</tspan></text>
+<text class="lbl" data-lines="2" text-anchor="start"><tspan x="1352" y="549.5">Run Commands</tspan><tspan class="nt" x="1352" y="565.6">tests · builds · git</tspan></text>
+<text class="lbl" data-lines="3" text-anchor="middle"><tspan x="0" y="545.1">Long-term Memory</tspan><tspan class="nt" x="0" y="561.2">AGENTS.md · notes</tspan></text>
+<text class="lbl" data-lines="3" text-anchor="middle"><tspan x="192" y="601.3">Session Notes</tspan><tspan class="nt" x="192" y="617.4">what happened so far</tspan></text>
+<text class="lbl" data-lines="4" text-anchor="end"><tspan x="760" y="-26.5">Delegate</tspan><tspan class="nt" x="760" y="-10.4">write a brief</tspan></text>
+<text class="lbl" data-lines="4" text-anchor="end"><tspan x="952" y="-26.5">Subagents</tspan><tspan class="nt" x="952" y="-10.4">parallel workers</tspan></text>
+</g>
+</g>
+<g class="head">
+<text class="ttl" x="54" y="85.4">Anatomy of an AI Agent</text>
+<text class="sub" x="54" y="119.4">One goal, many trips around the loop</text>
+</g>
+<g class="legend">
+<g class="lgi" data-line="0"><line x1="58.3" y1="865.3" x2="85.8" y2="865.3" stroke="#4C9BFF" stroke-width="8.5" stroke-linecap="round"/><text class="lg" x="100" y="870.3">Your Task</text><text class="lgd" x="100" y="885.6">From request to answer</text></g>
+<g class="lgi" data-line="1"><line x1="259.4" y1="865.3" x2="286.9" y2="865.3" stroke="#FF5A52" stroke-width="8.5" stroke-linecap="round"/><text class="lg" x="301.1" y="870.3">The Loop</text><text class="lgd" x="301.1" y="885.6">Think, act, observe, repeat</text></g>
+<g class="lgi" data-line="2"><line x1="473.3" y1="865.3" x2="500.8" y2="865.3" stroke="#35D07F" stroke-width="8.5" stroke-linecap="round"/><text class="lg" x="515.1" y="870.3">Tools</text><text class="lgd" x="515.1" y="885.6">How the agent touches the world</text></g>
+<g class="lgi" data-line="3"><line x1="719.2" y1="865.3" x2="746.7" y2="865.3" stroke="#FFA23A" stroke-width="8.5" stroke-linecap="round"/><text class="lg" x="761" y="870.3">Memory</text><text class="lgd" x="761" y="885.6">What it keeps between steps</text></g>
+<g class="lgi" data-line="4"><line x1="944.5" y1="865.3" x2="972" y2="865.3" stroke="#2CCFC4" stroke-width="8.5" stroke-linecap="round"/><text class="lg" x="986.3" y="870.3">Subagents</text><text class="lgd" x="986.3" y="885.6">Split the work, run in parallel</text></g>
+</g>
+<text class="ft" x="1568" y="934.8" text-anchor="end" opacity="0.8">drawn with metro-anything</text>
+</svg>

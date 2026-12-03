@@ -1,0 +1,4 @@
+interface:
+  display_name: "Metro"
+  short_description: "Turn anything into a subway map: roadmaps, architectures, histories, learning paths"
+  default_prompt: "Use $metro to draw this as a subway map."

@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2329 782" width="2329" height="782" role="img" aria-label="The LLM Engineer Metro" class="metro-map" data-theme="classic">
+<title>The LLM Engineer Metro</title>
+<desc>From Python to production AI: four lines, twenty-five stops</desc>
+<metadata id="metro-source" data-generator="metro-anything 0.1.0"><![CDATA[# The LLM Engineer Metro
+> From Python to production AI: four lines, twenty-five stops
+
+## Foundations [blue] | Math, code and deep learning
+- Python @0,4 [major] | start here
+- Linear Algebra @2.5,4 | vectors · matrices
+- Probability @5,4 | distributions
+- Deep Learning @7.5,4 | backprop
+- PyTorch @10,4 | tensors · autograd
+- Transformers @12.5,4 [major] | attention
+
+## Training [red] | Make a model
+- Transformers
+- Pretraining @15.5,1 | next-token prediction
+- Fine-tuning @18,1 | SFT
+- LoRA @20.5,1 | cheap adapters
+- Alignment @23,1 | RLHF · DPO
+- Reasoning @25.5,1 | RL · chain of thought
+- Distillation @28,1 | big teaches small
+- Production AI @31,4 [major] | last stop
+
+## Serving [orange] | Make it fast and cheap
+- Transformers
+- KV Cache @15.5,4 | faster decoding
+- Quantization @18,4 | INT8 · INT4
+- vLLM @20.5,4 | high throughput
+- Speculative\nDecoding @23,4 | draft, then verify
+- Long Context @25.5,4 | 128K+
+- Observability @28,4 | traces · cost
+- Production AI
+
+## Applications [green] | Make it useful
+- Transformers
+- Prompting @15.5,7 | few-shot · CoT
+- RAG @18,7 | retrieval
+- Tool Calling @20.5,7 | function calls
+- MCP @23,7 | model context protocol
+- Agents @25.5,7 | plan · remember · act
+- Evals @28,7 | benchmarks · judges
+- Production AI
+
+river: -1,5.6 6,5.3 13,5.8 20,5.4 27,5.8 33,5.5 | THE COMPUTE RIVER
+footnote: Each line is in the order to learn it; interchanges are shared prerequisites.
+]]></metadata>
+<style>
+.metro-map text{font-family:"Helvetica Neue", Helvetica, Arial, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", "Noto Sans SC", sans-serif;}
+.metro-map .lbl{font-size:14px;font-weight:500;fill:#1B1B1F;paint-order:stroke;stroke:#FFFFFF;stroke-width:3.9px;stroke-linejoin:round;}
+.metro-map .lbl .b{font-weight:700;}
+.metro-map .lbl .nt{font-size:11px;font-weight:400;fill:#6F7079;}
+.metro-map .ttl{font-family:"Helvetica Neue", Helvetica, Arial, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", "Noto Sans SC", sans-serif;font-size:33px;font-weight:700;fill:#1B1B1F;letter-spacing:-0.01em;}
+.metro-map .sub{font-size:16px;fill:#6F7079;}
+.metro-map .lg{font-size:14px;font-weight:600;fill:#1B1B1F;}
+.metro-map .lgd{font-size:11px;fill:#6F7079;}
+.metro-map .zn{font-size:10.9px;font-weight:700;letter-spacing:0.08em;fill:#8A8C94;}
+.metro-map .rv{font-size:12.6px;font-style:italic;fill:#6A97BC;letter-spacing:0.12em;}
+.metro-map .ft{font-size:11px;fill:#6F7079;}
+.metro-map .ln,.metro-map .cs{fill:none;stroke-linecap:round;stroke-linejoin:round;}
+</style>
+<rect width="2329" height="782" fill="#FFFFFF"/>
+<g transform="translate(140.1,134.7)">
+<g class="rivers">
+<path id="river-0" d="M-64,358.4 C10.7,355.2 234.7,337.1 384,339.2 C533.3,341.3 682.7,370.1 832,371.2 C981.3,372.3 1130.7,345.6 1280,345.6 C1429.3,345.6 1589.3,370.1 1728,371.2 C1866.7,372.3 2048,355.2 2112,352" fill="none" stroke="#D4E7F5" stroke-width="22.1" stroke-linecap="round" stroke-linejoin="round"/>
+<text class="rv" dy="-16.6"><textPath href="#river-0" startOffset="52%" text-anchor="middle">THE COMPUTE RIVER</textPath></text>
+</g>
+<g class="lines">
+<g class="line" data-line="0"><title>Foundations · Math, code and deep learning</title>
+<path class="cs" d="M0,256 L160,256 L320,256 L480,256 L640,256 L800,256" stroke="#FFFFFF" stroke-width="12.8"/>
+<path class="ln" d="M0,256 L160,256 L320,256 L480,256 L640,256 L800,256" stroke="#0F62C9" stroke-width="8.5"/>
+</g>
+<g class="line" data-line="1"><title>Training · Make a model</title>
+<path class="cs" d="M800,256 L987.2,68.8 A16.4 16.4 0 0 1 998.8,64 L1152,64 L1312,64 L1472,64 L1632,64 L1785.2,64 A16.4 16.4 0 0 1 1796.8,68.8 L1984,256" stroke="#FFFFFF" stroke-width="12.8"/>
+<path class="ln" d="M800,256 L987.2,68.8 A16.4 16.4 0 0 1 998.8,64 L1152,64 L1312,64 L1472,64 L1632,64 L1785.2,64 A16.4 16.4 0 0 1 1796.8,68.8 L1984,256" stroke="#E1251B" stroke-width="8.5"/>
+</g>
+<g class="line" data-line="2"><title>Serving · Make it fast and cheap</title>
+<path class="cs" d="M800,256 L992,256 L1152,256 L1312,256 L1472,256 L1632,256 L1792,256 L1984,256" stroke="#FFFFFF" stroke-width="12.8"/>
+<path class="ln" d="M800,256 L992,256 L1152,256 L1312,256 L1472,256 L1632,256 L1792,256 L1984,256" stroke="#F08A00" stroke-width="8.5"/>
+</g>
+<g class="line" data-line="3"><title>Applications · Make it useful</title>
+<path class="cs" d="M800,256 L987.2,443.2 A16.4 16.4 0 0 0 998.8,448 L1152,448 L1312,448 L1472,448 L1632,448 L1785.2,448 A16.4 16.4 0 0 0 1796.8,443.2 L1984,256" stroke="#FFFFFF" stroke-width="12.8"/>
+<path class="ln" d="M800,256 L987.2,443.2 A16.4 16.4 0 0 0 998.8,448 L1152,448 L1312,448 L1472,448 L1632,448 L1785.2,448 A16.4 16.4 0 0 0 1796.8,443.2 L1984,256" stroke="#00A04A" stroke-width="8.5"/>
+</g>
+</g>
+<g class="stations">
+<circle class="stn" data-lines="0" cx="0" cy="256" r="6.5" fill="#FFFFFF" stroke="#0F62C9" stroke-width="3.6"><title>Python · start here</title></circle>
+<circle class="stn" data-lines="0" cx="160" cy="256" r="5.4" fill="#FFFFFF" stroke="#0F62C9" stroke-width="3.6"><title>Linear Algebra · vectors · matrices</title></circle>
+<circle class="stn" data-lines="0" cx="320" cy="256" r="5.4" fill="#FFFFFF" stroke="#0F62C9" stroke-width="3.6"><title>Probability · distributions</title></circle>
+<circle class="stn" data-lines="0" cx="480" cy="256" r="5.4" fill="#FFFFFF" stroke="#0F62C9" stroke-width="3.6"><title>Deep Learning · backprop</title></circle>
+<circle class="stn" data-lines="0" cx="640" cy="256" r="5.4" fill="#FFFFFF" stroke="#0F62C9" stroke-width="3.6"><title>PyTorch · tensors · autograd</title></circle>
+<circle class="stn" data-lines="0 1 2 3" cx="800" cy="256" r="8.6" fill="#FFFFFF" stroke="#1B1B1F" stroke-width="3.1"><title>Transformers · attention</title></circle>
+<circle class="stn" data-lines="1" cx="992" cy="64" r="5.4" fill="#FFFFFF" stroke="#E1251B" stroke-width="3.6"><title>Pretraining · next-token prediction</title></circle>
+<circle class="stn" data-lines="1" cx="1152" cy="64" r="5.4" fill="#FFFFFF" stroke="#E1251B" stroke-width="3.6"><title>Fine-tuning · SFT</title></circle>
+<circle class="stn" data-lines="1" cx="1312" cy="64" r="5.4" fill="#FFFFFF" stroke="#E1251B" stroke-width="3.6"><title>LoRA · cheap adapters</title></circle>
+<circle class="stn" data-lines="1" cx="1472" cy="64" r="5.4" fill="#FFFFFF" stroke="#E1251B" stroke-width="3.6"><title>Alignment · RLHF · DPO</title></circle>
+<circle class="stn" data-lines="1" cx="1632" cy="64" r="5.4" fill="#FFFFFF" stroke="#E1251B" stroke-width="3.6"><title>Reasoning · RL · chain of thought</title></circle>
+<circle class="stn" data-lines="1" cx="1792" cy="64" r="5.4" fill="#FFFFFF" stroke="#E1251B" stroke-width="3.6"><title>Distillation · big teaches small</title></circle>
+<circle class="stn" data-lines="1 2 3" cx="1984" cy="256" r="8.6" fill="#FFFFFF" stroke="#1B1B1F" stroke-width="3.1"><title>Production AI · last stop</title></circle>
+<circle class="stn" data-lines="2" cx="992" cy="256" r="5.4" fill="#FFFFFF" stroke="#F08A00" stroke-width="3.6"><title>KV Cache · faster decoding</title></circle>
+<circle class="stn" data-lines="2" cx="1152" cy="256" r="5.4" fill="#FFFFFF" stroke="#F08A00" stroke-width="3.6"><title>Quantization · INT8 · INT4</title></circle>
+<circle class="stn" data-lines="2" cx="1312" cy="256" r="5.4" fill="#FFFFFF" stroke="#F08A00" stroke-width="3.6"><title>vLLM · high throughput</title></circle>
+<circle class="stn" data-lines="2" cx="1472" cy="256" r="5.4" fill="#FFFFFF" stroke="#F08A00" stroke-width="3.6"><title>Speculative Decoding · draft, then verify</title></circle>
+<circle class="stn" data-lines="2" cx="1632" cy="256" r="5.4" fill="#FFFFFF" stroke="#F08A00" stroke-width="3.6"><title>Long Context · 128K+</title></circle>
+<circle class="stn" data-lines="2" cx="1792" cy="256" r="5.4" fill="#FFFFFF" stroke="#F08A00" stroke-width="3.6"><title>Observability · traces · cost</title></circle>
+<circle class="stn" data-lines="3" cx="992" cy="448" r="5.4" fill="#FFFFFF" stroke="#00A04A" stroke-width="3.6"><title>Prompting · few-shot · CoT</title></circle>
+<circle class="stn" data-lines="3" cx="1152" cy="448" r="5.4" fill="#FFFFFF" stroke="#00A04A" stroke-width="3.6"><title>RAG · retrieval</title></circle>
+<circle class="stn" data-lines="3" cx="1312" cy="448" r="5.4" fill="#FFFFFF" stroke="#00A04A" stroke-width="3.6"><title>Tool Calling · function calls</title></circle>
+<circle class="stn" data-lines="3" cx="1472" cy="448" r="5.4" fill="#FFFFFF" stroke="#00A04A" stroke-width="3.6"><title>MCP · model context protocol</title></circle>
+<circle class="stn" data-lines="3" cx="1632" cy="448" r="5.4" fill="#FFFFFF" stroke="#00A04A" stroke-width="3.6"><title>Agents · plan · remember · act</title></circle>
+<circle class="stn" data-lines="3" cx="1792" cy="448" r="5.4" fill="#FFFFFF" stroke="#00A04A" stroke-width="3.6"><title>Evals · benchmarks · judges</title></circle>
+</g>
+<g class="labels">
+<text class="lbl" data-lines="0" text-anchor="middle"><tspan x="0" y="223.7" class="b" font-size="15.4">Python</tspan><tspan class="nt" x="0" y="240.2">start here</tspan></text>
+<text class="lbl" data-lines="0" text-anchor="middle"><tspan x="160" y="225.1">Linear Algebra</tspan><tspan class="nt" x="160" y="241.2">vectors · matrices</tspan></text>
+<text class="lbl" data-lines="0" text-anchor="middle"><tspan x="320" y="225.1">Probability</tspan><tspan class="nt" x="320" y="241.2">distributions</tspan></text>
+<text class="lbl" data-lines="0" text-anchor="middle"><tspan x="480" y="225.1">Deep Learning</tspan><tspan class="nt" x="480" y="241.2">backprop</tspan></text>
+<text class="lbl" data-lines="0" text-anchor="middle"><tspan x="640" y="281.3">PyTorch</tspan><tspan class="nt" x="640" y="297.4">tensors · autograd</tspan></text>
+<text class="lbl" data-lines="0 1 2 3" text-anchor="end"><tspan x="789.9" y="227" class="b" font-size="15.4">Transformers</tspan><tspan class="nt" x="789.9" y="243.5">attention</tspan></text>
+<text class="lbl" data-lines="1" text-anchor="end"><tspan x="984" y="37.5">Pretraining</tspan><tspan class="nt" x="984" y="53.6">next-token prediction</tspan></text>
+<text class="lbl" data-lines="1" text-anchor="end"><tspan x="1144" y="37.5">Fine-tuning</tspan><tspan class="nt" x="1144" y="53.6">SFT</tspan></text>
+<text class="lbl" data-lines="1" text-anchor="end"><tspan x="1304" y="37.5">LoRA</tspan><tspan class="nt" x="1304" y="53.6">cheap adapters</tspan></text>
+<text class="lbl" data-lines="1" text-anchor="end"><tspan x="1464" y="37.5">Alignment</tspan><tspan class="nt" x="1464" y="53.6">RLHF · DPO</tspan></text>
+<text class="lbl" data-lines="1" text-anchor="end"><tspan x="1624" y="37.5">Reasoning</tspan><tspan class="nt" x="1624" y="53.6">RL · chain of thought</tspan></text>
+<text class="lbl" data-lines="1" text-anchor="end"><tspan x="1784" y="37.5">Distillation</tspan><tspan class="nt" x="1784" y="53.6">big teaches small</tspan></text>
+<text class="lbl" data-lines="1 2 3" text-anchor="start"><tspan x="1999.2" y="253.7" class="b" font-size="15.4">Production AI</tspan><tspan class="nt" x="1999.2" y="270.2">last stop</tspan></text>
+<text class="lbl" data-lines="2" text-anchor="end"><tspan x="984" y="229.5">KV Cache</tspan><tspan class="nt" x="984" y="245.6">faster decoding</tspan></text>
+<text class="lbl" data-lines="2" text-anchor="end"><tspan x="1144" y="229.5">Quantization</tspan><tspan class="nt" x="1144" y="245.6">INT8 · INT4</tspan></text>
+<text class="lbl" data-lines="2" text-anchor="end"><tspan x="1304" y="229.5">vLLM</tspan><tspan class="nt" x="1304" y="245.6">high throughput</tspan></text>
+<text class="lbl" data-lines="2" text-anchor="end"><tspan x="1464" y="212.7">Speculative</tspan><tspan x="1464" y="229.5">Decoding</tspan><tspan class="nt" x="1464" y="245.6">draft, then verify</tspan></text>
+<text class="lbl" data-lines="2" text-anchor="end"><tspan x="1624" y="229.5">Long Context</tspan><tspan class="nt" x="1624" y="245.6">128K+</tspan></text>
+<text class="lbl" data-lines="2" text-anchor="end"><tspan x="1784" y="229.5">Observability</tspan><tspan class="nt" x="1784" y="245.6">traces · cost</tspan></text>
+<text class="lbl" data-lines="3" text-anchor="middle"><tspan x="992" y="473.3">Prompting</tspan><tspan class="nt" x="992" y="489.4">few-shot · CoT</tspan></text>
+<text class="lbl" data-lines="3" text-anchor="middle"><tspan x="1152" y="473.3">RAG</tspan><tspan class="nt" x="1152" y="489.4">retrieval</tspan></text>
+<text class="lbl" data-lines="3" text-anchor="middle"><tspan x="1312" y="473.3">Tool Calling</tspan><tspan class="nt" x="1312" y="489.4">function calls</tspan></text>
+<text class="lbl" data-lines="3" text-anchor="middle"><tspan x="1472" y="473.3">MCP</tspan><tspan class="nt" x="1472" y="489.4">model context protocol</tspan></text>
+<text class="lbl" data-lines="3" text-anchor="middle"><tspan x="1632" y="473.3">Agents</tspan><tspan class="nt" x="1632" y="489.4">plan · remember · act</tspan></text>
+<text class="lbl" data-lines="3" text-anchor="middle"><tspan x="1792" y="473.3">Evals</tspan><tspan class="nt" x="1792" y="489.4">benchmarks · judges</tspan></text>
+</g>
+</g>
+<g class="head">
+<text class="ttl" x="54" y="85.4">The LLM Engineer Metro</text>
+<text class="sub" x="54" y="119.4">From Python to production AI: four lines, twenty-five stops</text>
+</g>
+<g class="legend">
+<g class="lgi" data-line="0"><line x1="58.3" y1="673.3" x2="85.8" y2="673.3" stroke="#0F62C9" stroke-width="8.5" stroke-linecap="round"/><text class="lg" x="100" y="678.3">Foundations</text><text class="lgd" x="100" y="693.6">Math, code and deep learning</text></g>
+<g class="lgi" data-line="1"><line x1="283.9" y1="673.3" x2="311.4" y2="673.3" stroke="#E1251B" stroke-width="8.5" stroke-linecap="round"/><text class="lg" x="325.6" y="678.3">Training</text><text class="lgd" x="325.6" y="693.6">Make a model</text></g>
+<g class="lgi" data-line="2"><line x1="433.3" y1="673.3" x2="460.8" y2="673.3" stroke="#F08A00" stroke-width="8.5" stroke-linecap="round"/><text class="lg" x="475.1" y="678.3">Serving</text><text class="lgd" x="475.1" y="693.6">Make it fast and cheap</text></g>
+<g class="lgi" data-line="3"><line x1="627.4" y1="673.3" x2="654.9" y2="673.3" stroke="#00A04A" stroke-width="8.5" stroke-linecap="round"/><text class="lg" x="669.1" y="678.3">Applications</text><text class="lgd" x="669.1" y="693.6">Make it useful</text></g>
+</g>
+<text class="ft" x="54" y="742.8">Each line is in the order to learn it; interchanges are shared prerequisites.</text>
+<text class="ft" x="2275" y="742.8" text-anchor="end" opacity="0.8">drawn with metro-anything</text>
+</svg>

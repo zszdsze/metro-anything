@@ -1,0 +1,29 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        node: [18, 20, 22, 24]
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: ${{ matrix.node }}
+      - name: Unit tests
+        run: node --test test/
+      - name: Every example renders with zero warnings
+        run: node scripts/build-examples.mjs --check
+      - name: CLI smoke test
+        run: |
+          node skills/metro/scripts/metro.mjs new architecture > /tmp/a.metro
+          node skills/metro/scripts/metro.mjs check /tmp/a.metro --strict
+          node skills/metro/scripts/metro.mjs render /tmp/a.metro -o /tmp/a.svg
+          node skills/metro/scripts/metro.mjs render /tmp/a.metro -o /tmp/a.html
+          test -s /tmp/a.svg && test -s /tmp/a.html

@@ -1,0 +1,113 @@
+---
+name: metro
+description: Turn anything into a subway map. Draws learning paths, codebases and system architectures, request and data flows, product roadmaps, histories, processes and stories as clean transit-style metro maps (SVG, interactive HTML and PNG) with a bundled zero-dependency renderer. Use when the user asks for a metro, subway, tube or transit map (地铁图, 地铁线路图, 线路图), or wants to visualize a roadmap, learning path, curriculum, timeline, architecture, workflow, dependencies, user journey, plot, or any set of parallel threads that meet at shared points.
+license: MIT
+metadata:
+  author: zszdsze
+  homepage: https://github.com/zszdsze/metro-anything
+  version: 0.1.0
+---
+
+# Metro: turn anything into a subway map
+
+You draw a subway map of whatever the user cares about.
+
+- A **line** is a thread that runs through the topic: a learning track, a request path, a team, an era, a character.
+- A **station** is a stop on that thread: a concept, a component, a milestone, an event.
+- An **interchange** is a station that two or more lines share. The places where threads meet are usually the most interesting part of the map, so design around them.
+
+You write a short `.metro` file in a Markdown-like format, and the bundled CLI does the rest: 45° routing, parallel tracks, interchange markers, label placement, legend, and export to SVG, interactive HTML and PNG. Never hand-write SVG.
+
+## Run the CLI
+
+The CLI is `scripts/metro.mjs` in the folder that contains this SKILL.md. It needs Node 18+ and nothing else.
+
+```bash
+M=<this-skill-folder>/scripts/metro.mjs
+node $M new roadmap > map.metro          # starter: roadmap | architecture | history | plan | story   (add --lang zh)
+node $M check map.metro                  # lint; fix every error and warn
+node $M render map.metro --png           # writes map.svg, map.html and map.png
+node $M render map.metro --debug -o draft.png   # coordinate grid under the map while you lay it out
+node $M render map.metro --theme night   # classic | night | paper
+```
+
+PNG export uses a local Chrome, Edge, Brave or Chromium in headless mode. If none is installed, deliver the SVG and HTML; the HTML page has a PNG button.
+
+## Workflow
+
+1. **Gather the facts.** Read the code, docs or sources the map is about. A map looks authoritative, so it must be right: check dates and names, and leave out what you cannot verify.
+2. **Design the network before any coordinates.** List 3 to 6 lines (each a coherent thread with a 2 to 6 word description), 4 to 12 stations per line, and the interchanges. Aim for 15 to 45 stations. Several real interchanges beat many lonely lines.
+3. **Sketch the layout.** Decide what the axes mean (time or flow left to right, one row per line) and where lines climb or dive at 45° to meet. See the layout rules below.
+4. **Write `map.metro`.** Use the user's language for every visible word.
+5. **Check.** Run `check` and fix every `error` and `warn`; each message says how. Notes are advice.
+6. **Render and look.** Run `render map.metro --png` and look at the PNG if you can view images. Fix cramped labels, hugging lines, zigzags, empty quadrants and lopsided shapes. One to three passes is normal.
+7. **Deliver.** Give the paths to `map.html` (interactive: zoom, pan, hover or click a line to focus it, download PNG or SVG), `map.svg` and `map.png`, plus one or two sentences on what the map shows. Mention the other themes.
+
+## The .metro format
+
+```markdown
+# Title of the map
+> Subtitle (optional; repeat the line for a second line of subtitle)
+
+// Lines starting with // are comments. Settings go anywhere outside a line.
+// theme: classic | night | paper. footnote: small print, bottom left.
+theme: classic
+footnote: Sources: …
+
+## Line name [red] | Short description for the legend
+- First station @0,2 [major] | 1950
+- Second station @3,2 | a short note under the label
+- Third @6,2 [n]
+
+## Another line #0F62C9
+// A name that already exists is an interchange: no @ needed.
+- Second station
+- New stop @3,5 [planned]
+// + restarts this line from one of its stations, as a branch.
++ Second station
+- Branch end @6,-1
+```
+
+This block is itself a valid map. Comments must be on their own line: a `#` after a station is not a comment.
+
+- **Coordinates** are grid units. x grows to the right, y grows downward. Use integers (halves are fine).
+- **Colors:** `[red] [blue] [green] [orange] [purple] [teal] [pink] [brown] [navy] [lime] [yellow] [grey]` or a hex like `#E1251B`. Leave it out to use the theme palette, or put a colour word in the name ("Blue Line", "红线").
+- **Station options**, in `[ ]` or after the coordinates: `n s e w ne nw se sw` (which side the label goes), `major` (bold and larger), `planned` (dashed, for future items).
+- **Notes** after `|` sit under the label in small type. Keep them under about 30 characters.
+- **Line breaks** in names: `- Crossing the\nThreshold @9,2`.
+- `- @x,y` with no name is a **waypoint** that steers a line without a station.
+- **Extras:** `zone: Name @ x1,y1 x2,y2` (shaded area behind a group of stations), `river: x,y x,y x,y | Name` (decorative river the lines bridge over), `transfer: A ~ B` (walking link between two stations), `legend: none`, `credit: off`.
+
+The full reference, including every edge case, is in [references/syntax.md](references/syntax.md).
+
+## Layout rules that make it look like a real map
+
+- **Give the axes a meaning.** Time or flow runs left to right; each line gets its own row.
+- **Rows 3 units apart, stations 2 to 3 apart.** Labels with notes need 3. Never closer than 1.
+- **Exact 45° diagonals.** To move between rows, change x by the same amount as y: from `@6,1` to `@9,4`. Other offsets get an automatic bend, which works, but true diagonals look deliberate.
+- **Shared track means shared stations.** When two lines run together, list the same consecutive stations on both; the renderer draws them side by side. Two lines on the same row with no shared stations will be drawn on top of each other (`check` reports `overlap`).
+- **No phantom stops.** A line must not pass through a station it does not serve (`check` reports `through`). Nudge the station off the track or steer the line with a waypoint.
+- **Interchanges are the hubs.** Plan 2 to 6. Mark the 3 to 6 most important stations `[major]`.
+- **Compact and balanced.** Aim for roughly 2:1 to 3:1 width to height and no big empty regions. If a quadrant is empty, move a line into it.
+- **Labels choose their own side.** Only add `[n]`, `[se]` and so on when `check` reports a label collision or the PNG shows one.
+
+Patterns for trunks, branches, loops, fan-in and fan-out, and architecture zones are in [references/layout.md](references/layout.md).
+
+## Recipes
+
+[references/recipes.md](references/recipes.md) has worked skeletons for each kind of map:
+
+- learning path or curriculum
+- codebase or system architecture, request or data flow
+- product roadmap with planned items
+- history or timeline
+- process, pipeline or org
+- story or plot (characters as lines)
+- comparison of options or career paths
+
+## Quality bar
+
+- `check` reports zero errors and zero warnings.
+- Every label is readable and nothing overlaps.
+- Facts are verified; years and short context live in notes.
+- The map reads at a glance: the title says what it is, the legend says what each line is, and the interchanges show where the story turns.

@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1329 867" width="1329" height="867" role="img" aria-label="metro-anything" class="metro-map" data-theme="classic">
+<title>metro-anything</title>
+<desc>Turn anything into a subway map</desc>
+<metadata id="metro-source" data-generator="metro-anything 0.1.0"><![CDATA[# metro-anything
+> Turn anything into a subway map
+
+## Roadmaps [red]
+- Q1 Plan @3,0
+- Launch Day @6,0
+- @10,0
+- Your Agent @10,5 [major] | Claude Code · Codex · Cursor …
+- .metro file @14,5 | ~40 lines of text
+- Subway Map @18,5 [major] | SVG · HTML · PNG
+
+## Codebases [blue]
+- Auth Flow @3,2
+- Data Pipeline @7,2
+- Your Agent
+- .metro file
+- Subway Map
+
+## Learning Paths [green]
+- Python @1,5
+- ML Basics @5,5
+- Your Agent
+- .metro file
+- Subway Map
+
+## Histories [orange]
+- Ancient Rome @3,8
+- History of AI @7,8
+- Your Agent
+- .metro file
+- Subway Map
+
+## Stories [purple]
+- The Odyssey @3,10
+- Hero's Journey @6,10
+- @10,10
+- Your Agent
+- .metro file
+- Subway Map
+
+legend: none
+credit: off
+]]></metadata>
+<style>
+.metro-map text{font-family:"Helvetica Neue", Helvetica, Arial, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", "Noto Sans SC", sans-serif;}
+.metro-map .lbl{font-size:14px;font-weight:500;fill:#1B1B1F;paint-order:stroke;stroke:#FFFFFF;stroke-width:3.9px;stroke-linejoin:round;}
+.metro-map .lbl .b{font-weight:700;}
+.metro-map .lbl .nt{font-size:11px;font-weight:400;fill:#6F7079;}
+.metro-map .ttl{font-family:"Helvetica Neue", Helvetica, Arial, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", "Noto Sans SC", sans-serif;font-size:33px;font-weight:700;fill:#1B1B1F;letter-spacing:-0.01em;}
+.metro-map .sub{font-size:16px;fill:#6F7079;}
+.metro-map .lg{font-size:14px;font-weight:600;fill:#1B1B1F;}
+.metro-map .lgd{font-size:11px;fill:#6F7079;}
+.metro-map .zn{font-size:10.9px;font-weight:700;letter-spacing:0.08em;fill:#8A8C94;}
+.metro-map .rv{font-size:12.6px;font-style:italic;fill:#6A97BC;letter-spacing:0.12em;}
+.metro-map .ft{font-size:11px;fill:#6F7079;}
+.metro-map .ln,.metro-map .cs{fill:none;stroke-linecap:round;stroke-linejoin:round;}
+</style>
+<rect width="1329" height="867" fill="#FFFFFF"/>
+<g transform="translate(12.5,188.3)">
+<g class="lines">
+<g class="line" data-line="0"><title>Roadmaps</title>
+<path class="cs" d="M192,0 L384,0 L607.7,0 A32.3 32.3 0 0 1 640,32.3 L640,291.1 A6.8 6.8 0 0 0 646.8,297.9 L896,297.9 L1152,297.9" stroke="#FFFFFF" stroke-width="12.8"/>
+<path class="ln" d="M192,0 L384,0 L607.7,0 A32.3 32.3 0 0 1 640,32.3 L640,291.1 A6.8 6.8 0 0 0 646.8,297.9 L896,297.9 L1152,297.9" stroke="#E1251B" stroke-width="8.5"/>
+</g>
+<g class="line" data-line="1"><title>Codebases</title>
+<path class="cs" d="M192,128 L441.2,128 A16.4 16.4 0 0 1 452.8,132.8 L624.1,304.1 A16.4 16.4 0 0 0 635.8,309 L896,309 L1152,309" stroke="#FFFFFF" stroke-width="12.8"/>
+<path class="ln" d="M192,128 L441.2,128 A16.4 16.4 0 0 1 452.8,132.8 L624.1,304.1 A16.4 16.4 0 0 0 635.8,309 L896,309 L1152,309" stroke="#0F62C9" stroke-width="8.5"/>
+</g>
+<g class="line" data-line="2"><title>Learning Paths</title>
+<path class="cs" d="M64,320 L320,320 L640,320 L896,320 L1152,320" stroke="#FFFFFF" stroke-width="12.8"/>
+<path class="ln" d="M64,320 L320,320 L640,320 L896,320 L1152,320" stroke="#00A04A" stroke-width="8.5"/>
+</g>
+<g class="line" data-line="3"><title>Histories</title>
+<path class="cs" d="M192,512 L441.2,512 A16.4 16.4 0 0 0 452.8,507.2 L624.1,335.9 A16.4 16.4 0 0 1 635.8,331.1 L896,331.1 L1152,331.1" stroke="#FFFFFF" stroke-width="12.8"/>
+<path class="ln" d="M192,512 L441.2,512 A16.4 16.4 0 0 0 452.8,507.2 L624.1,335.9 A16.4 16.4 0 0 1 635.8,331.1 L896,331.1 L1152,331.1" stroke="#F08A00" stroke-width="8.5"/>
+</g>
+<g class="line" data-line="4"><title>Stories</title>
+<path class="cs" d="M192,640 L384,640 L607.7,640 A32.3 32.3 0 0 0 640,607.7 L640,348.9 A6.8 6.8 0 0 1 646.8,342.1 L896,342.1 L1152,342.1" stroke="#FFFFFF" stroke-width="12.8"/>
+<path class="ln" d="M192,640 L384,640 L607.7,640 A32.3 32.3 0 0 0 640,607.7 L640,348.9 A6.8 6.8 0 0 1 646.8,342.1 L896,342.1 L1152,342.1" stroke="#8A3FA8" stroke-width="8.5"/>
+</g>
+</g>
+<g class="stations">
+<circle class="stn" data-lines="0" cx="192" cy="0" r="5.4" fill="#FFFFFF" stroke="#E1251B" stroke-width="3.6"><title>Q1 Plan</title></circle>
+<circle class="stn" data-lines="0" cx="384" cy="0" r="5.4" fill="#FFFFFF" stroke="#E1251B" stroke-width="3.6"><title>Launch Day</title></circle>
+<circle class="stn" data-lines="0 1 2 3 4" cx="635.6" cy="320" r="31.1" fill="#FFFFFF" stroke="#1B1B1F" stroke-width="3.1"><title>Your Agent · Claude Code · Codex · Cursor …</title></circle>
+<path class="stn" data-lines="0 1 2 3 4" d="M888.9,297.9 L888.9,342.1 A7.1 7.1 0 0 0 903.1,342.1 L903.1,297.9 A7.1 7.1 0 0 0 888.9,297.9 Z" fill="#FFFFFF" stroke="#1B1B1F" stroke-width="3.1"><title>.metro file · ~40 lines of text</title></path>
+<path class="stn" data-lines="0 1 2 3 4" d="M1143.4,297.9 L1143.4,342.1 A8.6 8.6 0 0 0 1160.6,342.1 L1160.6,297.9 A8.6 8.6 0 0 0 1143.4,297.9 Z" fill="#FFFFFF" stroke="#1B1B1F" stroke-width="3.1"><title>Subway Map · SVG · HTML · PNG</title></path>
+<circle class="stn" data-lines="1" cx="192" cy="128" r="5.4" fill="#FFFFFF" stroke="#0F62C9" stroke-width="3.6"><title>Auth Flow</title></circle>
+<circle class="stn" data-lines="1" cx="448" cy="128" r="5.4" fill="#FFFFFF" stroke="#0F62C9" stroke-width="3.6"><title>Data Pipeline</title></circle>
+<circle class="stn" data-lines="2" cx="64" cy="320" r="5.4" fill="#FFFFFF" stroke="#00A04A" stroke-width="3.6"><title>Python</title></circle>
+<circle class="stn" data-lines="2" cx="320" cy="320" r="5.4" fill="#FFFFFF" stroke="#00A04A" stroke-width="3.6"><title>ML Basics</title></circle>
+<circle class="stn" data-lines="3" cx="192" cy="512" r="5.4" fill="#FFFFFF" stroke="#F08A00" stroke-width="3.6"><title>Ancient Rome</title></circle>
+<circle class="stn" data-lines="3" cx="448" cy="512" r="5.4" fill="#FFFFFF" stroke="#F08A00" stroke-width="3.6"><title>History of AI</title></circle>
+<circle class="stn" data-lines="4" cx="192" cy="640" r="5.4" fill="#FFFFFF" stroke="#8A3FA8" stroke-width="3.6"><title>The Odyssey</title></circle>
+<circle class="stn" data-lines="4" cx="384" cy="640" r="5.4" fill="#FFFFFF" stroke="#8A3FA8" stroke-width="3.6"><title>Hero's Journey</title></circle>
+</g>
+<g class="labels">
+<text class="lbl" data-lines="0" text-anchor="middle"><tspan x="192" y="-16.1">Q1 Plan</tspan></text>
+<text class="lbl" data-lines="0" text-anchor="middle"><tspan x="384" y="-16.1">Launch Day</tspan></text>
+<text class="lbl" data-lines="0 1 2 3 4" text-anchor="start"><tspan x="668.8" y="267.9" class="b" font-size="15.4">Your Agent</tspan><tspan class="nt" x="668.8" y="284.3">Claude Code · Codex · Cursor …</tspan></text>
+<text class="lbl" data-lines="0 1 2 3 4" text-anchor="start"><tspan x="907.5" y="267.9" class="b">.metro file</tspan><tspan class="nt" x="907.5" y="284">~40 lines of text</tspan></text>
+<text class="lbl" data-lines="0 1 2 3 4" text-anchor="start"><tspan x="1164.9" y="266.1" class="b" font-size="15.4">Subway Map</tspan><tspan class="nt" x="1164.9" y="282.6">SVG · HTML · PNG</tspan></text>
+<text class="lbl" data-lines="1" text-anchor="middle"><tspan x="192" y="111.9">Auth Flow</tspan></text>
+<text class="lbl" data-lines="1" text-anchor="middle"><tspan x="448" y="111.9">Data Pipeline</tspan></text>
+<text class="lbl" data-lines="2" text-anchor="middle"><tspan x="64" y="303.9">Python</tspan></text>
+<text class="lbl" data-lines="2" text-anchor="middle"><tspan x="320" y="303.9">ML Basics</tspan></text>
+<text class="lbl" data-lines="3" text-anchor="middle"><tspan x="192" y="495.9">Ancient Rome</tspan></text>
+<text class="lbl" data-lines="3" text-anchor="middle"><tspan x="448" y="537.3">History of AI</tspan></text>
+<text class="lbl" data-lines="4" text-anchor="middle"><tspan x="192" y="623.9">The Odyssey</tspan></text>
+<text class="lbl" data-lines="4" text-anchor="middle"><tspan x="384" y="623.9">Hero's Journey</tspan></text>
+</g>
+</g>
+<g class="head">
+<text class="ttl" x="54" y="85.4">metro-anything</text>
+<text class="sub" x="54" y="119.4">Turn anything into a subway map</text>
+</g>
+</svg>

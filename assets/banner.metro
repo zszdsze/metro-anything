@@ -1,0 +1,42 @@
+# metro-anything
+> Turn anything into a subway map
+
+## Roadmaps [red]
+- Q1 Plan @3,0
+- Launch Day @6,0
+- @10,0
+- Your Agent @10,5 [major] | Claude Code · Codex · Cursor …
+- .metro file @14,5 | ~40 lines of text
+- Subway Map @18,5 [major] | SVG · HTML · PNG
+
+## Codebases [blue]
+- Auth Flow @3,2
+- Data Pipeline @7,2
+- Your Agent
+- .metro file
+- Subway Map
+
+## Learning Paths [green]
+- Python @1,5
+- ML Basics @5,5
+- Your Agent
+- .metro file
+- Subway Map
+
+## Histories [orange]
+- Ancient Rome @3,8
+- History of AI @7,8
+- Your Agent
+- .metro file
+- Subway Map
+
+## Stories [purple]
+- The Odyssey @3,10
+- Hero's Journey @6,10
+- @10,10
+- Your Agent
+- .metro file
+- Subway Map
+
+legend: none
+credit: off

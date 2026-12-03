@@ -1,0 +1,55 @@
+# The AI Metro
+> Seventy-five years of artificial intelligence, 1950 → 2025
+
+## Symbolic AI [red] | Logic, search and hand-written rules
+- Turing Test @0,1 [major] | 1950
+- Dartmouth @3,1 | 1956 · "AI" gets its name
+- ELIZA @6,1 | 1966 · the first chatbot
+- Expert Systems @9,1 | 1970s–80s
+- AI Winter @12,1 | 1987 · funding freezes
+- Deep Blue @15,1 | 1997 · beats Kasparov
+- Watson @18,1 | 2011 · wins Jeopardy!
+
+## Language Models [orange] | From word counts to chat
+- ELIZA
+- Statistical NLP @9,4 | 1990s
+- word2vec @13,4 | 2013
+- Seq2seq @16,4 | 2014 · plus attention
+- Transformer @20,4 [major] | 2017 · attention is all you need
+- BERT @22,4 | 2018
+- GPT-3 @24,4 | 2020 · 175B parameters
+- ChatGPT @27,4 [major] | 2022 · AI goes mainstream
+- GPT-4 @29,4 | 2023
+- Llama @31,4 | 2023 · open weights
+- Agents @34,4 | 2025 · AI that does the work
+
+## Neural Networks [blue] | Learning from data
+- Perceptron @2,7 | 1958
+- Backprop @5,7 | 1986
+- LeNet @8,7 | 1989
+- AlexNet @11,7 [major] | 2012 · the ImageNet moment
+- GANs @13,7 | 2014
+- ResNet @15,7 | 2015
+- AlphaGo @17,7 [major] | 2016 · move 37
+- Transformer
+
+## Reinforcement Learning [green] | Learning by trial and reward
+- TD-Gammon @8,10 | 1992
+- DQN @14,10 | 2013 · Atari from pixels
+- AlphaGo
+- AlphaZero @20,7 | 2017
+- RLHF @24,7 | 2022 · human feedback
+- ChatGPT
+- o1 @30,7 | 2024 · thinks before answering
+- DeepSeek-R1 @33,7 | 2025 · open reasoning
+
+## Generative Media [purple] | Machines that make images and video
+- GANs
+- StyleGAN @16,10 | 2018
+- DDPM @19,10 | 2020 · diffusion
+- DALL·E 2 @22,10 | 2022
+- Stable Diffusion @25,10 | 2022
+- Sora @28,10 | 2024 · text to video
+
+footnote: Dates are the year each idea became widely known. Not to scale.
+river: -1,2.7 4,2.4 9,2.9 15,2.5 21,2.8 27,2.4 32,2.7 36,2.5 | THE DATA STREAM

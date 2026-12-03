@@ -1,0 +1,50 @@
+{
+  "name": "metro-anything",
+  "version": "0.1.0",
+  "description": "Turn anything into a subway map. An agent skill and a zero-dependency renderer for transit-style maps (SVG, interactive HTML, PNG).",
+  "type": "module",
+  "bin": {
+    "metro-anything": "skills/metro/scripts/metro.mjs",
+    "metro": "skills/metro/scripts/metro.mjs"
+  },
+  "exports": {
+    ".": "./skills/metro/scripts/metro-core.mjs",
+    "./templates": "./skills/metro/scripts/templates.mjs"
+  },
+  "files": [
+    "skills/",
+    "README.md",
+    "README.zh-CN.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/",
+    "examples": "node scripts/build-examples.mjs",
+    "check": "node scripts/build-examples.mjs --check"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "agent-skills",
+    "claude-code",
+    "claude-skills",
+    "codex",
+    "metro-map",
+    "subway-map",
+    "transit-map",
+    "visualization",
+    "diagram",
+    "roadmap",
+    "svg",
+    "llm"
+  ],
+  "author": "zszdsze (https://github.com/zszdsze)",
+  "homepage": "https://github.com/zszdsze/metro-anything",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zszdsze/metro-anything.git"
+  },
+  "bugs": "https://github.com/zszdsze/metro-anything/issues",
+  "license": "MIT"
+}

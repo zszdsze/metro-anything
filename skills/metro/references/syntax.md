@@ -1,0 +1,107 @@
+# .metro syntax reference
+
+A `.metro` file is plain text that also reads as Markdown. One statement per line. Blank lines, `// comments`, `<!-- comments -->` and code fences (```` ``` ````) are ignored, so a map pasted inside a fenced block still works.
+
+## Header
+
+| Line | Meaning |
+| --- | --- |
+| `# Title` | Map title. Only the first one counts. `\n` in the text is not needed; keep titles short. |
+| `> Subtitle` | Subtitle. Repeat `>` lines for more lines of subtitle. |
+| `title: …` / `subtitle: …` | Same as above, as settings. |
+
+## Settings (`key: value`)
+
+| Key | Values | Default |
+| --- | --- | --- |
+| `theme` | `classic` (white), `night` (dark), `paper` (cream, serif title). Aliases: light, dark, vintage. | `classic` |
+| `legend` | `auto`, `none` | `auto` |
+| `credit` | `on`, `off` (the small "drawn with metro-anything" in the corner) | `on` |
+| `footnote` | Any text, shown in small print at the bottom left. | none |
+| `grid` | Pixels per grid unit, 30 to 200. Line width and text scale with it. | `64` |
+| `line-width` | Override the line thickness in pixels. | grid × 0.13 |
+| `zone` | `Name @ x1,y1 x2,y2 [#hex]`: a shaded rounded rectangle behind the stations from corner to corner (half a unit of padding is added). Repeatable. | none |
+| `river` | `x,y x,y x,y … \| Label`: a smooth decorative river through the points, drawn under the lines. Repeatable. | none |
+| `transfer` | `Station A ~ Station B`: a walking connection drawn between two stations. Repeatable. | none |
+
+Unknown keys produce a warning and are ignored.
+
+## Lines
+
+```
+## Name [options] #hex | Description
+```
+
+- Everything before `|` is the name (shown in the legend and on hover). The description after `|` appears under the name in the legend.
+- Colour: a hex code (`#E1251B`, `#0F6`) or one of the palette names in brackets: `[red] [blue] [green] [orange] [purple] [teal] [pink] [brown] [navy] [lime] [yellow] [grey]`. Palette names adapt to the theme (night uses brighter versions). Hex codes that match the classic palette adapt too.
+- No colour: a colour word in the name is used (`Blue Line`, `红线`, `绿线`), otherwise the next unused palette colour.
+- `[dashed]` draws the whole line dashed (a line under construction).
+
+## Stations
+
+```
+- Name @x,y [options] | note
+```
+
+- `@x,y` places the station on the grid. Also accepted: `@ x, y`, `@(x, y)`, `@x y`. Give each station its position **once**; when the same name appears again (on this or another line), leave the position off or repeat the exact same one. A different position is an error.
+- Names are matched case-insensitively with whitespace collapsed, so `Machine Learning` and `machine  learning` are the same station.
+- `\n` in a name breaks the label onto two lines. The first appearance of the name decides how it is displayed.
+- The note after `|` is drawn small under the label. Good for years, numbers, one-line context.
+- Options can go in brackets anywhere after the name or bare after the coordinates:
+  - label side: `n`, `s`, `e`, `w`, `ne`, `nw`, `se`, `sw` (also `up`, `down`, `left`, `right`, `above`, `below`, `^`, `v`, `<`, `>`)
+  - `major` (or `!`): bold, slightly larger label and marker
+  - `planned` (or `?`, `future`): dashed marker; track to and from it is dashed
+- A station served by two or more lines becomes an interchange automatically and is drawn as a white capsule or ring.
+- `*` and `•` work as bullets too. A line inside a `## block` that contains `@x,y` but no bullet is accepted as a station.
+
+### Waypoints
+
+```
+- @x,y
+```
+
+A bullet with coordinates but no name is a waypoint: the line passes through that point without a station. Use waypoints to steer a line around something.
+
+### Branches
+
+```
++ Existing station
+- Next station @x,y
+```
+
+`+` restarts the current line from a station it already visited (or any known station). The legend shows the line once. Use it for Y-shaped lines.
+
+### Loops
+
+End a line on the station it started from and it becomes a loop.
+
+## Routing rules (what the renderer does)
+
+- Each pair of consecutive stations is joined with horizontal, vertical and 45° segments only. If the two points are not on a straight or exact diagonal, the renderer adds one or two bends and chooses the shape that keeps each line as straight as possible through its stations.
+- Lines that list the same consecutive stations share that stretch of track and are drawn side by side, ordered to avoid crossings where they split.
+- Corners are rounded; bends right at a station stay tight so the line visibly passes through the station.
+- Labels try eight positions around each station and pick the one that does not hit lines, markers or other labels.
+
+## Checks (`metro check`)
+
+| Code | Level | Meaning |
+| --- | --- | --- |
+| `position` | error | A station has no position, or two different ones. |
+| `short-line` | error | A line has fewer than two stations. |
+| `orphan`, `branch`, `empty` | error | A station or branch outside a line, or an empty map. |
+| `through` | warn | A line passes over a station it does not stop at. |
+| `overlap` | warn | Two different lines are drawn on top of each other. |
+| `crowded` | warn | Two stations are less than one grid unit apart. |
+| `label` | warn | A label could not be placed without touching something. |
+| `option`, `token`, `syntax`, `zone`, `river`, `transfer`, `theme` | warn | Something was not understood and was ignored. |
+| `crossings` | note | Lines cross between stations (fine, but fewer reads better). |
+| `long-label` | note | A label is long; consider `\n`. |
+| `size` | note | Very many stations for one map. |
+
+`metro check --json` prints `{ ok, diagnostics: [{level, code, message, line}], stats }`. Exit code 1 means errors (or warnings with `--strict`).
+
+## Output
+
+- **SVG**: standalone, no external files, works in browsers, Figma, Keynote and Inkscape. The original `.metro` source is embedded in `<metadata id="metro-source">`, so the map can be re-edited later.
+- **HTML**: the same SVG with zoom (wheel), pan (drag), line focus (hover or click a line or legend item), and buttons to download SVG or PNG.
+- **PNG**: rendered by a local headless Chrome, Edge, Brave or Chromium at `--scale` (default 2) for crisp text.

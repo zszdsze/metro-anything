@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2009 782" width="2009" height="782" role="img" aria-label="大模型工程师学习地铁图" class="metro-map" data-theme="classic">
+<title>大模型工程师学习地铁图</title>
+<desc>从 Python 到生产级 AI 应用：四条线路，二十五个站点</desc>
+<metadata id="metro-source" data-generator="metro-anything 0.1.0"><![CDATA[# 大模型工程师学习地铁图
+> 从 Python 到生产级 AI 应用：四条线路，二十五个站点
+
+## 基础线 [blue] | 数学、代码与深度学习
+- Python @0,4 [major] | 起点站
+- 线性代数 @2,4 | 矩阵·向量
+- 概率统计 @4,4 | 分布·贝叶斯
+- 深度学习 @6,4 | 反向传播
+- PyTorch @8,4 | 张量·自动求导
+- Transformer @10,4 [major] | 注意力机制
+
+## 模型线 [red] | 训练出一个模型
+- Transformer
+- 预训练 @13,1 | 下一个词预测
+- 监督微调 @15,1 | SFT
+- LoRA @17,1 | 低成本微调
+- 偏好对齐 @19,1 | RLHF·DPO
+- 推理模型 @21,1 | 强化学习·思维链
+- 模型蒸馏 @23,1 | 大模型教小模型
+- 生产级 AI 应用 @26,4 [major] | 终点站
+
+## 部署线 [orange] | 让模型又快又省
+- Transformer
+- KV 缓存 @13,4 | 推理加速
+- 量化 @15,4 | INT8·INT4
+- vLLM @17,4 | 高吞吐服务
+- 投机解码 @19,4 | 小模型打草稿
+- 长上下文 @21,4 | 128K+
+- 可观测性 @23,4 | 日志·追踪·成本
+- 生产级 AI 应用
+
+## 应用线 [green] | 用模型解决问题
+- Transformer
+- 提示工程 @13,7 | 少样本·思维链
+- RAG @15,7 | 检索增强生成
+- 工具调用 @17,7 | Function Calling
+- MCP @19,7 | 模型上下文协议
+- 智能体 @21,7 | 规划·记忆·行动
+- 评测 @23,7 | Evals·基准
+- 生产级 AI 应用
+
+river: -1,5.6 5,5.3 11,5.8 17,5.4 23,5.8 28,5.5 | 算 力 之 河
+footnote: 每条线按推荐学习顺序排列；换乘站是几条路线共同的前置知识。
+]]></metadata>
+<style>
+.metro-map text{font-family:"Helvetica Neue", Helvetica, Arial, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", "Noto Sans SC", sans-serif;}
+.metro-map .lbl{font-size:14px;font-weight:500;fill:#1B1B1F;paint-order:stroke;stroke:#FFFFFF;stroke-width:3.9px;stroke-linejoin:round;}
+.metro-map .lbl .b{font-weight:700;}
+.metro-map .lbl .nt{font-size:11px;font-weight:400;fill:#6F7079;}
+.metro-map .ttl{font-family:"Helvetica Neue", Helvetica, Arial, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", "Noto Sans SC", sans-serif;font-size:33px;font-weight:700;fill:#1B1B1F;letter-spacing:-0.01em;}
+.metro-map .sub{font-size:16px;fill:#6F7079;}
+.metro-map .lg{font-size:14px;font-weight:600;fill:#1B1B1F;}
+.metro-map .lgd{font-size:11px;fill:#6F7079;}
+.metro-map .zn{font-size:10.9px;font-weight:700;letter-spacing:0.08em;fill:#8A8C94;}
+.metro-map .rv{font-size:12.6px;font-style:italic;fill:#6A97BC;letter-spacing:0.12em;}
+.metro-map .ft{font-size:11px;fill:#6F7079;}
+.metro-map .ln,.metro-map .cs{fill:none;stroke-linecap:round;stroke-linejoin:round;}
+</style>
+<rect width="2009" height="782" fill="#FFFFFF"/>
+<g transform="translate(140.1,134.7)">
+<g class="rivers">
+<path id="river-0" d="M-64,358.4 C0,355.2 192,337.1 320,339.2 C448,341.3 576,370.1 704,371.2 C832,372.3 960,345.6 1088,345.6 C1216,345.6 1354.7,370.1 1472,371.2 C1589.3,372.3 1738.7,355.2 1792,352" fill="none" stroke="#D4E7F5" stroke-width="22.1" stroke-linecap="round" stroke-linejoin="round"/>
+<text class="rv" dy="-16.6"><textPath href="#river-0" startOffset="52%" text-anchor="middle">算 力 之 河</textPath></text>
+</g>
+<g class="lines">
+<g class="line" data-line="0"><title>基础线 · 数学、代码与深度学习</title>
+<path class="cs" d="M0,256 L128,256 L256,256 L384,256 L512,256 L640,256" stroke="#FFFFFF" stroke-width="12.8"/>
+<path class="ln" d="M0,256 L128,256 L256,256 L384,256 L512,256 L640,256" stroke="#0F62C9" stroke-width="8.5"/>
+</g>
+<g class="line" data-line="1"><title>模型线 · 训练出一个模型</title>
+<path class="cs" d="M640,256 L827.2,68.8 A16.4 16.4 0 0 1 838.8,64 L960,64 L1088,64 L1216,64 L1344,64 L1465.2,64 A16.4 16.4 0 0 1 1476.8,68.8 L1664,256" stroke="#FFFFFF" stroke-width="12.8"/>
+<path class="ln" d="M640,256 L827.2,68.8 A16.4 16.4 0 0 1 838.8,64 L960,64 L1088,64 L1216,64 L1344,64 L1465.2,64 A16.4 16.4 0 0 1 1476.8,68.8 L1664,256" stroke="#E1251B" stroke-width="8.5"/>
+</g>
+<g class="line" data-line="2"><title>部署线 · 让模型又快又省</title>
+<path class="cs" d="M640,256 L832,256 L960,256 L1088,256 L1216,256 L1344,256 L1472,256 L1664,256" stroke="#FFFFFF" stroke-width="12.8"/>
+<path class="ln" d="M640,256 L832,256 L960,256 L1088,256 L1216,256 L1344,256 L1472,256 L1664,256" stroke="#F08A00" stroke-width="8.5"/>
+</g>
+<g class="line" data-line="3"><title>应用线 · 用模型解决问题</title>
+<path class="cs" d="M640,256 L827.2,443.2 A16.4 16.4 0 0 0 838.8,448 L960,448 L1088,448 L1216,448 L1344,448 L1465.2,448 A16.4 16.4 0 0 0 1476.8,443.2 L1664,256" stroke="#FFFFFF" stroke-width="12.8"/>
+<path class="ln" d="M640,256 L827.2,443.2 A16.4 16.4 0 0 0 838.8,448 L960,448 L1088,448 L1216,448 L1344,448 L1465.2,448 A16.4 16.4 0 0 0 1476.8,443.2 L1664,256" stroke="#00A04A" stroke-width="8.5"/>
+</g>
+</g>
+<g class="stations">
+<circle class="stn" data-lines="0" cx="0" cy="256" r="6.5" fill="#FFFFFF" stroke="#0F62C9" stroke-width="3.6"><title>Python · 起点站</title></circle>
+<circle class="stn" data-lines="0" cx="128" cy="256" r="5.4" fill="#FFFFFF" stroke="#0F62C9" stroke-width="3.6"><title>线性代数 · 矩阵·向量</title></circle>
+<circle class="stn" data-lines="0" cx="256" cy="256" r="5.4" fill="#FFFFFF" stroke="#0F62C9" stroke-width="3.6"><title>概率统计 · 分布·贝叶斯</title></circle>
+<circle class="stn" data-lines="0" cx="384" cy="256" r="5.4" fill="#FFFFFF" stroke="#0F62C9" stroke-width="3.6"><title>深度学习 · 反向传播</title></circle>
+<circle class="stn" data-lines="0" cx="512" cy="256" r="5.4" fill="#FFFFFF" stroke="#0F62C9" stroke-width="3.6"><title>PyTorch · 张量·自动求导</title></circle>
+<circle class="stn" data-lines="0 1 2 3" cx="640" cy="256" r="8.6" fill="#FFFFFF" stroke="#1B1B1F" stroke-width="3.1"><title>Transformer · 注意力机制</title></circle>
+<circle class="stn" data-lines="1" cx="832" cy="64" r="5.4" fill="#FFFFFF" stroke="#E1251B" stroke-width="3.6"><title>预训练 · 下一个词预测</title></circle>
+<circle class="stn" data-lines="1" cx="960" cy="64" r="5.4" fill="#FFFFFF" stroke="#E1251B" stroke-width="3.6"><title>监督微调 · SFT</title></circle>
+<circle class="stn" data-lines="1" cx="1088" cy="64" r="5.4" fill="#FFFFFF" stroke="#E1251B" stroke-width="3.6"><title>LoRA · 低成本微调</title></circle>
+<circle class="stn" data-lines="1" cx="1216" cy="64" r="5.4" fill="#FFFFFF" stroke="#E1251B" stroke-width="3.6"><title>偏好对齐 · RLHF·DPO</title></circle>
+<circle class="stn" data-lines="1" cx="1344" cy="64" r="5.4" fill="#FFFFFF" stroke="#E1251B" stroke-width="3.6"><title>推理模型 · 强化学习·思维链</title></circle>
+<circle class="stn" data-lines="1" cx="1472" cy="64" r="5.4" fill="#FFFFFF" stroke="#E1251B" stroke-width="3.6"><title>模型蒸馏 · 大模型教小模型</title></circle>
+<circle class="stn" data-lines="1 2 3" cx="1664" cy="256" r="8.6" fill="#FFFFFF" stroke="#1B1B1F" stroke-width="3.1"><title>生产级 AI 应用 · 终点站</title></circle>
+<circle class="stn" data-lines="2" cx="832" cy="256" r="5.4" fill="#FFFFFF" stroke="#F08A00" stroke-width="3.6"><title>KV 缓存 · 推理加速</title></circle>
+<circle class="stn" data-lines="2" cx="960" cy="256" r="5.4" fill="#FFFFFF" stroke="#F08A00" stroke-width="3.6"><title>量化 · INT8·INT4</title></circle>
+<circle class="stn" data-lines="2" cx="1088" cy="256" r="5.4" fill="#FFFFFF" stroke="#F08A00" stroke-width="3.6"><title>vLLM · 高吞吐服务</title></circle>
+<circle class="stn" data-lines="2" cx="1216" cy="256" r="5.4" fill="#FFFFFF" stroke="#F08A00" stroke-width="3.6"><title>投机解码 · 小模型打草稿</title></circle>
+<circle class="stn" data-lines="2" cx="1344" cy="256" r="5.4" fill="#FFFFFF" stroke="#F08A00" stroke-width="3.6"><title>长上下文 · 128K+</title></circle>
+<circle class="stn" data-lines="2" cx="1472" cy="256" r="5.4" fill="#FFFFFF" stroke="#F08A00" stroke-width="3.6"><title>可观测性 · 日志·追踪·成本</title></circle>
+<circle class="stn" data-lines="3" cx="832" cy="448" r="5.4" fill="#FFFFFF" stroke="#00A04A" stroke-width="3.6"><title>提示工程 · 少样本·思维链</title></circle>
+<circle class="stn" data-lines="3" cx="960" cy="448" r="5.4" fill="#FFFFFF" stroke="#00A04A" stroke-width="3.6"><title>RAG · 检索增强生成</title></circle>
+<circle class="stn" data-lines="3" cx="1088" cy="448" r="5.4" fill="#FFFFFF" stroke="#00A04A" stroke-width="3.6"><title>工具调用 · Function Calling</title></circle>
+<circle class="stn" data-lines="3" cx="1216" cy="448" r="5.4" fill="#FFFFFF" stroke="#00A04A" stroke-width="3.6"><title>MCP · 模型上下文协议</title></circle>
+<circle class="stn" data-lines="3" cx="1344" cy="448" r="5.4" fill="#FFFFFF" stroke="#00A04A" stroke-width="3.6"><title>智能体 · 规划·记忆·行动</title></circle>
+<circle class="stn" data-lines="3" cx="1472" cy="448" r="5.4" fill="#FFFFFF" stroke="#00A04A" stroke-width="3.6"><title>评测 · Evals·基准</title></circle>
+</g>
+<g class="labels">
+<text class="lbl" data-lines="0" text-anchor="middle"><tspan x="0" y="223.7" class="b" font-size="15.4">Python</tspan><tspan class="nt" x="0" y="240.2">起点站</tspan></text>
+<text class="lbl" data-lines="0" text-anchor="middle"><tspan x="128" y="225.1">线性代数</tspan><tspan class="nt" x="128" y="241.2">矩阵·向量</tspan></text>
+<text class="lbl" data-lines="0" text-anchor="middle"><tspan x="256" y="225.1">概率统计</tspan><tspan class="nt" x="256" y="241.2">分布·贝叶斯</tspan></text>
+<text class="lbl" data-lines="0" text-anchor="middle"><tspan x="384" y="225.1">深度学习</tspan><tspan class="nt" x="384" y="241.2">反向传播</tspan></text>
+<text class="lbl" data-lines="0" text-anchor="middle"><tspan x="512" y="281.3">PyTorch</tspan><tspan class="nt" x="512" y="297.4">张量·自动求导</tspan></text>
+<text class="lbl" data-lines="0 1 2 3" text-anchor="end"><tspan x="629.9" y="227" class="b" font-size="15.4">Transformer</tspan><tspan class="nt" x="629.9" y="243.5">注意力机制</tspan></text>
+<text class="lbl" data-lines="1" text-anchor="end"><tspan x="824" y="37.5">预训练</tspan><tspan class="nt" x="824" y="53.6">下一个词预测</tspan></text>
+<text class="lbl" data-lines="1" text-anchor="end"><tspan x="952" y="37.5">监督微调</tspan><tspan class="nt" x="952" y="53.6">SFT</tspan></text>
+<text class="lbl" data-lines="1" text-anchor="end"><tspan x="1080" y="37.5">LoRA</tspan><tspan class="nt" x="1080" y="53.6">低成本微调</tspan></text>
+<text class="lbl" data-lines="1" text-anchor="end"><tspan x="1208" y="37.5">偏好对齐</tspan><tspan class="nt" x="1208" y="53.6">RLHF·DPO</tspan></text>
+<text class="lbl" data-lines="1" text-anchor="end"><tspan x="1336" y="37.5">推理模型</tspan><tspan class="nt" x="1336" y="53.6">强化学习·思维链</tspan></text>
+<text class="lbl" data-lines="1" text-anchor="end"><tspan x="1464" y="37.5">模型蒸馏</tspan><tspan class="nt" x="1464" y="53.6">大模型教小模型</tspan></text>
+<text class="lbl" data-lines="1 2 3" text-anchor="start"><tspan x="1679.2" y="253.7" class="b" font-size="15.4">生产级 AI 应用</tspan><tspan class="nt" x="1679.2" y="270.2">终点站</tspan></text>
+<text class="lbl" data-lines="2" text-anchor="end"><tspan x="824" y="229.5">KV 缓存</tspan><tspan class="nt" x="824" y="245.6">推理加速</tspan></text>
+<text class="lbl" data-lines="2" text-anchor="end"><tspan x="952" y="229.5">量化</tspan><tspan class="nt" x="952" y="245.6">INT8·INT4</tspan></text>
+<text class="lbl" data-lines="2" text-anchor="end"><tspan x="1080" y="229.5">vLLM</tspan><tspan class="nt" x="1080" y="245.6">高吞吐服务</tspan></text>
+<text class="lbl" data-lines="2" text-anchor="end"><tspan x="1208" y="229.5">投机解码</tspan><tspan class="nt" x="1208" y="245.6">小模型打草稿</tspan></text>
+<text class="lbl" data-lines="2" text-anchor="end"><tspan x="1336" y="229.5">长上下文</tspan><tspan class="nt" x="1336" y="245.6">128K+</tspan></text>
+<text class="lbl" data-lines="2" text-anchor="end"><tspan x="1464" y="229.5">可观测性</tspan><tspan class="nt" x="1464" y="245.6">日志·追踪·成本</tspan></text>
+<text class="lbl" data-lines="3" text-anchor="middle"><tspan x="832" y="473.3">提示工程</tspan><tspan class="nt" x="832" y="489.4">少样本·思维链</tspan></text>
+<text class="lbl" data-lines="3" text-anchor="middle"><tspan x="960" y="473.3">RAG</tspan><tspan class="nt" x="960" y="489.4">检索增强生成</tspan></text>
+<text class="lbl" data-lines="3" text-anchor="middle"><tspan x="1088" y="473.3">工具调用</tspan><tspan class="nt" x="1088" y="489.4">Function Calling</tspan></text>
+<text class="lbl" data-lines="3" text-anchor="middle"><tspan x="1216" y="473.3">MCP</tspan><tspan class="nt" x="1216" y="489.4">模型上下文协议</tspan></text>
+<text class="lbl" data-lines="3" text-anchor="middle"><tspan x="1344" y="473.3">智能体</tspan><tspan class="nt" x="1344" y="489.4">规划·记忆·行动</tspan></text>
+<text class="lbl" data-lines="3" text-anchor="middle"><tspan x="1472" y="473.3">评测</tspan><tspan class="nt" x="1472" y="489.4">Evals·基准</tspan></text>
+</g>
+</g>
+<g class="head">
+<text class="ttl" x="54" y="85.4">大模型工程师学习地铁图</text>
+<text class="sub" x="54" y="119.4">从 Python 到生产级 AI 应用：四条线路，二十五个站点</text>
+</g>
+<g class="legend">
+<g class="lgi" data-line="0"><line x1="58.3" y1="673.3" x2="85.8" y2="673.3" stroke="#0F62C9" stroke-width="8.5" stroke-linecap="round"/><text class="lg" x="100" y="678.3">基础线</text><text class="lgd" x="100" y="693.6">数学、代码与深度学习</text></g>
+<g class="lgi" data-line="1"><line x1="248.3" y1="673.3" x2="275.8" y2="673.3" stroke="#E1251B" stroke-width="8.5" stroke-linecap="round"/><text class="lg" x="290" y="678.3">模型线</text><text class="lgd" x="290" y="693.6">训练出一个模型</text></g>
+<g class="lgi" data-line="2"><line x1="405.3" y1="673.3" x2="432.8" y2="673.3" stroke="#F08A00" stroke-width="8.5" stroke-linecap="round"/><text class="lg" x="447" y="678.3">部署线</text><text class="lgd" x="447" y="693.6">让模型又快又省</text></g>
+<g class="lgi" data-line="3"><line x1="562.3" y1="673.3" x2="589.8" y2="673.3" stroke="#00A04A" stroke-width="8.5" stroke-linecap="round"/><text class="lg" x="604" y="678.3">应用线</text><text class="lgd" x="604" y="693.6">用模型解决问题</text></g>
+</g>
+<text class="ft" x="54" y="742.8">每条线按推荐学习顺序排列；换乘站是几条路线共同的前置知识。</text>
+<text class="ft" x="1955" y="742.8" text-anchor="end" opacity="0.8">drawn with metro-anything</text>
+</svg>

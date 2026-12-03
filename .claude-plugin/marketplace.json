@@ -1,0 +1,14 @@
+{
+  "name": "metro-anything",
+  "description": "Turn anything into a subway map: learning paths, architectures, roadmaps, histories and stories as transit-style maps.",
+  "owner": { "name": "zszdsze", "url": "https://github.com/zszdsze" },
+  "plugins": [
+    {
+      "name": "metro",
+      "source": "./",
+      "description": "Turn anything into a subway map. The agent writes a short .metro file; a bundled zero-dependency renderer draws SVG, interactive HTML and PNG.",
+      "version": "0.1.0",
+      "category": "visualization"
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+# Laying out a metro map
+
+The renderer routes, offsets and labels for you, but the station coordinates are yours. Good coordinates are most of what makes a map look designed. Work through these steps in order.
+
+## 1. Decide what the axes mean
+
+Pick one reading direction and stick to it:
+
+- **Time or flow runs left to right.** Histories, roadmaps, pipelines, request flows, learning paths.
+- **Each line owns a row.** Rows sit 3 units apart (y = 0, 3, 6, 9 …). Lines leave their row only to reach an interchange.
+- Put the line with the most interchanges in the middle row so others can reach it from both sides.
+
+```
+y=0   Theory   ●───●───●───●╮
+                             ╲
+y=3   Core     ●───●───●───●───◉───●───●      ◉ = interchange
+                             ╱
+y=6   Practice ●───●───●───●╯
+```
+
+## 2. Space the stations
+
+- Along a line: 2 units apart for short labels, 3 for labels with notes or long names. Never less than 1.
+- Count the label width: at the default size a grid unit is 64 px, and a label of about 9 characters fits in 1 unit. A label with a note like `2014 · plus attention` needs about 2.5 units.
+- Labels alternate above and below automatically when neighbours are close, but even spacing reads better than crowded clumps.
+
+## 3. Use exact diagonals
+
+The renderer only draws horizontal, vertical and 45° segments. Between two stations it draws:
+
+- a straight line when they share a row or column, or when |dx| = |dy|;
+- otherwise a straight part plus a diagonal part (one bend), choosing whichever keeps the line smoothest.
+
+So moving from row 0 to row 3 takes 3 units of x: `@6,0` to `@9,3`. Plan the columns where lines change rows with this in mind.
+
+## 4. Patterns
+
+**Trunk and branches** (a shared core that splits):
+
+```
+## Core
+- A @0,3
+- B @3,3
+- C @6,3
+## Up
+- C
+- D @9,0
+- E @12,0
+## Down
+- C
+- F @9,6
+- G @12,6
+```
+
+**Shared stretch** (two lines running side by side): list the same consecutive stations on both lines. They are drawn in parallel and split cleanly where they diverge.
+
+```
+## Red
+- A @0,0
+- B @3,3
+- C @6,3
+- D @9,0
+## Blue
+- E @0,6
+- B
+- C
+- F @9,6
+```
+
+**Fan-in to a hub** (several lines converging on one big interchange, like "Transformer" or "Database"): put the hub in the middle row and bring the other lines in on diagonals from above and below at different x so their bends don't stack.
+
+**Loop** (a cycle like a feedback loop or a sprint): end the line on its first station.
+
+```
+## Sprint
+- Plan @0,0
+- Build @4,0
+- Test @4,3
+- Review @0,3
+- Plan
+```
+
+**Y-branch on one line**: use `+ Station` to restart from a station the line already visited.
+
+**Architecture zones**: place the stations of each layer in a column band, then add `zone: Layer @ x1,y1 x2,y2` covering exactly those stations. Leave at least one unit between zones.
+
+**River**: a river is decoration, not data. Run it between two rows, from just outside the left edge to just outside the right edge, with gentle y wobble (±0.3): `river: -1,1.6 6,1.3 12,1.8 20,1.4 | THE DATA STREAM`.
+
+## 5. Avoid the classic problems
+
+| Problem | Fix |
+| --- | --- |
+| `overlap`: two lines drawn on the same track | Give them shared stations along that stretch, or move one line to another row. |
+| `through`: a line passes over a station it doesn't serve | Move the station up or down half a row, or add a waypoint `- @x,y` to steer the line around it. |
+| `label`: a label could not be placed | Space the stations further apart, shorten the name with `\n`, or force a side with `[n]`, `[s]`, `[ne]` … |
+| Lines cross between stations | Swap the order of rows, or cross at an interchange instead. A few crossings are fine. |
+| Zigzag (a line keeps bending) | Put consecutive stations on the same row, or on exact diagonals. |
+| Map too wide and flat | Wrap later stations onto a lower row with a diagonal, or reduce spacing to 2. |
+| Big empty corner | Move the shortest line into it, or add a zone or river there. |
+
+## 6. Iterate with the grid
+
+`metro render map.metro --debug -o draft.png` draws the coordinate grid with labels under the map. Look at it, adjust coordinates, re-run `check`, and render again.
