@@ -58,6 +58,8 @@ footnote: Sources: …
 - First station @0,2 [major] | 1950
 - Second station @3,2 | a short note under the label
 - Third @6,2 [n]
+// No @: a new station continues the row, one step further right (here @9,2).
+- Fourth
 
 ## Another line #0F62C9
 // A name that already exists is an interchange: no @ needed.
@@ -70,7 +72,7 @@ footnote: Sources: …
 
 This block is itself a valid map. Comments must be on their own line: a `#` after a station is not a comment.
 
-- **Coordinates** are grid units. x grows to the right, y grows downward. Use integers (halves are fine).
+- **Coordinates** are grid units. x grows to the right, y grows downward. Use integers (halves are fine). A new station without `@x,y` continues its line on the same row, one step further right (the line's last step along that row, or 3); `check` lists where it put them. Place explicitly every station where a line starts or changes row.
 - **Colors:** `[red] [blue] [green] [orange] [purple] [teal] [pink] [brown] [navy] [lime] [yellow] [grey]` or a hex like `#E1251B`. Leave it out to use the theme palette, or put a colour word in the name ("Blue Line", "红线").
 - **Station options**, in `[ ]` or after the coordinates, several in one bracket if needed (`[major nw]`): `n s e w ne nw se sw` (which side the label goes), `major` (bold and larger), `planned` (dashed, for future items).
 - **Notes** after `|` sit under the label in small type. Keep them under about 30 characters.

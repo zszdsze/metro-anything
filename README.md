@@ -165,7 +165,7 @@ A map is a short Markdown-like file. Lines are `##` headings, stations are list 
 river: -1,2.7 9,2.9 21,2.8 36,2.5 | THE DATA STREAM
 ```
 
-- `@x,y` grid position (x right, y down). Give it once; repeat the name elsewhere to share the station.
+- `@x,y` grid position (x right, y down). Give it once; repeat the name elsewhere to share the station. Leave it off and the station continues its line along the same row.
 - `[red]` … `[grey]` or `#hex` colours, adapted to each theme. `[major]`, `[planned]`, `[n]`/`[se]`/… label sides.
 - `| note` small text under a label. `+ Station` starts a branch. `- @x,y` is a waypoint.
 - `zone:`, `river:`, `transfer:`, `theme:`, `footnote:` for the extras.
@@ -218,7 +218,7 @@ Nothing is downloaded, uploaded or sent anywhere, and the generated HTML page ma
 
 **Which fonts?** System fonts (Helvetica Neue, Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK). Chinese, Japanese and Korean labels work.
 
-**Can it lay out the stations by itself?** The agent chooses the coordinates, guided by the layout rules in the skill and by `check`. That is what makes the maps look designed rather than generated.
+**Can it lay out the stations by itself?** Partly. A station without `@x,y` continues its line along the same row, so you only place the stations where a line starts or changes row. The agent chooses those, guided by the layout rules in the skill and by `check`. That is what makes the maps look designed rather than generated.
 
 **Mermaid already draws diagrams. Why this?** Flowcharts show boxes and arrows. A metro map shows several threads running in parallel and the exact places where they meet, in a form everybody already knows how to read.
 

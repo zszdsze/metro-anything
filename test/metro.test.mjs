@@ -242,3 +242,14 @@ test('lines that leave a shared station the same way get a fan-out hint', () => 
   const w = res.diagnostics.find((d) => d.code === 'overlap');
   assert.ok(w && /leave "Hub" in the same direction/.test(w.message), w && w.message);
 });
+
+test('stations without coordinates continue their line along the row', () => {
+  const res = compile('## A [red]\n- P @0,0\n- Q\n- R @5,0\n- S\n## B [blue]\n- Q\n- T @3,3\n- U\n');
+  const at = (n) => { const s = res.scene.placed.find((x) => x.name === n); return [s.x, s.y]; };
+  assert.deepEqual(at('Q'), [3, 0]);
+  assert.deepEqual(at('S'), [7, 0], 'keeps the last step along the row');
+  assert.deepEqual(at('U'), [6, 3], 'a diagonal step does not set the spacing');
+  assert.ok(res.diagnostics.some((d) => d.code === 'auto' && d.level === 'info'));
+  const bad = compile('## C\n- V\n- W @1,1\n');
+  assert.ok(bad.diagnostics.some((d) => d.code === 'position' && d.level === 'error'));
+});

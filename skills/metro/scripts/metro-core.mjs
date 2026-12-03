@@ -417,8 +417,34 @@ export function parse(src) {
     diag('warn', 'syntax', `Skipped a line I could not read: "${s.length > 60 ? `${s.slice(0, 57)}…` : s}"`, ln);
   });
 
+  // A station listed without "@x,y" anywhere continues its line: same row as the station (or waypoint)
+  // before it, one step further right. The step is the line's last step along that row, or 3 units.
+  const taken = new Set([...doc.stations.values()].filter((st) => st.x != null).map((st) => `${st.x},${st.y}`));
+  const auto = [];
+  for (const l of doc.lines) {
+    for (const run of l.runs) {
+      let prev = null, step = 3;
+      for (const it of run) {
+        const pos = it.type === 'via' ? it : it.st;
+        if (it.type === 'station' && pos.x == null && prev) {
+          let x = prev.x + step;
+          for (let k = 0; k < 40 && taken.has(`${x},${prev.y}`); k++) x += step;
+          pos.x = x; pos.y = prev.y; pos.auto = true;
+          taken.add(`${x},${pos.y}`);
+          auto.push(pos);
+        }
+        if (pos.x == null) { prev = null; continue; }
+        if (prev && prev.y === pos.y && pos.x > prev.x && pos.x - prev.x <= 6) step = pos.x - prev.x;
+        prev = { x: pos.x, y: pos.y };
+      }
+    }
+  }
+  if (auto.length) {
+    const fmt = (st) => `${st.name.replace(/\n/g, ' ')} @${st.x},${st.y}`;
+    diag('info', 'auto', `Placed ${auto.length} station(s) without coordinates along their line: ${auto.slice(0, 6).map(fmt).join(', ')}${auto.length > 6 ? ` and ${auto.length - 6} more` : ''}.`, auto[0].ln);
+  }
   for (const st of doc.stations.values()) {
-    if (st.x == null) diag('error', 'position', `"${st.name}" has no position. Add "@x,y" the first time it appears.`, st.ln);
+    if (st.x == null) diag('error', 'position', `"${st.name}" has no position. Give it "@x,y" the first time it appears. Stations after it on a line can leave theirs out: they continue the same row.`, st.ln);
   }
   for (const l of doc.lines) {
     l.runs = l.runs.filter((r) => r.length);

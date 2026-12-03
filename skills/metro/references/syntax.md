@@ -45,6 +45,7 @@ Unknown keys produce a warning and are ignored.
 ```
 
 - `@x,y` places the station on the grid. Also accepted: `@ x, y`, `@(x, y)`, `@x y`. Give each station its position **once**; when the same name appears again (on this or another line), leave the position off or repeat the exact same one. A different position is an error.
+- Leave `@x,y` off a new station and it continues its line: same row as the station or waypoint before it, one step further right. The step is the line's last step along that row (3 if there is none). If that spot is taken, it moves on by another step. `check` lists every station it placed this way (`auto`). The first station of a line or branch always needs a position.
 - Names are matched case-insensitively with whitespace collapsed, so `Machine Learning` and `machine  learning` are the same station.
 - `\n` in a name breaks the label onto two lines. The first appearance of the name decides how it is displayed.
 - The note after `|` is drawn small under the label. Good for years, numbers, one-line context. `\n` breaks a note onto two lines, which makes a label narrower.
@@ -102,6 +103,7 @@ End a line on the station it started from and it becomes a loop.
 | `size` | note | Very many stations for one map. |
 | `shape` | note | The rendered map is much wider than tall (over about 2.6:1, measured on the image, not the grid). |
 | `empty` | note | A large empty area inside the map; the message gives its grid coordinates. |
+| `auto` | note | Stations placed automatically along their row, with the positions chosen. |
 
 `metro check --json` prints `{ ok, diagnostics: [{level, code, message, line}], stats }`. Exit code 1 means errors (or warnings with `--strict`).
 
