@@ -3,8 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>metro-anything · turn anything into a subway map</title>
-<meta name="description" content="An agent skill and playground that turns learning paths, codebases, roadmaps, histories and stories into transit-style subway maps. SVG, interactive HTML and PNG.">
+<title>Subway Map Maker · free metro map generator · metro-anything</title>
+<meta name="description" content="Make a subway map of anything, free in your browser: learning paths, roadmaps, codebases, histories and stories drawn as transit-style metro maps, exported as SVG or PNG. Open source, and an agent skill that lets Claude Code, Codex or Cursor draw the map for you.">
+<link rel="canonical" href="https://zszdsze.github.io/metro-anything/">
+<link rel="alternate" hreflang="en" href="https://zszdsze.github.io/metro-anything/?lang=en">
+<link rel="alternate" hreflang="zh-Hans" href="https://zszdsze.github.io/metro-anything/?lang=zh">
+<link rel="alternate" hreflang="x-default" href="https://zszdsze.github.io/metro-anything/">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "WebApplication", "name": "metro-anything", "alternateName": ["Subway Map Maker", "Metro Map Generator", "地铁图生成器"], "url": "https://zszdsze.github.io/metro-anything/", "description": "A free, open-source subway map maker and agent skill: learning paths, roadmaps, codebases, histories and stories as transit-style metro maps.", "applicationCategory": "DesignApplication", "operatingSystem": "Any (runs in the browser)", "inLanguage": ["en", "zh-Hans"], "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "license": "https://opensource.org/licenses/MIT", "codeRepository": "https://github.com/zszdsze/metro-anything", "sameAs": ["https://github.com/zszdsze/metro-anything"], "author": {"@type": "Person", "name": "zszdsze", "url": "https://github.com/zszdsze"}}
+</script>
 <meta property="og:title" content="metro-anything: turn anything into a subway map">
 <meta property="og:description" content="An agent skill for Claude Code, Codex, Cursor and more. Write 40 lines of text, get a publication-grade metro map.">
 <meta property="og:image" content="https://zszdsze.github.io/metro-anything/social-preview.png">
@@ -68,6 +75,10 @@ section .sub { color: var(--muted); margin: 0 0 20px; }
 .card b { font-size: 15px; } .card span { color: var(--muted); font-size: 13px; display: block; }
 .card .btn { margin-left: auto; }
 .install { padding: 40px 0 60px; border-top: 1px solid var(--line); }
+.how { padding: 40px 0; border-top: 1px solid var(--line); }
+.faq { margin-top: 22px; max-width: 860px; }
+.faq h3 { font-size: 16px; margin: 18px 0 4px; }
+.faq p { margin: 0; color: var(--muted); font-size: 15px; }
 .steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 14px; }
 .step { border: 1px solid var(--line); border-radius: 14px; padding: 16px; background: var(--panel); }
 .step h3 { margin: 0 0 8px; font-size: 16px; }
@@ -109,7 +120,7 @@ footer { border-top: 1px solid var(--line); padding: 26px 0 40px; color: var(--m
     <div class="wrap">
       <div class="dots"><i style="background:#E1251B"></i><i style="background:#0F62C9"></i><i style="background:#00A04A"></i><i style="background:#F08A00"></i><i style="background:#8A3FA8"></i></div>
       <h1 data-i18n="hero.title">Turn anything into a subway map.</h1>
-      <p class="lede" data-i18n="hero.lede">An agent skill for Claude Code, Codex, Cursor, Gemini CLI and more. Your agent writes a short text file; the renderer draws the map: 45° lines, parallel tracks, interchanges and labels that never collide.</p>
+      <p class="lede" data-i18n="hero.lede">A free subway map maker, and an agent skill for Claude Code, Codex, Cursor, Gemini CLI and more. Your agent writes a short text file; the renderer draws the map: 45° lines, parallel tracks, interchanges and labels that never collide.</p>
       <div class="cta">
         <a class="btn primary" href="#install" data-i18n="hero.install">Install the skill</a>
         <a class="btn" href="https://github.com/zszdsze/metro-anything" data-i18n="hero.source">Source on GitHub</a>
@@ -122,7 +133,7 @@ footer { border-top: 1px solid var(--line); padding: 26px 0 40px; color: var(--m
       <div class="toolbar">
         <select id="example" aria-label="Example"></select>
         <select id="theme" aria-label="Theme">
-          <option value="">theme: from file</option>
+          <option value="" data-i18n="tb.theme">theme: from file</option>
           <option value="classic">classic</option>
           <option value="night">night</option>
           <option value="paper">paper</option>
@@ -150,6 +161,23 @@ footer { border-top: 1px solid var(--line); padding: 26px 0 40px; color: var(--m
       <h2 data-i18n="g.title">Gallery</h2>
       <p class="sub" data-i18n="g.sub">Every one of these is a plain-text .metro file. Open it in the editor and change anything.</p>
       <div class="cards" id="cards"></div>
+    </div>
+  </section>
+
+  <section class="how" id="how">
+    <div class="wrap">
+      <h2 data-i18n="h.title">How to make a subway map of anything</h2>
+      <div class="steps"><div class="step"><h3 data-i18n="h.s1">1. Pick what to map</h3><p data-i18n="h.s1p">A learning path, a product roadmap, a codebase, the history of a field, the plot of a novel. Lines are the threads that run through it; stations are the steps or events.</p></div><div class="step"><h3 data-i18n="h.s2">2. Write lines and stations</h3><p data-i18n="h.s2p">In the editor above, every ## heading is a line and every "-&nbsp;Station @x,y" under it is a stop. A station on two or more lines becomes an interchange.</p></div><div class="step"><h3 data-i18n="h.s3">3. Download or share</h3><p data-i18n="h.s3p">Save the map as SVG or PNG, or copy a share link. Or skip the typing: ask Claude Code, Codex or Cursor for a subway map of any topic.</p></div></div>
+      <div class="faq">
+        <h3 data-i18n="q.what">What can I draw as a subway map?</h3>
+        <p data-i18n="q.whatp">Anything with threads that cross: a learning path, a technology roadmap, the architecture of a codebase, the history of a field, the plot of a novel. The gallery has the history of AI, the internet, Claude Code and Journey to the West.</p>
+        <h3 data-i18n="q.free">Is this subway map maker free?</h3>
+        <p data-i18n="q.freep">Yes. It is open source (MIT), needs no account and runs entirely in your browser; nothing you type is uploaded.</p>
+        <h3 data-i18n="q.ai">Can AI draw the map for me?</h3>
+        <p data-i18n="q.aip">Yes. metro-anything is also an agent skill: install it in Claude Code, Codex, Cursor or Gemini CLI and ask for a subway map of any topic. The agent picks the lines and stations and lays them out; the renderer draws the map.</p>
+        <h3 data-i18n="q.zh">Does it work in Chinese?</h3>
+        <p data-i18n="q.zhp">Yes: Chinese station names, a Chinese page and credit, and Chinese examples such as Journey to the West and Romance of the Three Kingdoms.</p>
+      </div>
     </div>
   </section>
 
@@ -192,7 +220,7 @@ const I18N = {
   zh: {
     'nav.play': '在线试玩', 'nav.gallery': '作品集', 'nav.install': '安装',
     'hero.title': '万物皆可画成地铁图。',
-    'hero.lede': '给 Claude Code、Codex、Cursor、Gemini CLI 等 AI 助手用的 Agent Skill。AI 只写一个短短的文本文件，渲染器负责画图：45° 走线、平行轨道、换乘站、互不遮挡的站名。',
+    'hero.lede': '免费的地铁图生成器，也是给 Claude Code、Codex、Cursor、Gemini CLI 等 AI 助手用的 Agent Skill。AI 只写一个短短的文本文件，渲染器负责画图：45° 走线、平行轨道、换乘站、互不遮挡的站名。',
     'hero.install': '安装 Skill', 'hero.source': 'GitHub 源码',
     'tb.grid': '网格', 'tb.share': '复制分享链接', 'tb.open': '全屏查看',
     'tb.hint': '在左边改文字，右边的地图实时重画。## 开头是线路，“- 站名 @x,y” 是车站，同一个站名出现在两条线上就是换乘站。拖动地图平移，双指捏合或 ⌘/Ctrl + 滚轮缩放，双击复位。', 'tb.fit': '适应',
@@ -201,6 +229,24 @@ const I18N = {
     'i.cc': '作为插件安装。', 'i.any': '任何 Agent', 'i.anyp': 'Codex、Cursor、Gemini CLI、OpenCode 等，用 skills CLI 安装。',
     'i.cli': '只用渲染器', 'i.clip': '不需要 AI，Node 18+ 即可。',
     'f.local': '全部在浏览器本地运行，不上传任何内容。',
+    'tb.theme': '主题：跟随文件',
+    "h.title": "怎么把任何东西画成地铁图",
+    "meta.title": "地铁图生成器 · 免费在线把任何东西画成地铁线路图 · metro-anything",
+    "meta.desc": "免费在线把任何东西画成地铁线路图：学习路线、产品路线图、代码库、历史和故事，可导出 SVG 和 PNG。开源，也可以让 Claude Code、Codex、Cursor 帮你自动画。",
+    "h.s1": "1. 选一个主题",
+    "h.s1p": "学习路线、产品路线图、代码库、一个领域的历史、一部小说的情节都行。线路是贯穿其中的几条主线，站点是一步步的节点或事件。",
+    "h.s2": "2. 写线路和站点",
+    "h.s2p": "在上面的编辑器里，每个 ## 标题是一条线路，下面每一行“- 站名 @x,y”是一个站点。同一个站出现在几条线上，就自动变成换乘站。",
+    "h.s3": "3. 下载或分享",
+    "h.s3p": "导出 SVG 或 PNG，或者复制分享链接。也可以不自己写：让 Claude Code、Codex 或 Cursor 帮你画任何主题的地铁图。",
+    "q.what": "什么东西能画成地铁图？",
+    "q.whatp": "任何有几条主线交织在一起的东西：学习路线、技术路线图、代码库架构、一个领域的历史、一部小说的情节。作品集里有 AI 发展史、互联网史、Claude Code、西游记和三国。",
+    "q.free": "这个地铁图生成器免费吗？",
+    "q.freep": "免费，MIT 开源，不用注册，全部在浏览器里运行，你输入的内容不会上传。",
+    "q.ai": "能让 AI 帮我画吗？",
+    "q.aip": "能。metro-anything 也是一个 Agent Skill：装进 Claude Code、Codex、Cursor 或 Gemini CLI，说一句想画什么，AI 会自己挑线路和站点、排好位置，渲染器画出整张地铁图。",
+    "q.zh": "支持中文吗？",
+    "q.zhp": "支持：中文站名、中文网页和署名，作品集里就有西游记取经线路图和三国地铁图。",
     open: '打开', copied: '分享链接已复制', copiedCmd: '已复制', ok: '没有问题', templates: '模板', examples: '示例',
   },
   en: { open: 'Open', copied: 'Share link copied', copiedCmd: 'Copied', ok: 'No problems', templates: 'Templates', examples: 'Examples' },
@@ -219,8 +265,12 @@ const originals = new Map();
 
 function t(key) { return (I18N[lang] && I18N[lang][key]) || I18N.en[key] || key; }
 
+const metaDesc = document.querySelector('meta[name="description"]');
+const pageMeta = { title: document.title, desc: metaDesc.content };
 function applyLang() {
   document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
+  document.title = lang === 'zh' ? I18N.zh['meta.title'] : pageMeta.title;
+  metaDesc.content = lang === 'zh' ? I18N.zh['meta.desc'] : pageMeta.desc;
   document.querySelectorAll('[data-i18n]').forEach((el) => {
     if (!originals.has(el)) originals.set(el, el.textContent);
     el.textContent = lang === 'zh' && I18N.zh[el.dataset.i18n] ? I18N.zh[el.dataset.i18n] : originals.get(el);
