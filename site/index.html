@@ -79,7 +79,7 @@ footer { border-top: 1px solid var(--line); padding: 26px 0 40px; color: var(--m
 .toast.on { opacity: 1; }
 @media (max-width: 860px) {
   .panes { grid-template-columns: 1fr; height: auto; }
-  .preview { order: -1; height: 54vh; min-height: 300px; }
+  .preview { order: -1; height: 54vh; min-height: 240px; }
   .editor { height: 40vh; }
   nav { gap: 10px; }
   nav .hide-sm { display: none; }
@@ -251,7 +251,15 @@ function buildCards() {
 }
 
 function applyView() { stage.style.transform = `translate(${view.x}px, ${view.y}px) scale(${view.s})`; }
+const narrow = window.matchMedia('(max-width: 860px)');
 function fit() {
+  if (narrow.matches && view.w) {
+    // on phones the pane hugs the map's aspect ratio instead of leaving a tall empty box
+    const want = Math.round(Math.min(window.innerHeight * 0.62, Math.max(240, preview.clientWidth * view.h / view.w + 28)));
+    if (Math.abs(preview.clientHeight - want) > 2) preview.style.height = `${want}px`;
+  } else if (preview.style.height) {
+    preview.style.height = '';
+  }
   const pw = preview.clientWidth, ph = preview.clientHeight;
   if (!view.w || !pw || !ph) return;
   view.s = Math.min(pw / view.w, ph / view.h) * 0.97;
