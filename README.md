@@ -188,6 +188,16 @@ warn  banner.metro:27 "Stories" passes through "History of AI" (6,6) without sto
 
 Because the agent only writes the `.metro` text, it produces about **10× less text than the SVG it gets back** (9.4× to 14× across the examples), which makes maps faster, cheaper and never syntactically broken.
 
+## What it runs
+
+Everything stays on your machine. The skill runs the readable, unminified, zero-dependency scripts in [`skills/metro/scripts`](skills/metro/scripts) with your local Node.js:
+
+- `metro.mjs` (the CLI) reads the `.metro` file you name and writes `.svg`, `.html` and `.png` next to it, or where `-o` says.
+- `png.mjs` makes PNGs by starting your installed Chrome, Edge, Brave or Chromium in headless mode with a throwaway profile in a temp folder, screenshotting a local page, then deleting the folder. Set `METRO_CHROME` to pick the browser.
+- `--open` asks your operating system to open the result.
+
+Nothing is downloaded, uploaded or sent anywhere, and the generated HTML page makes no network requests.
+
 ## FAQ
 
 **Does it call an API or send my data anywhere?** No. Everything runs locally; the HTML page has no external requests.

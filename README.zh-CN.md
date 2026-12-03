@@ -181,6 +181,16 @@ metro themes
 
 因为 agent 只需要写 `.metro` 文本，它写的内容只有最终 SVG 的约 **十分之一**（示例中为 9.4 到 14 倍），所以画图更快、更省 token，而且永远不会写出坏掉的 SVG。
 
+## 它会运行什么
+
+所有操作都在本机完成。Skill 只会用本地 Node.js 运行 [`skills/metro/scripts`](skills/metro/scripts) 里可读、未压缩、零依赖的脚本：
+
+- `metro.mjs`（命令行）读取你指定的 `.metro` 文件，在旁边（或 `-o` 指定的位置）写出 `.svg`、`.html`、`.png`。
+- `png.mjs` 导出 PNG 时会以无头模式启动本机已安装的 Chrome、Edge、Brave 或 Chromium，使用临时目录里的一次性配置，对本地页面截图后删除该目录。可用 `METRO_CHROME` 指定浏览器。
+- `--open` 会请操作系统打开生成的文件。
+
+不会下载、上传或发送任何内容，生成的 HTML 页面也没有任何网络请求。
+
 ## 常见问题
 
 **会调用 API 或上传数据吗？** 不会。全部在本地运行，生成的 HTML 页面也没有任何外部请求。
