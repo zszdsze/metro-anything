@@ -15,7 +15,7 @@
 - Statistical NLP @9,4 | 1990s
 - word2vec @13,4 | 2013
 - Seq2seq @16,4 | 2014 · plus attention
-- Transformer @20,4 [major] | 2017 · attention is all you need
+- Transformer @19,4 [major] | 2017 · attention is all you need
 - BERT @22,4 | 2018
 - GPT-3 @24,4 | 2020 · 175B parameters
 - ChatGPT @27,4 [major] | 2022 · AI goes mainstream
@@ -29,15 +29,14 @@
 - LeNet @8,7 | 1989
 - AlexNet @11,7 [major] | 2012 · the ImageNet moment
 - GANs @13,7 | 2014
-- ResNet @15,7 | 2015
-- AlphaGo @17,7 [major] | 2016 · move 37
+- ResNet @16,7 | 2015
 - Transformer
 
 ## Reinforcement Learning [green] | Learning by trial and reward
 - TD-Gammon @8,10 | 1992
-- DQN @14,10 | 2013 · Atari from pixels
-- AlphaGo
-- AlphaZero @20,7 | 2017
+- DQN @15,10 | 2013 · Atari from pixels
+- AlphaGo @18,7 [major] | 2016 · move 37
+- AlphaZero @21,7 | 2017
 - RLHF @24,7 | 2022 · human feedback
 - ChatGPT
 - o1 @30,7 | 2024 · thinks before answering

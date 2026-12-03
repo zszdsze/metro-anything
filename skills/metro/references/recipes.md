@@ -1,6 +1,6 @@
 # Recipes
 
-Each recipe says what the lines, stations and interchanges stand for, then gives a skeleton that already passes `metro check`. Copy one, rename, re-space, add stations. `metro new <kind>` prints similar starters (`--lang zh` for Chinese).
+Each recipe says what the lines, stations and interchanges stand for. Where a recipe has a skeleton, it passes `metro check`; for the others, `metro new roadmap|architecture|history|plan|story` prints a starter that does (`--lang zh` for Chinese). Copy one, rename, re-space, add stations.
 
 ## Learning path or curriculum
 
@@ -101,10 +101,12 @@ zone: Core @ 6,3 12,3
 
 ## History or timeline
 
-- x is time. Fix a scale first (for example 1 unit per 5 years early on, 1 per year recently) and keep each line's stations in order.
+- x is time, but not a ruler. Keep each line's stations in order and the lines roughly in step with each other; squeeze quiet decades and stretch busy years. Labels with notes still need 2 to 3 units, so a crowded year is a reason to drop a minor event, not to pack stations closer.
+- Every change of row at 45° uses as much x (time) as it climbs, so plan row changes for quiet stretches.
+- A line that starts late leaves its row empty at the start. Let another line's early stations use that stretch of row and then step aside, instead of leaving a band of nothing.
 - Lines: schools of thought, technologies, countries, companies, people.
-- Interchanges: the events where threads meet (a merger, a paper that joined two fields, a battle).
-- Notes: the year, then three to five words of context: `1997 · beats Kasparov`.
+- Interchanges: the events where threads meet (a merger, a paper that joined two fields, a battle). Let one of the lines pass straight through.
+- Notes: the year, optionally with three to five words of context: `1997 · beats Kasparov`. Pick one style for the whole map.
 - Add `footnote:` with "Not to scale" or your sources.
 
 ## Process, pipeline or org

@@ -123,7 +123,8 @@ function cmdRender(a, forcePng = false) {
   }
   const { stats } = res;
   process.stdout.write(`${outputs.map((o) => `wrote ${o}`).join('\n')}\n`);
-  process.stdout.write(`${stats.lines} lines, ${stats.stations} stations, ${stats.interchanges} interchanges, ${stats.size.width}×${stats.size.height}px · ${summary(res.diagnostics)}\n`);
+  const pngNote = outputs.some((o) => /\.png$/i.test(o)) ? ` (PNG at ${a.scale}×: ${Math.round(stats.size.width * a.scale)}×${Math.round(stats.size.height * a.scale)}px)` : '';
+  process.stdout.write(`${stats.lines} lines, ${stats.stations} stations, ${stats.interchanges} interchanges, map ${stats.size.width}×${stats.size.height}px${pngNote} · ${summary(res.diagnostics)}\n`);
   if (a.open) { const html = outputs.find((o) => /\.html?$/i.test(o)) || outputs[0]; if (html) openFile(path.resolve(html)); }
 }
 

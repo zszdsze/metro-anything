@@ -67,7 +67,9 @@ So moving from row 0 to row 3 takes 3 units of x: `@6,0` to `@9,3`. Plan the col
 - F @9,6
 ```
 
-**Fan-in to a hub** (several lines converging on one big interchange, like "Transformer" or "Database"): put the hub in the middle row and bring the other lines in on diagonals from above and below at different x so their bends don't stack.
+**Fan-in to a hub** (several lines converging on one big interchange, like "Transformer" or "Database"): put the hub in the middle row, let the main line pass straight through it, and bring the other lines in on diagonals from above and below at different x so their bends don't stack.
+
+**One line goes straight through.** Where two lines meet, let at least one of them pass straight through the interchange. If both turn there and one leaves in line with where the other arrived, the eye follows the straight stroke and one line seems to change colour into the other (`check` reports `swap`). Move a neighbouring station so one line runs straight, or add a waypoint.
 
 **Loop** (a cycle like a feedback loop or a sprint): end the line on its first station.
 
@@ -97,11 +99,12 @@ So moving from row 0 to row 3 takes 3 units of x: `@6,0` to `@9,3`. Plan the col
 | `overlap`: two lines drawn on the same track | Give them shared stations along that stretch, or move one line to another row. |
 | `through`: a line passes over a station it doesn't serve | Move the station up or down half a row, or add a waypoint `- @x,y` to steer the line around it. |
 | `label`: a label could not be placed | The message says what the label hits. Space the stations further apart, break the name or the note with `\n`, or, if the message lists free sides, force one with `[n]`, `[se]` … |
+| `swap`: one line seems to turn into another | Both lines turn at the interchange and line up across it. Let one pass straight through. |
 | `tilt`: an interchange marker is slanted | Parallel lines bend exactly on the station. Move it one unit onto the straight part, or add a waypoint so the bend happens beside it. |
 | Lines cross between stations | Swap the order of rows, or cross at an interchange instead. A few crossings are fine. |
 | Zigzag (a line keeps bending) | Put consecutive stations on the same row, or on exact diagonals. |
 | Map too wide and flat (`shape` note) | Wrap later stations onto a lower row with a diagonal, or reduce spacing to 2. |
-| Big empty corner | Move the shortest line into it, or add a zone or river there. |
+| Big empty corner or band (`empty` note, with its coordinates) | Move the shortest line or a branch into it, tighten the spacing there, or add a zone or river. The title, legend and footnote always sit outside the map, so they can't fill it. |
 
 ## 6. Iterate with the grid
 

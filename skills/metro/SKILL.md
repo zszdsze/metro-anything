@@ -40,7 +40,7 @@ PNG export uses a local Chrome, Edge, Brave or Chromium in headless mode. If non
 3. **Sketch the layout.** Decide what the axes mean (time or flow left to right, one row per line) and where lines climb or dive at 45° to meet. See the layout rules below.
 4. **Write `map.metro`.** Use the user's language for every visible word.
 5. **Check.** Run `check` and fix every `error` and `warn`; each message says how. Notes are advice.
-6. **Render and look.** Run `render map.metro --png` and look at the PNG if you can view images. Fix cramped labels, hugging lines, zigzags, empty quadrants and lopsided shapes. One to three passes is normal.
+6. **Render and look.** Run `render map.metro --png` and look at the PNG if you can view images. `check` catches geometry; your eyes catch the rest: cramped labels, hugging lines, zigzags, empty areas and lopsided shapes. A large map is downscaled when you view it, so also look at crops of the busy parts. Two to four passes is normal.
 7. **Deliver.** Give the paths to `map.html` (interactive: zoom, pan, hover or click a line to focus it, download PNG or SVG), `map.svg` and `map.png`, plus one or two sentences on what the map shows. Mention the other themes.
 
 ## The .metro format
@@ -88,8 +88,9 @@ The full reference, including every edge case, is in [references/syntax.md](refe
 - **Shared track means shared stations.** When two lines run together, list the same consecutive stations on both; the renderer draws them side by side. Two lines on the same row with no shared stations will be drawn on top of each other (`check` reports `overlap`).
 - **No phantom stops.** A line must not pass through a station it does not serve (`check` reports `through`). Nudge the station off the track or steer the line with a waypoint.
 - **Interchanges are the hubs.** Plan 2 to 6 places where lines really meet, and mark the 3 to 6 most important stations `[major]`. Every station on a shared trunk is technically an interchange too; that is fine, `[major]` is what tells the reader where the hubs are.
+- **One line goes straight through.** Where two lines meet, let at least one pass straight through the interchange; if both turn and line up across it, one seems to change colour into the other (`check` reports `swap`).
 - **Don't bend a bundle at an interchange.** When parallel lines turn, put the turn one unit before or after the shared station (or add a waypoint), or its marker is drawn at a slant (`check` reports `tilt`).
-- **Compact and balanced.** Aim for roughly 2:1 to 3:1 width to height and no big empty regions. If a quadrant or a band is empty, move a line or a branch into it, or tighten the spacing there. Very wide maps shrink badly in chats and READMEs (`check` notes `shape`).
+- **Compact and balanced.** Aim for roughly 2:1 to 3:1 width to height on the rendered image and no big empty regions (`check` notes `empty` areas with their coordinates). The title sits above the map and the legend below it, so they can't fill an empty corner. If a quadrant or a band is empty, move a line or a branch into it, or tighten the spacing there. Very wide maps shrink badly in chats and READMEs (`check` notes `shape`).
 - **Labels choose their own side.** Only add `[n]`, `[se]` and so on when `check` reports a label collision or the PNG shows one.
 
 Patterns for trunks, branches, loops, fan-in and fan-out, and architecture zones are in [references/layout.md](references/layout.md).

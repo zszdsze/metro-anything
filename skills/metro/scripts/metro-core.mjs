@@ -930,7 +930,7 @@ export function layout(doc, opts = {}) {
     for (const d of inc) if (dot(dv, d) > 0.9) s += 300;
     if (dir.length === 2) s += 22;
     const pv = prevOnLine.get(st);
-    if (pv && pv.label && pv.label.dir === dir) s -= 35;
+    if (pv && pv.label && !pv.dir && pv.label.dir === dir) s -= 35; // follow the neighbour's side, unless that side was forced
     return s;
   };
 
@@ -1183,6 +1183,97 @@ export function lint(scene) {
     const deg = (Math.atan2(mk.q[1] - mk.p[1], mk.q[0] - mk.p[0]) * 180 / Math.PI + 360) % 45;
     if (Math.min(deg, 45 - deg) > 4) {
       add('warn', 'tilt', `"${st.name.replace(/\n/g, ' ')}" sits exactly where its parallel lines bend, so its interchange marker is drawn at a slant. Move the station one grid unit onto the straight part, or add a waypoint ("- @x,y") on each line so the bend happens beside the station.`, st.ln);
+    }
+  }
+
+  // Two lines that both turn at an interchange but line up across it read as one line changing colour.
+  const dirsAt = (st) => {
+    const by = new Map();
+    for (const g of scene.geoms) {
+      const vs = g.verts;
+      vs.forEach((v, i) => {
+        if (v.st !== st) return;
+        const far = (step) => { // direction to the first vertex that is clearly away from the station
+          for (let j = i + step; j >= 0 && j < vs.length; j += step) {
+            const d = sub(vs[j].p, v.p);
+            if (len(d) > scene.LW * 1.5) return unit(d);
+          }
+          return null;
+        };
+        const list = by.get(g.li) || [];
+        for (const d of [far(-1), far(1)]) if (d) list.push(d);
+        by.set(g.li, list);
+      });
+    }
+    return by;
+  };
+  const straight = (list, d) => list.some((e) => dot(e, d) < -0.985);
+  for (const st of placed) {
+    if (st.lines.length < 2) continue;
+    const by = dirsAt(st);
+    const ids = [...by.keys()];
+    let hit = null;
+    for (let i = 0; i < ids.length && !hit; i++) {
+      for (let j = 0; j < ids.length && !hit; j++) {
+        if (i === j) continue;
+        const A = by.get(ids[i]), B = by.get(ids[j]);
+        if (A.length < 2 || B.length < 2) continue;
+        for (const a of A) {
+          if (straight(A, a)) continue;
+          for (const b of B) {
+            if (dot(a, b) < -0.985 && !straight(B, b)) { hit = [ids[i], ids[j]]; break; }
+          }
+          if (hit) break;
+        }
+      }
+    }
+    if (hit) {
+      const [A, B] = hit.map((li) => `"${doc.lines[li].name}"`);
+      // where only two lines meet the straight reading wins; at a busy hub readers expect lines to turn
+      add(st.lines.length === 2 ? 'warn' : 'info', 'swap', `At "${st.name.replace(/\n/g, ' ')}" both ${A} and ${B} turn, but one arrives in a straight line with where the other leaves, so ${A} seems to turn into ${B}. Let one of them pass straight through: move a neighbouring station or add a waypoint.`, st.ln);
+    }
+  }
+
+  // Large empty areas inside the map (agents can't always see them in a downscaled PNG).
+  if (placed.length > 3 && !scene.bounds.empty) {
+    const G = scene.G, b = scene.bounds;
+    const cx0 = Math.floor(b.x0 / G), cy0 = Math.floor(b.y0 / G), cx1 = Math.ceil(b.x1 / G), cy1 = Math.ceil(b.y1 / G);
+    const nx = cx1 - cx0, ny = cy1 - cy0;
+    if (nx > 0 && ny > 0 && nx * ny < 40000) {
+      const used = Array.from({ length: ny }, () => new Uint8Array(nx));
+      const mark = (x, y) => { const i = Math.floor(x / G) - cx0, j = Math.floor(y / G) - cy0; if (i >= 0 && j >= 0 && i < nx && j < ny) used[j][i] = 1; };
+      const markRect = (r) => { for (let x = r.x; x <= r.x + r.w + 1e-6; x += G / 3) for (let y = r.y; y <= r.y + r.h + 1e-6; y += G / 3) mark(x, y); mark(r.x + r.w, r.y + r.h); };
+      for (const g of scene.geoms) {
+        for (let i = 0; i < g.verts.length - 1; i++) {
+          const p = g.verts[i].p, q = g.verts[i + 1].p, n = Math.max(1, Math.ceil(dist(p, q) / (G / 4)));
+          for (let k = 0; k <= n; k++) mark(p[0] + (q[0] - p[0]) * k / n, p[1] + (q[1] - p[1]) * k / n);
+        }
+      }
+      for (const st of placed) { markRect(st.marker.box); markRect(st.label.box); }
+      for (const z of scene.zones) markRect(z.rect);
+      for (const rv of scene.rivers) for (const s of sampleSmooth(rv.px)) mark(s.p[0], s.p[1]);
+      // largest all-empty rectangle of cells (histogram method)
+      const h = new Array(nx).fill(0);
+      let best = { area: 0 };
+      for (let j = 0; j < ny; j++) {
+        for (let i = 0; i < nx; i++) h[i] = used[j][i] ? 0 : h[i] + 1;
+        const stack = [];
+        for (let i = 0; i <= nx; i++) {
+          const cur = i < nx ? h[i] : 0;
+          while (stack.length && h[stack[stack.length - 1]] >= cur) {
+            const top = stack.pop();
+            const height = h[top];
+            const left = stack.length ? stack[stack.length - 1] + 1 : 0;
+            const width = i - left;
+            if (height >= 2 && width >= 3 && width * height > best.area) best = { area: width * height, x0: left, x1: i, y0: j - height + 1, y1: j + 1 };
+          }
+          stack.push(i);
+        }
+      }
+      const share = best.area / (nx * ny);
+      if (best.area >= 8 && share >= 0.12) {
+        add('info', 'empty', `There is an empty area around x ${best.x0 + cx0}–${best.x1 + cx0}, y ${best.y0 + cy0}–${best.y1 + cy0} (about ${Math.round(share * 100)}% of the map). A line, branch or spur could use it, or the layout can be tightened there.`);
+      }
     }
   }
 

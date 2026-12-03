@@ -93,12 +93,14 @@ End a line on the station it started from and it becomes a loop.
 | `overlap` | warn | Two different lines are drawn on top of each other. |
 | `crowded` | warn | Two stations are less than one grid unit apart. |
 | `label` | warn | A label could not be placed without touching something. The message names what it hits and, when you forced a side, which sides are free. |
+| `swap` | warn | Two lines both turn at an interchange and line up across it, so one seems to turn into the other. A note instead of a warning where three or more lines meet. |
 | `tilt` | warn | Parallel lines bend exactly at an interchange, so its marker is slanted. Move the station onto the straight part or add a waypoint. |
 | `option`, `token`, `syntax`, `zone`, `river`, `transfer`, `theme` | warn | Something was not understood and was ignored. |
 | `crossings` | note | Lines cross between stations (fine, but fewer reads better). |
 | `long-label` | note | A label is long; consider `\n`. |
 | `size` | note | Very many stations for one map. |
-| `shape` | note | The map is much wider than tall (over about 2.6:1). |
+| `shape` | note | The rendered map is much wider than tall (over about 2.6:1, measured on the image, not the grid). |
+| `empty` | note | A large empty area inside the map; the message gives its grid coordinates. |
 
 `metro check --json` prints `{ ok, diagnostics: [{level, code, message, line}], stats }`. Exit code 1 means errors (or warnings with `--strict`).
 

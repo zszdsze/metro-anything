@@ -24,8 +24,8 @@ theme: night
 - Run Commands @21,9 | tests · builds · git
 
 ## Memory [orange] | What it keeps between steps
-- Long-term Memory @0,9 | AGENTS.md · notes
-- Session Notes @3,9 | what happened so far
+- Long-term Memory @3,9 | AGENTS.md · notes
+- Session Notes @6,9 | what happened so far
 - Reflect
 - Context
 

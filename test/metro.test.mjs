@@ -200,3 +200,11 @@ test('very wide maps get a shape note', () => {
   const { diagnostics } = compile(`## Long [red]\n${stops}\n`);
   assert.ok(diagnostics.some((d) => d.code === 'shape' && d.level === 'info'));
 });
+
+test('two lines that both turn and line up across an interchange are flagged as a colour swap', () => {
+  const swap = compile('## Red [red]\n- A @0,2\n- X @3,2\n- B @5,0\n## Blue [blue]\n- C @1,4\n- X\n- D @6,2\n');
+  const w = swap.diagnostics.find((d) => d.code === 'swap');
+  assert.ok(w && w.level === 'warn', 'swap warning at a two-line interchange');
+  const ok = compile('## Red [red]\n- A @0,2\n- X @3,2\n- E @6,2\n## Blue [blue]\n- C @1,4\n- X\n- D @5,0\n');
+  assert.ok(!ok.diagnostics.some((d) => d.code === 'swap'), 'no swap when a line passes straight through');
+});
