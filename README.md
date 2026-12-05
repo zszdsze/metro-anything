@@ -241,6 +241,10 @@ The whole series, with a gallery of every example, is at **[zszdsze.github.io](h
     <td width="42%"><a href="https://github.com/zszdsze/iceberg-anything"><img src="https://raw.githubusercontent.com/zszdsze/iceberg-anything/main/examples/claude-code.webp" alt="The Claude Code Iceberg, made with iceberg-anything."></a></td>
     <td><b><a href="https://github.com/zszdsze/iceberg-anything">iceberg-anything</a></b>: turn anything into an iceberg chart. What everyone knows on the tip and the deep cuts in the abyss, with an explanation and a source for every item and the same zero-dependency, agent-first design.</td>
   </tr>
+  <tr>
+    <td width="42%"><a href="https://github.com/zszdsze/tierlist-anything"><img src="https://raw.githubusercontent.com/zszdsze/tierlist-anything/main/examples/claude-code.webp" alt="The Claude Code Features Tier List, made with tierlist-anything."></a></td>
+    <td><b><a href="https://github.com/zszdsze/tierlist-anything">tierlist-anything</a></b>: turn anything into a tier list. Ranked from S to D with a reason for every pick, on a page where readers drag the tiles to re-rank and share their own order.</td>
+  </tr>
 </table>
 
 ## Contributing
