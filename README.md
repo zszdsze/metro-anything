@@ -230,6 +230,8 @@ Nothing is downloaded, uploaded or sent anywhere, and the generated HTML page ma
 
 ## Also by zszdsze
 
+The whole series, with a gallery of every example, is at **[zszdsze.github.io](https://zszdsze.github.io/)**.
+
 <table>
   <tr>
     <td width="42%"><a href="https://github.com/zszdsze/periodic-anything"><img src="https://raw.githubusercontent.com/zszdsze/periodic-anything/main/examples/ai-agents.png" alt="The Periodic Table of AI Agents, made with periodic-anything."></a></td>

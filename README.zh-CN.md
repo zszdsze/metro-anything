@@ -225,6 +225,8 @@ metro themes
 
 ## 同一作者的其他项目
 
+整个系列和全部作品都在 **[zszdsze.github.io](https://zszdsze.github.io/?lang=zh)**。
+
 <table>
   <tr>
     <td width="42%"><a href="https://github.com/zszdsze/periodic-anything"><img src="https://raw.githubusercontent.com/zszdsze/periodic-anything/main/examples/ai-agents.zh.png" alt="用 periodic-anything 做的 AI 智能体元素周期表。"></a></td>
