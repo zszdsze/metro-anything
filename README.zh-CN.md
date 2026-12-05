@@ -240,6 +240,10 @@ metro themes
     <td width="42%"><a href="https://github.com/zszdsze/tierlist-anything"><img src="https://raw.githubusercontent.com/zszdsze/tierlist-anything/main/examples/xiyouji.webp" alt="用 tierlist-anything 画的西游记妖怪从夯到拉。"></a></td>
     <td><b><a href="https://github.com/zszdsze/tierlist-anything">tierlist-anything</a></b>：万物皆可排成从夯到拉。从 S 排到 D，每一项都有理由；不服的人可以在网页上拖格子重新排名，再把链接发回去。</td>
   </tr>
+  <tr>
+    <td width="42%"><a href="https://github.com/zszdsze/alignment-chart-anything"><img src="https://raw.githubusercontent.com/zszdsze/alignment-chart-anything/main/examples/xiyouji.webp" alt="用 alignment-chart-anything 画的原著《西游记》阵营九宫格。"></a></td>
+    <td><b><a href="https://github.com/zszdsze/alignment-chart-anything">alignment-chart-anything</a></b>：万物皆可阵营九宫格。从守序善良到混乱邪恶，也可以自定义坐标轴，每一格都有理由和出处；不服的人可以在网页上把两格拖着互换，再把链接发回去。</td>
+  </tr>
 </table>
 
 ## 参与贡献
